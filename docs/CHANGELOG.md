@@ -1408,6 +1408,25 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.55] — 2026-11-28
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** Pablo odrzucił w panelu dwa wpisy: Stacktrace (duplikat zatwierdzonego `stacktrace`) i Cloudless AI (B2C). Z przejrzanych wpisów odrzuconych przez AI żadnego nie przywrócono (Form Action Store niezweryfikowany).
+- ✅ **Depost AI (`depost-ai`), poprawki po „ok” Pabla przez Supabase MCP:** `website_url`, logo, opis i „najlepsze dla”; `pricing_model` freemium → paid (7 dni próby z kartą, brak darmowego planu), `price_note`; RODO ✓, DPA ✓, hosting UE ✗, AI Act `limited`, z dowodami i notką. Źródła: depost.ai, /dpa, /privacy.
+- ✅ **3 wpisy z ręki (po „ok” Pabla), `source = 'manual'`:** Jamie (`jamie`; freemium; RODO ✓, DPA ✓, hosting UE ✓), Dastra (`dastra`; paid; RODO ✓, DPA NULL, hosting UE ✓), Giskard (`giskard`; freemium; RODO i DPA NULL, hosting UE ✓). AI Act: wszystkie trzy `minimal`.
+- Po zmianach zatwierdzonych: 382.
+- **Sprawdzone po deployu (Chrome):** 4 strony zwracają 200, mają „W skrócie” i przycisk do domeny dostawcy; są na stronach kategorii i w sitemapie. Slugi bez zmian, więc testu 404 nie było.
+
+### Odkrycia / problemy
+- Blokada duplikatów w `promote_scrape_to_tools()` porównuje tylko `tool_id` i `source_url`, więc duplikatu Stacktrace by nie zatrzymała.
+- Giskard dodany jako `open_source`, potem zmieniony na `freemium` (decyzja Pabla): tekst FAQ dla `open_source` mówi o publicznym kodzie i bezpłatnym używaniu narzędzia, co nie pasowało do tego wpisu. Zmiana sprawdzona w bazie; na stronie pojawi się po następnym deployu.
+- Tekst szablonu przy hostingu UE ✓ mówi o przetwarzaniu w UE. Giskard daje wybór UE lub USA, a Jamie podaje EOG i Szwajcarię.
+
+### Nie sprawdzone
+- Giskard: RODO i DPA. Dastra: DPA (warunków nie czytano). Otwarte punkty dopisane do zadania #6.
+
+---
+
 ---
 
 ```
