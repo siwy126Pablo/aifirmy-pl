@@ -1427,6 +1427,21 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.56] — 2026-11-29
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** Pablo odrzucił w panelu Fleetlayer (bardzo wczesny projekt, prawdopodobnie jednego twórcy) i AI Object Remover (B2C). „Interactive model benchmarks”, odrzucony przez AI, nie został przywrócony. Scrapery 4/4 bez ostrzeżeń i błędów.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`:** Sally (`sally`; paid; RODO ✓, DPA ✓, hosting UE ✓, AI Act `high`) i Bliro (`bliro`; paid; RODO ✓, hosting UE ✓, AI Act `limited`). Sally dostała `high` wg ADR-014, bo oficjalna strona dla sprzedaży pokazuje ocenę poszczególnych osób.
+- ✅ **Bliro, DPA ✓ (uzupełnione po deployu):** przeczytany tekst DPA z trust.bliro.io (aktualizacja 22.10.2026). Dopisane notki: przy hostingu UE — opcjonalne wyszukiwanie w sieci (Microsoft Web IQ) nie jest ograniczone do regionu i obejmuje USA; przy AI Act — DPA przewiduje opcjonalną identyfikację mówcy po głosie.
+- Po zmianach zatwierdzonych: 384.
+- **Sprawdzone po deployu (Chrome):** strony Sally i Bliro zwracają 200, mają „W skrócie”, opis, przycisk do dostawcy, kafle zgodności i AI Act; są na stronach kategorii i w sitemapie. Przy Sally tekstu odpowiedzi FAQ o AI Act nie udało się odczytać (filtr narzędzia); w HTML potwierdzona obecność notki i zastrzeżenia. Nowe slugi, więc testu 404 nie było.
+
+### Nie sprawdzone
+- DPA ✓ dla Bliro na produkcji: pojawi się po następnym deployu.
+- Bliro: klasyfikacji opcjonalnej identyfikacji głosowej wg załącznika III AI Act nie oceniano.
+
+---
+
 ---
 
 ```
