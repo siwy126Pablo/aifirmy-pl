@@ -1442,6 +1442,17 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.57] — 2026-11-30
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** W kolejce 7 wpisów: Pablo zatwierdził Adject i Parallel AI, a odrzucił Velocity CMS (brak wbudowanej funkcji AI na stronie), Kogvio 2.0 (jeden twórca), Dekho UI Models (modele, nie produkt), Ottimo.AI (B2C) i Best Launch Directories (katalog). Z 2 odrzuconych przez AI (HeyDot, not24get.me) żadnego nie przywrócono. Scrapery 4/4 bez błędów.
+- ✅ **Adject (`adject`, poprzednio `adject-30`), poprawki po „ok” Pabla przez Supabase MCP:** nazwa, link, logo, kategoria Marketing i content, opis, „Najlepsze dla”, `price_note`; freemium; RODO NULL, DPA NULL, hosting UE ✗, AI Act `limited`, z dowodami i notką.
+- ✅ **Parallel AI (`parallel-ai-google-ads`, poprzednio `parallel-ai-for-google-ads`):** nazwa, link, logo, opis, „Najlepsze dla”, `price_note`; freemium → paid; RODO NULL, DPA NULL (na kontakt z producentem), hosting UE ✗, AI Act `limited`, z dowodami i notką.
+- Po zmianach zatwierdzonych: 386.
+- **Sprawdzone po deployu (Chrome):** obie strony zwracają 200, mają „W skrócie”, przycisk do dostawcy, kafle zgodności i AI Act; w HTML są notka i zastrzeżenie. Są na stronie kategorii i w sitemapie. Stare slugi zwracają 404. Potwierdzone też zaległe z poprzednich dni: DPA ✓ u Bliro i cena Freemium u Giskarda.
+
+---
+
 ---
 
 ```
