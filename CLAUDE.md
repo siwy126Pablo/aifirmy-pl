@@ -429,7 +429,7 @@ JSON-LD `FAQPage` schema is generated automatically from the same `faqs` array u
 - **Repo root has `frontend/` subdirectory** — always `git add frontend/src/...`
 - **Filenames with `[brackets]`** (e.g. `[slug].astro`) need quotes around the path in PowerShell `git add`
 - **`admin/` and `scraper/` are separate from `frontend/`** — both live at repo root, `admin/` is deployed via a different SCP step in the same GitHub Actions workflow as the frontend build; `scraper/` runs entirely inside its own GitHub Actions jobs (no deploy step — it's PHP CLI scripts, not served over HTTP), with one exception: `scraper/lib/quality_rules.php` is also uploaded to `public_html/scraper/lib/` by the "Deploy admin panel" step, because `admin/verify_tool.php` requires it
-- **No shared `Footer.astro` component** — footer markup (including the AI-content disclosure line) is duplicated across 6 page files (`index.astro`, `[slug].astro`, `premium.astro`, `polityka-prywatnosci.astro`, `kontakt.astro`, `dziekujemy.astro`). Any footer change needs to be applied to all 6. Flagged as a refactoring candidate, not yet done.
+- **No shared `Footer.astro` component** — footer markup (including the AI-content disclosure line) is duplicated across 7 page files (`index.astro`, `[slug].astro`, `premium.astro`, `polityka-prywatnosci.astro`, `kontakt.astro`, `dziekujemy.astro`, `poradniki/google-mcp-agenci-ai.astro`). Any footer change needs to be applied to all 7. Flagged as a refactoring candidate, not yet done.
 
 ## Workflow — two Claude instances
 

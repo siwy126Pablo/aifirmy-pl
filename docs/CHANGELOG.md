@@ -1469,6 +1469,23 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.59] — 2026-12-01
+
+### Zrobione
+- ✅ **Poradnik „Czy Twój agent AI z Gmail lub Drive podpada pod zasadę Google MCP od 1 lutego 2027?" (zadanie #419, ADR-018).** Jedna statyczna strona `/poradniki/google-mcp-agenci-ai/`: pięć pytań „czy mnie to dotyczy" (akordeon + `FAQPage` z tej samej tablicy), tabela „zwykła automatyzacja / agent AI", lista rzeczy do zrobienia przed 1.02.2027, sekcja „Czego źródła nie rozstrzygają", sześć linków do źródeł (Google, n8n), schema `Article`. Informacja ogólna, nie porada prawna; stan na 1.12.2026.
+- Sprawdzone lokalnie: `astro check` bez błędów w nowym pliku (6 starych błędów typowania `window.gtag` w `Layout.astro`, niezwiązanych), render strony, meta, JSON-LD.
+
+### Odkrycia / problemy
+- Brak sekcji poradników w serwisie: „bez kodu" z zadania nie dało się utrzymać; wybrano jedną stronę bez mechanizmu bloga (ADR-018).
+- Strona nie ma linków przychodzących poza sitemapą. Zgłoszenie indeksowania w GSC i ewentualne linkowanie wewnętrzne po decyzji Pabla.
+- Stopka zduplikowana już w 7 plikach (było 6).
+
+### Następny krok
+- 7.12: sprawdzić, czy n8n (węzeł Gmail, MCP Client) wymaga zmian, i zaktualizować zdania o n8n.
+- 10.01.2027: kontrola GSC (poniżej 10 kliknięć: koniec tematu).
+
+---
+
 ```
 ## [v0.X] — [data]
 

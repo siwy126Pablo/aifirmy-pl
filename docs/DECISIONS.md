@@ -395,6 +395,27 @@ Rozważone: **A)** baza zadań z regułami zapisu; **B)** osobna tabela znalezis
 
 ---
 
+## ADR-018 — Jednorazowy poradnik „Google MCP od 1.02.2027": wyjątek od ADR-011, bez mechanizmu bloga
+**Data:** 01.12.2026
+**Status:** 🧪 Próba; punkt kontrolny 10.01.2027 (Search Console)
+
+**Kontekst:**
+Google zmienia zasady dostępu agentów AI do Gmaila i Dysku: od 1.02.2027 agent wołający REST API bezpośrednio podlega poziomowi Standard, a dla zewnętrznych agentów AI przewidziano MCP/`gwscli` (szczegóły i źródła na samej stronie). Temat dotyka wprost grupy docelowej katalogu (polskie firmy z automatyzacjami w n8n i agentami AI) i ma okno czasowe, więc pasuje do kierunku „SEO pod próg 100 kliknięć" (zadanie #419). Zadanie zakładało „bez kodu", ale w serwisie nie ma sekcji poradników ani bloga. ADR-011 wstrzymuje nowe funkcje, a dział „Artykuły o AI" jest w planie z 23.08 świadomie odłożony (Faza 4) (ryzyka: szkodliwość błędów, prawa autorskie, art. 50 ust. 4 AI Act, koszt czasowy).
+
+**Decyzja (opcja 1, Pablo 1.12):**
+1. Jedna statyczna strona `frontend/src/pages/poradniki/google-mcp-agenci-ai.astro` (`/poradniki/google-mcp-agenci-ai/`). Bez kolekcji treści, bez listy poradników, bez zmian w nawigacji i pipeline. To wyjątek dla jednej strony, nie otwarcie działu artykułów: dział „Artykuły o AI" zostaje odłożony.
+2. Ograniczanie czterech ryzyk z odłożonego działu:
+   - błędy: tylko informacje z oficjalnych źródeł Google, każda z linkiem; sekcja „Czego źródła nie rozstrzygają" oddziela fakty od interpretacji; tekst z zastrzeżeniem „nie porada prawna" i datą stanu (1.12.2026);
+   - prawa autorskie: parafrazy, bez cytatów z regulaminu i dokumentacji;
+   - art. 50 ust. 4 AI Act: jawna informacja, że tekst przygotowano z pomocą AI i zweryfikowano przez redakcję. Zdanie jest prawdziwe tylko po faktycznej weryfikacji przez Pabla (czytanie źródeł Google w oryginale); interpretacja wyjątku redakcyjnego nie ma utrwalonej praktyki (por. rozmowa z 30.09);
+   - koszt czasowy: jedna strona, aktualizacja tylko gdy Google zmieni zasady.
+3. Zmiana dotycząca n8n (czy węzeł Gmail i MCP Client wymagają zmian) jest na stronie oznaczona jako niepotwierdzona; sprawdzenie 7.12. Gdy dokumentacja n8n jej nie rozstrzygnie, strona mówi to wprost.
+4. Próg: Search Console 10.01.2027. Mniej niż 10 kliknięć na ten adres: żadnych dalszych tekstów na ten temat. Strona zostaje (koszt utrzymania zerowy), aktualizacja tylko przy zmianie zasad Google.
+
+**Konsekwencje:** pojawia się nowy katalog `poradniki/` w `frontend/src/pages/`; stopka jest teraz zduplikowana w 7 plikach (CLAUDE.md zaktualizowany). Strona trafia do sitemapy automatycznie, ale żadna inna strona do niej nie linkuje (sama linkuje do `/kategoria/programisci-agenci-ai/`). Zgłoszenie do indeksowania w GSC ręcznie przez Pabla. Zamknięcie punktu kontrolnego ADR-011 (~25.01.2027) nie zmienia się.
+
+---
+
 ---
 
 *Aktualizuj przy każdej ważnej decyzji technicznej.*

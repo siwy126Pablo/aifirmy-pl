@@ -1,0 +1,287 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+// Poradnik jednorazowy (ADR-018): jedna statyczna strona, bez mechanizmu bloga.
+// Treść = ogólna informacja z linkami do źródeł Google. Aktualizować po zmianie zasad Google.
+const lastUpdated = '1 grudnia 2026';
+const lastUpdatedISO = '2026-12-01';
+
+const pageTitle = 'Agent AI z Gmail i Drive a zasada Google MCP od 1.02.2027';
+const pageDescription =
+  'Od 1 lutego 2027 Google zmienia zasady dla agentów AI w Gmail i Drive. Pięć pytań, czy to dotyczy Twojego agenta lub przepływu w n8n, oraz lista zadań.';
+
+const sources = [
+  {
+    label: 'Gmail API — release notes (wpisy z 12.10.2026 i 24.11.2026)',
+    href: 'https://developers.google.com/workspace/gmail/release-notes',
+  },
+  {
+    label: 'Google Workspace AI Tools Addendum',
+    href: 'https://workspace.google.com/terms/ai-tools/',
+  },
+  {
+    label: 'Poziomy użycia i limity dla API i serwerów MCP Workspace',
+    href: 'https://developers.google.com/workspace/guides/quota-usage-tiers',
+  },
+  {
+    label: 'Dashboard limitów (monitorowanie zużycia)',
+    href: 'https://developers.google.com/workspace/guides/quota-dashboard',
+  },
+  {
+    label: 'Konfiguracja serwera Gmail MCP',
+    href: 'https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server',
+  },
+  {
+    label: 'n8n — dokumentacja węzła Gmail',
+    href: 'https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail',
+  },
+];
+
+// Jedna tablica napędza widoczne pytania i JSON-LD FAQPage (wzorzec z narzedzia/[slug].astro).
+const faqs = [
+  {
+    question: 'Czy w moim przepływie model AI decyduje, co zrobić z pocztą lub plikami?',
+    answer:
+      'Jeśli tak, na przykład gdy w n8n węzeł AI Agent ma podłączone narzędzia Gmail lub Drive, jest to układ najbliższy temu, co Google nazywa agentem AI. Addendum opisuje agenta jako zorientowany na cel system lub przepływ pracy oparty na AI, który wykonuje zadania w imieniu użytkownika. Jeśli model tylko generuje tekst, a odczyt i wysyłkę wykonuje stały scenariusz, Google nie opisuje wprost, gdzie leży granica. Warto spisać, które przepływy mają model AI połączony z Gmail lub Drive.',
+  },
+  {
+    question: 'Czy łączę się z Gmail lub Drive przez REST API, a nie przez MCP?',
+    answer:
+      'Według wpisu z 24 listopada 2026 od 1 lutego 2027 agenci AI wywołujący REST API bezpośrednio mają tylko limity Standard Tier, niezależnie od wybranego poziomu projektu. Strona o poziomach użycia wymaga od zewnętrznych agentów AI i podobnych narzędzi korzystania z serwerów MCP lub z gwscli. Dokumentacja n8n mówi, że węzeł Gmail działa na Gmail API i może być narzędziem agenta AI, więc taki układ warto sprawdzić w pierwszej kolejności. Należy ustalić, jakich poświadczeń Google używa agent.',
+  },
+  {
+    question: 'Czy to moje narzędzie w mojej organizacji, czy produkt zewnętrzny podłączony do mojej skrzynki?',
+    answer:
+      'Google rozróżnia zewnętrznych agentów AI i użycie wewnętrzne. Użycie wewnętrzne może pozostać przy REST, MCP albo gwscli. Wyjątek „internal use” wymaga uprawnień super administratora Google Workspace i projektu bez klienta OAuth skonfigurowanego dla zewnętrznych odbiorców. W przejrzanych stronach Google nie znaleziono informacji, czy z wyjątku mogą skorzystać konta osobiste bez Workspace. Warto ustalić to z administratorem Workspace albo bezpośrednio w dokumentacji.',
+  },
+  {
+    question: 'Ile żądań dziennie wykonuje mój projekt i czy ma dziś wyższe limity?',
+    answer:
+      'Limit Standard Tier dla serwerów MCP to 5000 żądań dziennie na projekt i produkt, przy czym niektóre narzędzia MCP liczą się jako kilka żądań. Istniejące projekty z wyższymi limitami zachowają je tylko wtedy, gdy przed 1 kwietnia 2027 wybiorą Scaled Tier albo wyjątek „internal use”. Opłaty za żądania MCP w Scaled Tier są naliczane od 1 kwietnia 2027. Zużycie można sprawdzić w dashboardzie limitów Google.',
+  },
+  {
+    question: 'Czy przechowuję dane z Gmail lub Drive dłużej, niż potrzebuje zadanie, albo używam ich do trenowania modeli?',
+    answer:
+      'Workspace AI Tools Addendum, który według release notes obowiązuje od 1 lutego 2027, zakazuje między innymi przetwarzania danych użytkownika poza aktywnym zadaniem, zachowywania danych po odłączeniu narzędzia, trenowania lub dostrajania modeli na tych danych oraz przechowywania „Google Technical Information” dłużej niż 30 dni. Google może ograniczyć lub odebrać dostęp narzędziu, które narusza te zasady. Definicja „Google Technical Information” jest szeroka, dlatego warto przeczytać ją w oryginale i sprawdzić, co zapisują logi, bazy wektorowe i pamięć agenta.',
+  },
+];
+
+const checklist = [
+  'Spisz przepływy i aplikacje z dostępem do Gmail, Drive lub Kalendarza: jakich poświadczeń Google używają i czy mają w sobie model AI.',
+  'Podziel je na dwie grupy: z modelem AI (agenci) i ze stałym scenariuszem (zwykła automatyzacja).',
+  'Dla przepływów z modelem AI sprawdź, czy używane narzędzie (na przykład n8n) obsługuje serwery Google MCP lub gwscli. W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska w tej sprawie, więc zajrzyj do dokumentacji i changelogu narzędzia przed 1 lutego 2027.',
+  'Jeśli wywołujesz Gmail MCP z własnego klienta OAuth, zaznacz w Google Auth Platform opcję „Use this client for an AI-powered agent”. Od 11 listopada 2026 serwery MCP Workspace odrzucają żądania z niezaznaczonych klientów.',
+  'Sprawdź zużycie w dashboardzie limitów i do 1 kwietnia 2027 zdecyduj, czy projekt zostaje na Standard Tier, przechodzi na Scaled Tier, czy kwalifikuje się do wyjątku „internal use”.',
+  'Przejrzyj retencję danych (logi, bazy wektorowe, pamięć agenta) pod kątem zakazów z Addendum: 30 dni dla „Google Technical Information”, brak danych po odłączeniu narzędzia, brak trenowania modeli.',
+  'Przygotuj plan na wypadek, gdy limity Standard Tier nie wystarczą, na przykład rzadsze uruchomienia lub mniej wywołań na jedno zadanie.',
+];
+
+const openQuestions = [
+  'Google nie definiuje granicy między agentem AI a zwykłą automatyzacją ani pojęcia „podobne narzędzia dostępu”. Addendum zalicza do agentów także „przepływy pracy” oparte na AI.',
+  'Strona Addendum nie podaje daty wejścia w życie (jest tylko data ostatniej modyfikacji: 24 listopada 2026). Termin 1 lutego 2027 pochodzi z release notes Gmaila i ze strony o poziomach użycia.',
+  'Nie wiadomo, czy wyjątek „internal use” jest dostępny dla kont osobistych bez Workspace.',
+  'W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska o tych zmianach ani opisu połączenia z Gmail MCP.',
+];
+
+const articleSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Czy Twój agent AI z Gmail lub Drive podpada pod zasadę Google MCP od 1 lutego 2027?',
+  description: pageDescription,
+  inLanguage: 'pl-PL',
+  dateModified: lastUpdatedISO,
+  author: { '@type': 'Organization', name: 'aifirmy.pl' },
+  publisher: { '@type': 'Organization', name: 'aifirmy.pl', url: 'https://aifirmy.pl' },
+  mainEntityOfPage: 'https://aifirmy.pl/poradniki/google-mcp-agenci-ai/',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.question,
+    acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+  })),
+});
+---
+
+<Layout title={pageTitle} description={pageDescription} ogType="article">
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={articleSchema} />
+    <script type="application/ld+json" set:html={faqSchema} />
+  </Fragment>
+
+  <div class="min-h-screen bg-gray-50">
+    <main class="mx-auto max-w-3xl px-4 py-16">
+
+      <header class="mb-10">
+        <p class="mb-3 text-sm font-medium text-indigo-600">Poradnik</p>
+        <h1 class="mb-4 text-4xl font-bold tracking-tight text-gray-900">
+          Czy Twój agent AI z Gmail lub Drive podpada pod zasadę Google MCP od 1 lutego 2027?
+        </h1>
+        <p class="text-sm text-gray-400">
+          Stan na {lastUpdated}. Ogólna informacja na podstawie dokumentów Google, nie porada prawna ani techniczna.
+        </p>
+      </header>
+
+      <div class="space-y-10 text-base leading-relaxed text-gray-700">
+
+        <section>
+          <p>
+            Google wprowadza nowy model poziomów użycia API Workspace, serwery MCP dla Gmaila i Drive oraz
+            dodatek do warunków dla narzędzi AI. Część zmian zaczyna obowiązywać 1 lutego 2027. Poniżej:
+            co mówią dokumenty Google, pięć pytań pomagających ocenić, czy zmiany dotyczą Twojego agenta
+            lub przepływu (na przykład w n8n), oraz lista rzeczy do sprawdzenia przed tą datą.
+          </p>
+
+          <div class="mt-5 rounded-xl border border-gray-200 bg-white p-5">
+            <h2 class="mb-3 text-lg font-semibold text-gray-900">Najważniejsze</h2>
+            <ul class="list-disc space-y-2 pl-6">
+              <li>
+                Od 1 lutego 2027 agenci AI wywołujący REST API bezpośrednio mają tylko limity Standard Tier,
+                niezależnie od wybranego poziomu projektu.
+              </li>
+              <li>
+                Gdy agenci AI lub podobne narzędzia pobierają dane z API Workspace, Google wymaga użycia MCP.
+              </li>
+              <li>
+                Od 1 lutego 2027 obowiązuje Workspace AI Tools Addendum, z zakazami dotyczącymi między innymi
+                przechowywania danych i trenowania modeli.
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-xl font-semibold text-gray-900">Pięć pytań: czy to dotyczy Twojego agenta</h2>
+          <div class="divide-y divide-gray-200 rounded-lg border border-gray-200 bg-white">
+            {faqs.map((faq) => (
+              <details class="group px-4 py-3 [&_summary::-webkit-details-marker]:hidden">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-3 text-sm font-medium text-gray-800 hover:text-indigo-600 focus:text-indigo-600 focus:outline-none">
+                  {faq.question}
+                  <span class="shrink-0 text-gray-400 transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <p class="mt-2 text-sm leading-relaxed text-gray-600">{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-xl font-semibold text-gray-900">Zwykła automatyzacja a agent AI</h2>
+          <div class="overflow-x-auto rounded-lg border border-gray-200 bg-white">
+            <table class="w-full min-w-[34rem] text-left text-sm">
+              <thead class="bg-gray-50 text-gray-900">
+                <tr>
+                  <th scope="col" class="px-4 py-3 font-semibold"></th>
+                  <th scope="col" class="px-4 py-3 font-semibold">Zwykła automatyzacja (stały scenariusz)</th>
+                  <th scope="col" class="px-4 py-3 font-semibold">Agent AI (model wybiera działania)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-200 align-top">
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-medium text-gray-900">Dostęp przez REST</th>
+                  <td class="px-4 py-3">
+                    Wpis z 12.10.2026: aplikacje niebędące agentami AI, które wywołują tylko REST, nie są objęte
+                    zmianą dotyczącą serwerów MCP.
+                  </td>
+                  <td class="px-4 py-3">
+                    Od 1.02.2027 tylko limity Standard Tier. Dla zewnętrznych agentów AI i podobnych narzędzi
+                    Google wymaga MCP lub gwscli.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-medium text-gray-900">Klient OAuth</th>
+                  <td class="px-4 py-3">Oznaczenie agentowe nie dotyczy, gdy używany jest tylko REST.</td>
+                  <td class="px-4 py-3">
+                    Przy wywołaniach Gmail MCP wymagana opcja „Use this client for an AI-powered agent”
+                    (od 11.11.2026).
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-medium text-gray-900">Zakazy z Addendum (retencja, trenowanie, scraping)</th>
+                  <td class="px-4 py-3">
+                    Definicja narzędzia dostępu obejmuje także zwykłe oprogramowanie i aplikacje, więc zakazy mogą
+                    dotyczyć i takiej automatyzacji. Google nie rozstrzyga tego wprost.
+                  </td>
+                  <td class="px-4 py-3">Tak. Dodatkowo agent musi korzystać z Google MCP.</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-medium text-gray-900">Użycie wewnętrzne</th>
+                  <td class="px-4 py-3">Wyjątek „internal use” wymaga super administratora Workspace.</td>
+                  <td class="px-4 py-3">Użycie wewnętrzne może pozostać przy REST, MCP lub gwscli.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-3 text-sm text-gray-500">
+            Kolumna „zwykła automatyzacja” to interpretacja brzmienia dokumentów. Google nie definiuje granicy
+            między tymi kategoriami, dlatego w razie wątpliwości traktuj przepływ z modelem AI jako agenta.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-xl font-semibold text-gray-900">Do zrobienia przed 1 lutego 2027</h2>
+          <ol class="list-decimal space-y-3 pl-6">
+            {checklist.map((item) => <li>{item}</li>)}
+          </ol>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-xl font-semibold text-gray-900">Czego źródła nie rozstrzygają</h2>
+          <ul class="list-disc space-y-2 pl-6">
+            {openQuestions.map((item) => <li>{item}</li>)}
+          </ul>
+          <p class="mt-3 text-sm text-gray-500">
+            Jeśli Google zmieni zasady przed 1 lutego 2027, ten poradnik zostanie zaktualizowany.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="mb-3 text-xl font-semibold text-gray-900">Źródła</h2>
+          <ul class="list-disc space-y-2 pl-6">
+            {sources.map((source) => (
+              <li>
+                <a
+                  href={source.href}
+                  class="font-medium text-indigo-600 hover:underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {source.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p class="mt-4 text-sm text-gray-500">
+            Źródłem prawdy są dokumenty Google; mogą się zmienić po dacie „stan na”. Tekst przygotowano z pomocą AI
+            na podstawie powyższych źródeł i zweryfikowano przez redakcję. To ogólna informacja, nie porada prawna.
+          </p>
+        </section>
+
+        <section>
+          <p>
+            Narzędzia do budowy i uruchamiania agentów AI znajdziesz w kategorii{' '}
+            <a href="/kategoria/programisci-agenci-ai/" class="font-medium text-indigo-600 hover:underline">
+              Narzędzia dla programistów i agentów AI
+            </a>
+            . Każdy wpis ma oznaczenia RODO, DPA, hostingu w UE i poziomu ryzyka wg AI Act.
+          </p>
+        </section>
+
+      </div>
+
+    </main>
+
+    <footer class="border-t border-gray-200 py-8 text-center text-sm text-gray-400">
+      © {new Date().getFullYear()} aifirmy.pl ·{' '}
+      <a href="/polityka-prywatnosci" class="hover:text-gray-600 hover:underline">
+        Polityka prywatności
+      </a>
+      <p class="mt-2 text-xs text-gray-400">
+        Opisy narzędzi generowane są z pomocą AI i weryfikowane przez redakcję przed publikacją.
+      </p>
+    </footer>
+  </div>
+</Layout>
