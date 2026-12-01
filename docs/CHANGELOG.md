@@ -1453,6 +1453,20 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.58] — 2026-12-01
+
+### Zrobione
+- ✅ **Potwierdzona interpretacja „wariantu B" dla 12 odrzuconych wpisów RODO (zadanie #59).** Pablo jawnie potwierdził: pełna reguła B (ADR-013) + dowód w `compliance_evidence` niezależnie od wyniku, w tym trzy korekty z ✓ (`fello-ai` → ✗, `mailadept` i `rewatch` → NULL). Dopisek w ADR-013 (DECISIONS.md), bez zmian w bazie i w kodzie.
+- Przed dopiskiem sprawdzony stan 12 wpisów w bazie (tylko odczyt): wszystkie `rejected`, `compliance_checked_at` = 2026-11-16, rodo ✓ 6 / ✗ 1 / NULL 5; dla `rodo_compliant` wartość kolumny = `value` dowodu we wszystkich 12 (DPA i hosting UE nie były w tej sesji ponownie porównywane).
+
+### Odkrycia / problemy
+- Dotąd ADR-013 opisywał „wariant B" jako decyzję Pabla, a CHANGELOG v0.45 jako niepotwierdzoną interpretację. Dopisek z 1.12 to rozstrzyga; starego tekstu nie zmieniano (dokumenty append-only).
+
+### Następny krok
+- Bez zmian względem karty projektu: #385 (16 niedokończonych dowodów ze wspólnej listy do 3.12).
+
+---
+
 ---
 
 ```

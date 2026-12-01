@@ -308,6 +308,8 @@ Na 7.11 163 z 345 zatwierdzonych narzędzi ma `rodo_compliant = true`, a żadne 
 
 **Rozszerzenie zakresu (16.11.2026, decyzja Pabla „wariant B"):** reguła B obejmuje też wpisy `status = rejected` — nie są pominięte przy weryfikacji partiami tylko dlatego, że odrzucone. Dla każdego sprawdzamy to samo co dla zatwierdzonych (DPA albo pełna polityka wg reguły B) i zapisujemy dowód niezależnie od wyniku. Przy tej partii (12 odrzuconych, 16.11) kilka okazało się nieaktywnych/przejętych (np. domena zaparkowana na sprzedaż, produkt wchłonięty przez inną firmę) — tam `value: null` z notatką o stanie domeny, bez zgadywania.
 
+**Dopisek 1.12.2026 (potwierdzenie interpretacji „wariantu B"):** 16.11 Pablo wskazał „wariant B", ale definicje wariantów A/B/C nie były nigdzie zapisane, więc zastosowana interpretacja (pełna reguła B + dowód niezależnie od wyniku) była wnioskiem wykonawcy, a nie zapisaną decyzją (CHANGELOG v0.45). 1.12 Pablo potwierdził ją jawnie, razem z jej skutkami dla 12 wpisów `rejected`: rodo ✓ 6 (clay, drift, hotjar-ai, klarna-ai-assistant, legora, rows), ✗ 1 (fello-ai), NULL 5 (causal, comply-ai, hirequest-ai, mailadept, rewatch). Trzy korekty z ✓ po realnej weryfikacji zostają: `fello-ai` → ✗, `mailadept` i `rewatch` → NULL. Wpisy `rejected` nie są publicznie czytelne (polityka `tools_public_read`), więc potwierdzenie nie zmienia niczego na stronie ani w bazie.
+
 ---
 
 ## ADR-014 — Tagowanie `ai_act_risk` dla narzędzi oceniających osoby (analiza rozmów, coaching handlowców)
