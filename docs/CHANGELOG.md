@@ -1523,6 +1523,27 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.63] — 2026-12-02
+
+### Zrobione
+- ✅ **Poprawki poradnika Google MCP (zadanie #419)** po porównaniu strony z pełnym tekstem źródeł (Chrome, nie podsumowania):
+  wymóg MCP i limit REST zawężone do zewnętrznych agentów (wg strony o limitach); dopisana sprzeczność z Addendum, który
+  wyjątku dla użycia wewnętrznego nie zawiera; dopisane, że Addendum obejmuje też narzędzia sterowane przez model AI;
+  zakazy z Addendum dotyczą także zwykłej automatyzacji; warunki wyjątku „internal use”; nowy klient OAuth, gdy opcji
+  agentowej nie da się włączyć; opłaty MCP od pierwszego żądania; 30 dni nie dotyczy danych użytkownika.
+- ✅ Ze strony zdjęte słowa „i zweryfikowano przez redakcję” do czasu przeczytania źródeł przez Pabla (ADR-018).
+  Informacja o przygotowaniu z pomocą AI zostaje.
+
+### Odkrycia / problemy
+- Tekst z 1.12 powstał z podsumowań stron i w kilku miejscach mówił za szeroko lub pomijał warunki.
+- Release notes (24.11) i strona o limitach różnią się zakresem wymogu MCP; strona o limitach i Addendum też.
+
+### Następny krok
+- Pablo: przeczytać źródła, potem przywrócić zdanie o weryfikacji.
+- 7.12: n8n (węzeł Gmail, MCP Client).
+
+---
+
 ---
 
 ```

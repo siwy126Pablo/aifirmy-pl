@@ -3,8 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 
 // Poradnik jednorazowy (ADR-018): jedna statyczna strona, bez mechanizmu bloga.
 // Treść = ogólna informacja z linkami do źródeł Google. Aktualizować po zmianie zasad Google.
-const lastUpdated = '1 grudnia 2026';
-const lastUpdatedISO = '2026-12-01';
+const lastUpdated = '2 grudnia 2026';
+const lastUpdatedISO = '2026-12-02';
 
 const pageTitle = 'Agent AI z Gmail i Drive a zasada Google MCP od 1.02.2027';
 const pageDescription =
@@ -24,7 +24,7 @@ const sources = [
     href: 'https://developers.google.com/workspace/guides/quota-usage-tiers',
   },
   {
-    label: 'Dashboard limitów (monitorowanie zużycia)',
+    label: 'Dashboard limitów (monitorowanie zużycia i warunki wyjątku „internal use”)',
     href: 'https://developers.google.com/workspace/guides/quota-dashboard',
   },
   {
@@ -40,46 +40,47 @@ const sources = [
 // Jedna tablica napędza widoczne pytania i JSON-LD FAQPage (wzorzec z narzedzia/[slug].astro).
 const faqs = [
   {
-    question: 'Czy w moim przepływie model AI decyduje, co zrobić z pocztą lub plikami?',
+    question: 'Czy w moim przepływie z pocztą lub plikami działa model AI?',
     answer:
-      'Jeśli tak, na przykład gdy w n8n węzeł AI Agent ma podłączone narzędzia Gmail lub Drive, jest to układ najbliższy temu, co Google nazywa agentem AI. Addendum opisuje agenta jako zorientowany na cel system lub przepływ pracy oparty na AI, który wykonuje zadania w imieniu użytkownika. Jeśli model tylko generuje tekst, a odczyt i wysyłkę wykonuje stały scenariusz, Google nie opisuje wprost, gdzie leży granica. Warto spisać, które przepływy mają model AI połączony z Gmail lub Drive.',
+      'Jeśli tak, sprawdź zapis Addendum. Wymaga on Google MCP od narzędzia, które jest agentem AI albo jest sterowane przez agenta, przez warstwę uruchamiającą agentów (AI Harness), przez model AI lub przez usługę korzystającą z modelu. Agent to według Addendum zorientowany na cel system lub przepływ pracy oparty na AI, który wykonuje zadania w imieniu użytkownika; węzeł AI Agent w n8n z narzędziami Gmail lub Drive jest tej definicji najbliższy. Przepływ, w którym model tylko generuje tekst, a odczyt i wysyłkę wykonuje stały scenariusz, też może mieścić się w tym zapisie. W przejrzanych stronach Google nie ma takiego przykładu. Warto spisać, które przepływy mają model AI połączony z Gmail lub Drive.',
   },
   {
     question: 'Czy łączę się z Gmail lub Drive przez REST API, a nie przez MCP?',
     answer:
-      'Według wpisu z 24 listopada 2026 od 1 lutego 2027 agenci AI wywołujący REST API bezpośrednio mają tylko limity Standard Tier, niezależnie od wybranego poziomu projektu. Strona o poziomach użycia wymaga od zewnętrznych agentów AI i podobnych narzędzi korzystania z serwerów MCP lub z gwscli. Dokumentacja n8n mówi, że węzeł Gmail działa na Gmail API i może być narzędziem agenta AI, więc taki układ warto sprawdzić w pierwszej kolejności. Należy ustalić, jakich poświadczeń Google używa agent.',
+      'Strona o poziomach użycia wymaga od zewnętrznych agentów AI i podobnych narzędzi korzystania z serwerów MCP lub z gwscli. Jeśli mimo to wywołują REST API bezpośrednio, od 1 lutego 2027 mają tylko limity Standard Tier, niezależnie od wybranego poziomu projektu. Wpis w release notes z 24 listopada 2026 mówi o agentach AI bez zawężenia do zewnętrznych. Dokumentacja n8n mówi, że węzeł Gmail działa na Gmail API i może być narzędziem agenta AI, więc taki układ warto sprawdzić w pierwszej kolejności. Należy ustalić, jakich poświadczeń Google używa agent.',
   },
   {
     question: 'Czy to moje narzędzie w mojej organizacji, czy produkt zewnętrzny podłączony do mojej skrzynki?',
     answer:
-      'Google rozróżnia zewnętrznych agentów AI i użycie wewnętrzne. Użycie wewnętrzne może pozostać przy REST, MCP albo gwscli. Wyjątek „internal use” wymaga uprawnień super administratora Google Workspace i projektu bez klienta OAuth skonfigurowanego dla zewnętrznych odbiorców. W przejrzanych stronach Google nie znaleziono informacji, czy z wyjątku mogą skorzystać konta osobiste bez Workspace. Warto ustalić to z administratorem Workspace albo bezpośrednio w dokumentacji.',
+      'Strona o poziomach użycia podaje, że użycie wewnętrzne nie musi korzystać z MCP i może zostać przy REST, MCP albo gwscli; sam Addendum takiego wyjątku nie zawiera. Osobny wyjątek „internal use” pozwala prosić o wyższe limity. Jest dla klientów Google Workspace i obejmuje aplikacje i agentów przetwarzających dane wyłącznie w obrębie organizacji (Google dopuszcza też migrację danych do Workspace przez usługę zewnętrzną). Warunki: włącza go super administrator Workspace, projekt należy do organizacji Google Cloud, nie udostępnia dostępu do API ani MCP bezpośrednio usługom zewnętrznym i nie ma klienta OAuth dla zewnętrznych odbiorców.',
   },
   {
     question: 'Ile żądań dziennie wykonuje mój projekt i czy ma dziś wyższe limity?',
     answer:
-      'Limit Standard Tier dla serwerów MCP to 5000 żądań dziennie na projekt i produkt, przy czym niektóre narzędzia MCP liczą się jako kilka żądań. Istniejące projekty z wyższymi limitami zachowają je tylko wtedy, gdy przed 1 kwietnia 2027 wybiorą Scaled Tier albo wyjątek „internal use”. Opłaty za żądania MCP w Scaled Tier są naliczane od 1 kwietnia 2027. Zużycie można sprawdzić w dashboardzie limitów Google.',
+      'Limit Standard Tier dla serwerów MCP to 5000 żądań dziennie na projekt i produkt, przy czym niektóre narzędzia MCP liczą się jako kilka żądań. Istniejące projekty z wyższymi limitami zachowają je tylko wtedy, gdy przed 1 kwietnia 2027 wybiorą Scaled Tier albo wyjątek „internal use”. Od 1 kwietnia 2027 w Scaled Tier żądania MCP dla Gmaila, Kalendarza i Drive są płatne od pierwszego. Zużycie można sprawdzić w dashboardzie limitów Google.',
   },
   {
     question: 'Czy przechowuję dane z Gmail lub Drive dłużej, niż potrzebuje zadanie, albo używam ich do trenowania modeli?',
     answer:
-      'Workspace AI Tools Addendum, który według release notes obowiązuje od 1 lutego 2027, zakazuje między innymi przetwarzania danych użytkownika poza aktywnym zadaniem, zachowywania danych po odłączeniu narzędzia, trenowania lub dostrajania modeli na tych danych oraz przechowywania „Google Technical Information” dłużej niż 30 dni. Google może ograniczyć lub odebrać dostęp narzędziu, które narusza te zasady. Definicja „Google Technical Information” jest szeroka, dlatego warto przeczytać ją w oryginale i sprawdzić, co zapisują logi, bazy wektorowe i pamięć agenta.',
+      'Workspace AI Tools Addendum, który według release notes obowiązuje od 1 lutego 2027, zakazuje między innymi przetwarzania danych użytkownika poza aktywnym zadaniem, zachowywania danych po odłączeniu narzędzia, trenowania lub dostrajania modeli na tych danych oraz przechowywania „Google Technical Information” dłużej niż 30 dni. Google może ograniczyć lub odebrać dostęp narzędziu, które narusza te zasady. Limit 30 dni nie jest limitem dla danych użytkownika: według definicji „Google Technical Information” ich nie obejmuje, a dotyczą ich osobne zakazy. Definicja wymienia między innymi embeddingi i indeksy pamięci, dlatego warto przeczytać ją w oryginale i sprawdzić, co zapisują logi, bazy wektorowe i pamięć agenta.',
   },
 ];
 
 const checklist = [
   'Spisz przepływy i aplikacje z dostępem do Gmail, Drive lub Kalendarza: jakich poświadczeń Google używają i czy mają w sobie model AI.',
   'Podziel je na dwie grupy: z modelem AI (agenci) i ze stałym scenariuszem (zwykła automatyzacja).',
-  'Dla przepływów z modelem AI sprawdź, czy używane narzędzie (na przykład n8n) obsługuje serwery Google MCP lub gwscli. W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska w tej sprawie, więc zajrzyj do dokumentacji i changelogu narzędzia przed 1 lutego 2027.',
-  'Jeśli wywołujesz Gmail MCP z własnego klienta OAuth, zaznacz w Google Auth Platform opcję „Use this client for an AI-powered agent”. Od 11 listopada 2026 serwery MCP Workspace odrzucają żądania z niezaznaczonych klientów.',
+  'Dla przepływów z modelem AI ustal, czy to użycie wewnętrzne, czy zewnętrzny agent. Sprawdź, czy narzędzie (na przykład n8n) obsługuje serwery Google MCP lub gwscli: dla zewnętrznych agentów to wymóg, a dla użycia wewnętrznego dokumenty Google nie są zgodne (zobacz niżej). W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska w tej sprawie, więc zajrzyj do dokumentacji i changelogu narzędzia przed 1 lutego 2027.',
+  'Jeśli wywołujesz Gmail MCP z własnego klienta OAuth, sprawdź w Google Auth Platform opcję „Use this client for an AI-powered agent”. Od 11 listopada 2026 serwery MCP Workspace odrzucają żądania z niezaznaczonych klientów. Jeśli na istniejącym kliencie nie da się jej włączyć (według release notes klienci nieoznaczeni do 12 listopada 2026 pozostają nieagentowi), utwórz nowego. Funkcje inne niż agentowe zostaw na osobnym kliencie.',
   'Sprawdź zużycie w dashboardzie limitów i do 1 kwietnia 2027 zdecyduj, czy projekt zostaje na Standard Tier, przechodzi na Scaled Tier, czy kwalifikuje się do wyjątku „internal use”.',
   'Przejrzyj retencję danych (logi, bazy wektorowe, pamięć agenta) pod kątem zakazów z Addendum: 30 dni dla „Google Technical Information”, brak danych po odłączeniu narzędzia, brak trenowania modeli.',
   'Przygotuj plan na wypadek, gdy limity Standard Tier nie wystarczą, na przykład rzadsze uruchomienia lub mniej wywołań na jedno zadanie.',
 ];
 
 const openQuestions = [
-  'Google nie definiuje granicy między agentem AI a zwykłą automatyzacją ani pojęcia „podobne narzędzia dostępu”. Addendum zalicza do agentów także „przepływy pracy” oparte na AI.',
+  'Dokumenty Google nie są zgodne co do użycia wewnętrznego. Addendum wymaga Google MCP bez takiego wyjątku, a strona o poziomach użycia, opisując ten sam Addendum, podaje, że użycie wewnętrzne nie musi korzystać z MCP.',
+  'Nie jest jasne, czy aby pominąć MCP w użyciu wewnętrznym, trzeba formalnie włączyć wyjątek „internal use”, ani jak traktować własnego agenta na prywatnym koncie Gmail.',
+  'W przejrzanych stronach nie ma przykładu pokazującego, czy stały scenariusz z jednym krokiem AI jest „sterowany” przez model, ani czym są „podobne narzędzia dostępu” ze strony o poziomach użycia.',
   'Strona Addendum nie podaje daty wejścia w życie (jest tylko data ostatniej modyfikacji: 24 listopada 2026). Termin 1 lutego 2027 pochodzi z release notes Gmaila i ze strony o poziomach użycia.',
-  'Nie wiadomo, czy wyjątek „internal use” jest dostępny dla kont osobistych bez Workspace.',
   'W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska o tych zmianach ani opisu połączenia z Gmail MCP.',
 ];
 
@@ -139,15 +140,17 @@ const faqSchema = JSON.stringify({
             <h2 class="mb-3 text-lg font-semibold text-gray-900">Najważniejsze</h2>
             <ul class="list-disc space-y-2 pl-6">
               <li>
-                Od 1 lutego 2027 agenci AI wywołujący REST API bezpośrednio mają tylko limity Standard Tier,
-                niezależnie od wybranego poziomu projektu.
+                Od 1 lutego 2027 obowiązuje Workspace AI Tools Addendum: narzędzie, które jest agentem AI lub jest
+                sterowane przez model AI, ma korzystać z Google MCP (zalicza się do niego także gwscli).
               </li>
               <li>
-                Gdy agenci AI lub podobne narzędzia pobierają dane z API Workspace, Google wymaga użycia MCP.
+                Strona Google o limitach odnosi ten wymóg do zewnętrznych agentów AI i podobnych narzędzi. Przy
+                bezpośrednim REST mają od tej daty tylko limity Standard Tier. Użycie wewnętrzne według tej strony
+                nie musi korzystać z MCP, ale sam Addendum takiego wyjątku nie zawiera.
               </li>
               <li>
-                Od 1 lutego 2027 obowiązuje Workspace AI Tools Addendum, z zakazami dotyczącymi między innymi
-                przechowywania danych i trenowania modeli.
+                Addendum zakazuje między innymi przechowywania części danych i trenowania na nich modeli. Zakazy
+                obejmują każde narzędzie z dostępem do danych, także bez AI.
               </li>
             </ul>
           </div>
@@ -175,7 +178,7 @@ const faqSchema = JSON.stringify({
               <thead class="bg-gray-50 text-gray-900">
                 <tr>
                   <th scope="col" class="px-4 py-3 font-semibold"></th>
-                  <th scope="col" class="px-4 py-3 font-semibold">Zwykła automatyzacja (stały scenariusz)</th>
+                  <th scope="col" class="px-4 py-3 font-semibold">Zwykła automatyzacja (stały scenariusz, bez AI)</th>
                   <th scope="col" class="px-4 py-3 font-semibold">Agent AI (model wybiera działania)</th>
                 </tr>
               </thead>
@@ -187,8 +190,8 @@ const faqSchema = JSON.stringify({
                     zmianą dotyczącą serwerów MCP.
                   </td>
                   <td class="px-4 py-3">
-                    Od 1.02.2027 tylko limity Standard Tier. Dla zewnętrznych agentów AI i podobnych narzędzi
-                    Google wymaga MCP lub gwscli.
+                    Dla zewnętrznych agentów AI i podobnych narzędzi wymagane MCP lub gwscli; przy bezpośrednim REST od
+                    1.02.2027 tylko limity Standard Tier.
                   </td>
                 </tr>
                 <tr>
@@ -196,28 +199,28 @@ const faqSchema = JSON.stringify({
                   <td class="px-4 py-3">Oznaczenie agentowe nie dotyczy, gdy używany jest tylko REST.</td>
                   <td class="px-4 py-3">
                     Przy wywołaniach Gmail MCP wymagana opcja „Use this client for an AI-powered agent”
-                    (od 11.11.2026).
+                    (od 11.11.2026). Jeśli nie da się jej włączyć, potrzebny nowy klient.
                   </td>
                 </tr>
                 <tr>
                   <th scope="row" class="px-4 py-3 font-medium text-gray-900">Zakazy z Addendum (retencja, trenowanie, scraping)</th>
                   <td class="px-4 py-3">
-                    Definicja narzędzia dostępu obejmuje także zwykłe oprogramowanie i aplikacje, więc zakazy mogą
-                    dotyczyć i takiej automatyzacji. Google nie rozstrzyga tego wprost.
+                    Tak. Warunki Addendum obejmują każde narzędzie dostępu do danych, a definicja wymienia także
+                    zwykłe oprogramowanie i aplikacje.
                   </td>
                   <td class="px-4 py-3">Tak. Dodatkowo agent musi korzystać z Google MCP.</td>
                 </tr>
                 <tr>
                   <th scope="row" class="px-4 py-3 font-medium text-gray-900">Użycie wewnętrzne</th>
-                  <td class="px-4 py-3">Wyjątek „internal use” wymaga super administratora Workspace.</td>
-                  <td class="px-4 py-3">Użycie wewnętrzne może pozostać przy REST, MCP lub gwscli.</td>
+                  <td class="px-4 py-3">Wyjątek „internal use” (wyższe limity) jest dla klientów Workspace; włącza go super administrator.</td>
+                  <td class="px-4 py-3">Według strony o limitach można zostać przy REST, MCP lub gwscli. Addendum takiego wyjątku nie zawiera.</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p class="mt-3 text-sm text-gray-500">
-            Kolumna „zwykła automatyzacja” to interpretacja brzmienia dokumentów. Google nie definiuje granicy
-            między tymi kategoriami, dlatego w razie wątpliwości traktuj przepływ z modelem AI jako agenta.
+            Podział na dwie kolumny to uproszczenie. Addendum wymaga MCP także od narzędzi sterowanych przez model
+            AI, dlatego w razie wątpliwości traktuj przepływ z modelem AI jako objęty tym wymogiem.
           </p>
         </section>
 
@@ -256,7 +259,7 @@ const faqSchema = JSON.stringify({
           </ul>
           <p class="mt-4 text-sm text-gray-500">
             Źródłem prawdy są dokumenty Google; mogą się zmienić po dacie „stan na”. Tekst przygotowano z pomocą AI
-            na podstawie powyższych źródeł i zweryfikowano przez redakcję. To ogólna informacja, nie porada prawna.
+            na podstawie powyższych źródeł. To ogólna informacja, nie porada prawna.
           </p>
         </section>
 
