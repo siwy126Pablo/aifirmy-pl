@@ -348,6 +348,25 @@ Google — najpierw sprawdzić, czy `tools.updated_at` jest wiarygodne.
 workflowów po migracji na Ubuntu 26 (od 19.10); dalszy wzrost indeksacji w Bing; efekt nowego title w GSC
 (ok. 8.11).
 
+### Sesja 2026-12-02 (404 w GSC kontra backup osieroconych stron z 09.09)
+
+**Zrobione:** raport „Nie znaleziono (404)” w GSC (stan z 27.11) porównany z listą katalogów z
+`~/backup-orphaned-20260909/`, statusami w `tools` i produkcją.
+
+**Znalezione:**
+- **64 adresy 404** (13.09: 1, 11.10: 40), liczone z wariantami `http`, `www` i bez końcowego `/`:
+  - 49 adresów to 20 z 40 stron z backupu;
+  - 14 adresów to 9 narzędzi spoza backupu: `otis`, `sigmap`, `mailadept`, `legora`, `florin`, `tokenless`,
+    `understudy`, `pilotcite`, `hotjar-ai`;
+  - 1 adres to `/cdn-cgi/l/email-protection` (ukrywanie e-maili w Cloudflare, nie strona katalogu).
+- **49 slugów (40 z backupu + 9 spoza):** wszystkie `rejected`, bez znalezionego zatwierdzonego odpowiednika
+  (nazwa, początek sluga, `website_url`); na produkcji 404 i poza sitemapą. Kontrola: 10 z 393 żywych stron
+  narzędzi zwraca 200. W `frontend/src` i `frontend/public` brak linków do adresów z GSC.
+
+**Decyzja:** 404 zostają, bez przekierowań i bez „Sprawdź poprawkę” w GSC. Backup skasowany.
+
+**Zauważone, niesprawdzone:** raport „Indeksowanie stron” pokazuje 1 stronę z błędem serwera (5xx).
+
 ---
 
 *Utworzono: 2026-09-13. Aktualizuj po każdej sesji SEO — nowa sekcja na dole, nie nadpisuj historii.*

@@ -1499,6 +1499,15 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 - Uruchomienia z harmonogramu GitHub Actions się opóźniały; 2.12 od 16:26 UTC trwał też incydent po stronie GitHub (nie tłumaczy braku uruchomień wcześniej w ciągu dnia).
 - YC: 1 błąd (timeout `sb_get` przy sprawdzaniu duplikatu, larkagents.com). Bez skutku: Lark jest już w katalogu.
 
+## [v0.61] — 2026-12-02
+
+### Zrobione
+- ✅ **404 w GSC porównane z backupem z 09.09 (zadanie #342).** Wszystkie 404 na stronach narzędzi są poprawne; szczegóły w `docs/SEO.md`, sesja 2026-12-02.
+- ✅ **Backup `~/backup-orphaned-20260909/` (40 katalogów, 496 KB) skasowany** na serwerze przez Pabla; `ls` potwierdza, że nie istnieje. Zamyka punkt otwarty od v0.11.
+- Kod i strona bez zmian.
+
+---
+
 ---
 
 ```
