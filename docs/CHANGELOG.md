@@ -1506,6 +1506,21 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 - ✅ **Backup `~/backup-orphaned-20260909/` (40 katalogów, 496 KB) skasowany** na serwerze przez Pabla; `ls` potwierdza, że nie istnieje. Zamyka punkt otwarty od v0.11.
 - Kod i strona bez zmian.
 
+## [v0.62] — 2026-12-02
+
+### Zrobione
+- ✅ **Ocena mapowań „Kategoria prawie zgodna z listą” (zadanie #138; reguła z v0.39, `d52133a`). Decyzja Pabla: reguła zostaje, kod bez zmian.**
+  Od wdrożenia dwa mapowania w `activity_log`, oba z Product Hunt i oba „Cyberbezpieczeństwo” → „Cyberbezpieczeństwo AI”:
+  PasteGuard for Mac (4.11, trafne) i UndoGuard (20.11, wierne kategorii podanej przez model; sama kategoria dyskusyjna).
+  Oba wpisy odrzucone w moderacji, więc katalog się nie zmienił. W tym czasie do `scrape_queue` trafiło 130 wierszy z HN,
+  BetaList i Product Hunt, bez żadnego odrzucenia „Kategoria spoza listy”.
+- **Surowej kategorii z modelu nie zapisujemy** w `scrape_queue` (rozważane 19.11): surowa i zmapowana wartość są w komunikacie w `activity_log`.
+
+### Odkrycia / problemy
+- Próba jest mała i obejmuje tylko wariant „Cyberbezpieczeństwo”, więc nie mówi nic o innych dopasowaniach (np. „Finanse”).
+- Kategorię z modelu nadal trzeba sprawdzać w moderacji. UndoGuard (proxy do cofania działań agentów AI, oceniony po opisie
+  z Product Hunt) pasowałby dziś raczej do „Narzędzi dla programistów i agentów AI”; ta kategoria weszła 20.11 po jego zescrapowaniu.
+
 ---
 
 ---
