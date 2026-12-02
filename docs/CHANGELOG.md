@@ -1546,6 +1546,17 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.64] — 2026-12-02
+
+### Poradnik Google MCP: sprawdzenie n8n (#419)
+
+- Sprawdzone w kodzie n8n (commit `c268420`, 2.12): węzeł MCP Client Tool ma transport HTTP Streamable; poświadczenie MCP OAuth2 po wyłączeniu „Register Client Automatically” przyjmuje ręcznie klienta OAuth; klient MCP tworzony jest z `capabilities: {}`, czyli bez obsługi form elicitation.
+- Sprawdzone na stronie Google „MCP server tools”: dla klientów bez form elicitation jest punkt `/mcp/v1self`; w Gmail `send_message`, `reply` i `forward` są tylko w `/mcp/v1`.
+- Na stronie: nowy punkt 3 checklisty, przeredagowany ostatni punkt „Czego źródła nie rozstrzygają”, dwa nowe źródła.
+- Nie sprawdzone: działające połączenie n8n z Gmail MCP, lista gotowych serwerów MCP w n8n, zachowanie `/mcp/v1` przy kliencie bez potwierdzeń, osobny moduł „Agents” w n8n. Oficjalnego stanowiska n8n o Addendum nie znaleziono.
+
+---
+
 ```
 ## [v0.X] — [data]
 

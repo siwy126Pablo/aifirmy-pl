@@ -35,6 +35,14 @@ const sources = [
     label: 'n8n — dokumentacja węzła Gmail',
     href: 'https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail',
   },
+  {
+    label: 'Google — narzędzia serwerów MCP Workspace (punkty /mcp/v1 i /mcp/v1self)',
+    href: 'https://developers.google.com/workspace/guides/mcp-server-tools',
+  },
+  {
+    label: 'n8n — kod klienta MCP (stan z 2 grudnia 2026)',
+    href: 'https://github.com/n8n-io/n8n/blob/c2684207def4b8c372b93e3f9abdf226256e8320/packages/@n8n/nodes-langchain/nodes/mcp/shared/utils.ts#L211',
+  },
 ];
 
 // Jedna tablica napędza widoczne pytania i JSON-LD FAQPage (wzorzec z narzedzia/[slug].astro).
@@ -69,7 +77,7 @@ const faqs = [
 const checklist = [
   'Spisz przepływy i aplikacje z dostępem do Gmail, Drive lub Kalendarza: jakich poświadczeń Google używają i czy mają w sobie model AI.',
   'Podziel je na dwie grupy: z modelem AI (agenci) i ze stałym scenariuszem (zwykła automatyzacja).',
-  'Dla przepływów z modelem AI ustal, czy to użycie wewnętrzne, czy zewnętrzny agent. Sprawdź, czy narzędzie (na przykład n8n) obsługuje serwery Google MCP lub gwscli: dla zewnętrznych agentów to wymóg, a dla użycia wewnętrznego dokumenty Google nie są zgodne (zobacz niżej). W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska w tej sprawie, więc zajrzyj do dokumentacji i changelogu narzędzia przed 1 lutego 2027.',
+  'Dla przepływów z modelem AI ustal, czy to użycie wewnętrzne, czy zewnętrzny agent. Dla zewnętrznych agentów Google MCP lub gwscli to wymóg, a dla użycia wewnętrznego dokumenty Google nie są zgodne (zobacz niżej). Jeśli agent w n8n wysyła pocztę, sprawdź to w pierwszej kolejności. Węzeł MCP Client ma transport HTTP Streamable, a w poświadczeniu MCP OAuth2 po wyłączeniu „Register Client Automatically” można wpisać klienta OAuth Google. W kodzie z 2 grudnia 2026 klient n8n nie zgłasza jednak obsługi okna potwierdzenia (form elicitation). Dla takich klientów Google ma punkt /mcp/v1self, który w Gmail nie zawiera narzędzi send_message, reply i forward; tworzenie szkicu (create_draft) jest dostępne. Połączenia nie testowano.',
   'Jeśli wywołujesz Gmail MCP z własnego klienta OAuth, sprawdź w Google Auth Platform opcję „Use this client for an AI-powered agent”. Od 11 listopada 2026 serwery MCP Workspace odrzucają żądania z niezaznaczonych klientów. Jeśli na istniejącym kliencie nie da się jej włączyć (według release notes klienci nieoznaczeni do 12 listopada 2026 pozostają nieagentowi), utwórz nowego. Funkcje inne niż agentowe zostaw na osobnym kliencie.',
   'Sprawdź zużycie w dashboardzie limitów i do 1 kwietnia 2027 zdecyduj, czy projekt zostaje na Standard Tier, przechodzi na Scaled Tier, czy kwalifikuje się do wyjątku „internal use”.',
   'Przejrzyj retencję danych (logi, bazy wektorowe, pamięć agenta) pod kątem zakazów z Addendum: 30 dni dla „Google Technical Information”, brak danych po odłączeniu narzędzia, brak trenowania modeli.',
@@ -81,7 +89,7 @@ const openQuestions = [
   'Nie jest jasne, czy aby pominąć MCP w użyciu wewnętrznym, trzeba formalnie włączyć wyjątek „internal use”, ani jak traktować własnego agenta na prywatnym koncie Gmail.',
   'W przejrzanych stronach nie ma przykładu pokazującego, czy stały scenariusz z jednym krokiem AI jest „sterowany” przez model, ani czym są „podobne narzędzia dostępu” ze strony o poziomach użycia.',
   'Strona Addendum nie podaje daty wejścia w życie (jest tylko data ostatniej modyfikacji: 24 listopada 2026). Termin 1 lutego 2027 pochodzi z release notes Gmaila i ze strony o poziomach użycia.',
-  'W przejrzanej dokumentacji n8n nie znaleziono oficjalnego stanowiska o tych zmianach ani opisu połączenia z Gmail MCP.',
+  'Nie znaleziono oficjalnego stanowiska n8n o tych zmianach ani instrukcji połączenia z Gmail MCP. Nie sprawdzono działającego połączenia, listy gotowych serwerów MCP w n8n ani zachowania punktu /mcp/v1, gdy klient nie obsługuje potwierdzeń.',
 ];
 
 const articleSchema = JSON.stringify({
