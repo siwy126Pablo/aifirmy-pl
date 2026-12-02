@@ -1486,6 +1486,21 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.60] — 2026-12-02
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** Do 20:28 czasu polskiego żaden scraper tego dnia nie ruszył, więc po „ok” Pabla wszystkie cztery uruchomione ręcznie (`workflow_dispatch`). 6 wpisów w kolejce, duplikatów po nazwie i adresie w `tools` nie znaleziono.
+- ✅ **Atelier Social** (odrzucony przez AI, fałszywy negatyw) przywrócony i poprawiony (`atelier-social`, poprzednio `atelier-social-mcp`): nazwa, link, logo, opis, „Najlepsze dla”, `price_note`; freemium → paid; RODO, DPA i hosting UE NULL, AI Act `limited`, z dowodami i notką.
+- ✅ **Odrzucone (5):** StoreBuilder AI (gotowe sklepy dropshippingowe dla początkujących), Everygen AI (nakładka na modele wideo i obrazu, B2C), Compunity (lokalne wyszukiwanie plików do użytku osobistego, interfejs po niemiecku), Warpspec (wpis na blogu o własnym narzędziu jednej osoby), Amazon Ergo (model, nie produkt).
+- Po zmianach zatwierdzonych: 393.
+- **Sprawdzone po deployu (Chrome):** `/narzedzia/atelier-social/` zwraca 200, ma logo, „W skrócie”, kafle zgodności i AI Act; stary slug 404. Ten deploy objął też zapisane wcześniej w bazie zmiany z drugiej partii #385 (Docsumo, Finseo, Glean, Hornetsecurity); tych stron nie sprawdzano.
+
+### Odkrycia / problemy
+- Uruchomienia z harmonogramu GitHub Actions się opóźniały; 2.12 od 16:26 UTC trwał też incydent po stronie GitHub (nie tłumaczy braku uruchomień wcześniej w ciągu dnia).
+- YC: 1 błąd (timeout `sb_get` przy sprawdzaniu duplikatu, larkagents.com). Bez skutku: Lark jest już w katalogu.
+
+---
+
 ```
 ## [v0.X] — [data]
 
