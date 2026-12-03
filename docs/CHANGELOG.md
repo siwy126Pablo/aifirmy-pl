@@ -1557,6 +1557,20 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.65] — 2026-12-03
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** Do ok. 20:30 czasu polskiego Hacker News, BetaList i Product Hunt nie ruszyły z harmonogramu, więc po „ok” Pabla wszystkie cztery scrapery uruchomione ręcznie (`workflow_dispatch`). 2 wpisy w kolejce, 0 odrzuconych przez AI, duplikatów po nazwie i adresie w `tools` nie znaleziono.
+- ✅ **Waku Memory** (`waku-memory`, poprzednio `waku-agent`): nazwa, link, logo, cena, opis, „Najlepsze dla”; hosting UE ✗ (dane w USA), RODO i DPA NULL, AI Act `minimal`, z dowodami.
+- ✅ **Chui** (`chui`): link, logo, cena, opis, „Najlepsze dla”; RODO ✓, DPA ✓, hosting UE NULL, AI Act `minimal` (rozpoznawania mówców wg załącznika III nie oceniano), z dowodami.
+- Po zmianach zatwierdzonych: 395.
+- **Sprawdzone po deployu (Chrome):** `/narzedzia/waku-memory/` i `/narzedzia/chui/` zwracają 200, mają logo, „W skrócie” i kafle zgodności; `/narzedzia/waku-agent/` 404.
+
+### Odkrycia / problemy
+- Harmonogram GitHub Actions spóźnia się coraz bardziej. Start Hacker News (cron 0:00 UTC = 1:00 czasu polskiego): 27–30.11 ok. 6:50–8:00, 1.12 15:34, 2.12 21:20, 3.12 do ok. 20:30 brak. Przyczyny nie ustalono; na razie ręczne uruchomienie przy moderacji, bez osobnego zadania.
+
+---
+
 ```
 ## [v0.X] — [data]
 
