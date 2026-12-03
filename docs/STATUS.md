@@ -1,5 +1,5 @@
 # 📊 STATUS.md — aifirmy.pl
-> Ostatnia aktualizacja: 2026-11-25
+> Ostatnia aktualizacja: 2026-12-03
 
 ---
 
@@ -357,6 +357,14 @@ Search Console pokazywał konsekwentny wzrost ruchu, ale GA4 uparcie pokazywał 
 
 ---
 
+## 📝 Poradnik „Google MCP od 1.02.2027” (ADR-018, zadanie #419)
+
+- Strona https://aifirmy.pl/poradniki/google-mcp-agenci-ai/ opublikowana 1.12, poprawiona 2.12; 3.12 po lekturze źródeł przez Pabla wróciło zdanie o weryfikacji przez redakcję.
+- 3.12 zgłoszona do indeksowania w GSC (wcześniej adres był Google nieznany).
+- Kontrola 10.01.2027: mniej niż 10 kliknięć na ten adres = brak dalszych tekstów na ten temat.
+
+---
+
 ## 📈 Trend ruchu (Search Console, kontrole cotygodniowe)
 
 | Data | Kliknięcia | Wyświetlenia | Zindeksowane strony |
@@ -369,6 +377,7 @@ Search Console pokazywał konsekwentny wzrost ruchu, ale GA4 uparcie pokazywał 
 | poprzednie 28 dni (do ~22.08) | 8 | 940 | — |
 | 19.09 (okno 28 dni) | 11 | 1 751 | — |
 | 11.10 (okno 28 dni: 11.09–08.10) | 8 | 477 | — |
+| 03.12 (okno 28 dni, od 04.11) | 4 | 298 | — |
 
 > ⚠️ **Okno czasowe kolumny "Kliknięcia" dla wierszy do ~30.08 jest niepewne** — nie wiadomo, czy to były 7 czy 28 dni. Wiersz "~30.08" (15 kliknięć) nie pasuje ani do okna 7 dni, ani do okna 28 dni względem sąsiednich potwierdzonych punktów — oznaczony jako niewiarygodny, nie usuwać z historii, ale nie traktować jako porównywalny punkt trendu. Od 19.09 zapisywać okno razem z liczbą (7 czy 28 dni).
 

@@ -1571,6 +1571,16 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.66] — 2026-12-03
+
+### Poradnik Google MCP: weryfikacja przez redakcję (#419)
+
+- Pablo przeczytał źródła Google w oryginale (Addendum, quota-usage-tiers, quota-dashboard, configure-mcp-server, release notes 12.10 i 24.11, mcp-server-tools) i nie zgłosił uwag.
+- Na stronę wróciły słowa „i zweryfikowano przez redakcję” (ADR-018). Reszta treści i data „stan na 2 grudnia 2026” bez zmian.
+- URL zgłoszony do indeksowania w GSC. Cała domena, 28 dni od 4.11: 4 kliknięcia / 298 wyświetleń (28 dni do 8.10: 8 / 477).
+
+---
+
 ```
 ## [v0.X] — [data]
 
