@@ -1581,6 +1581,16 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.67] — 2026-12-03
+
+### SEO: hipoteza „regeneracja 13–19.09 → spadek wyświetleń” odrzucona (#352)
+
+- Porównanie GSC (8–21.09 vs 25.09–8.10): bez wyświetleń zostało 19 z 23 regenerowanych stron (83%) i 79 z 90 pozostałych stron narzędzi (88%).
+- 72% ubytku netto przypada na strony, których nie regenerowano.
+- Przyczyna spadku nadal nieustalona. Bez zmian w kodzie i treściach; szczegóły i ograniczenia: `SEO.md`, sesja 2026-12-03.
+
+---
+
 ```
 ## [v0.X] — [data]
 

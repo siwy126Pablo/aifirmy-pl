@@ -383,7 +383,7 @@ Search Console pokazywał konsekwentny wzrost ruchu, ale GA4 uparcie pokazywał 
 
 **Wyświetlenia rosną (940 → 1 751 w oknie 28 dni, +86%), kliknięcia płaskie (8 → 11)** — nie należy mówić o "konsekwentnym wzroście ruchu" bez rozróżnienia tych dwóch metryk; CTR realnie spada. Ciekawy wzorzec: strony narzędzi z tytułem zawierającym starą + nową nazwę po rebrandingu (np. "Brevo (dawniej Sendinblue)") notują nieproporcjonalnie duży wzrost wyświetleń — możliwy sygnał do świadomego stosowania przy innych narzędziach po zmianie nazwy.
 
-**Spadek wyświetleń (pomiar 11.10, katalog: 309 zatwierdzonych narzędzi):** spadek zaczął się 15–16.09 i postępował stopniowo do 22.09. Liczba stron z wyświetleniami spadła ze 125 do 36 (8–21.09 vs 25.09–8.10); utracone strony były na pozycjach 13–57. Inspekcja URL, sitemapa i przekierowania 301 są OK — brak przyczyny technicznej. Zmiana HTTPS (21.09) i spam update Google (24.09) nastąpiły po początku spadku, więc nie są jego przyczyną.
+**Spadek wyświetleń (pomiar 11.10, katalog: 309 zatwierdzonych narzędzi):** spadek zaczął się 15–16.09 i postępował stopniowo do 22.09. Liczba stron z wyświetleniami spadła ze 125 do 36 (8–21.09 vs 25.09–8.10); utracone strony były na pozycjach 13–57. Inspekcja URL, sitemapa i przekierowania 301 są OK — brak przyczyny technicznej. Zmiana HTTPS (21.09) i spam update Google (24.09) nastąpiły po początku spadku, więc nie są jego przyczyną. **03.12 (#352):** hipoteza, że spadek wywołała regeneracja opisów 13–19.09, odrzucona (regenerowane i pozostałe strony spadły tak samo); przyczyna nadal nieustalona — SEO.md, sesja 2026-12-03.
 
 **Pierwszy zaobserwowany zewnętrzny backlink** (23.08): `piperic.com` linkuje do wpisu o Descript.
 

@@ -367,6 +367,45 @@ workflowów po migracji na Ubuntu 26 (od 19.10); dalszy wzrost indeksacji w Bing
 
 **Zauważone, niesprawdzone:** raport „Indeksowanie stron” pokazuje 1 stronę z błędem serwera (5xx).
 
+### Sesja 2026-12-03 (hipoteza: regeneracja 13–19.09 a spadek wyświetleń, #352)
+
+**Hipoteza:** strony regenerowane przez panel w tygodniu 13–19.09 to te, które straciły wyświetlenia.
+**Wynik: odrzucona** — regenerowane spadły tak samo jak pozostałe.
+
+**Dane:**
+- Regenerowane: `tools.ai_verified_at` 15–19.09 (czas polski) = 50 wpisów, z czego 3 nowe z 19.09 pominięte
+  (`onecli`, `lark`, `invertix`). Zostaje 47 stron (44 dziś zatwierdzone + 3 później odrzucone: `otis`, `airdows`,
+  `mailadept`). `ai_verified_at` trzyma tylko ostatnią weryfikację, a ręczne edycje w panelu go nie ustawiają.
+- GSC, cała domena, Skuteczność → Strony: 8–21.09 kontra 25.09–8.10 (140 adresów; odczyt 03.12).
+
+| Grupa | Stron z wyświetleniami 8–21.09 | z nich bez wyświetleń 25.09–8.10 | Wyświetlenia tych stron |
+|---|---|---|---|
+| Regenerowane | 23 | 19 (83%) | 127 → 4 |
+| Pozostałe strony narzędzi | 90 | 79 (88%) | 414 → 15 |
+| Usunięte 13–19.09 (7 wpisów) | 4 | 3 | 10 → 1 |
+| Inne (główna, kategorie, `/narzedzia/`, premium, kontakt) | 8 | 3 | 35 → 12 |
+| Razem | 125 | 104 | 586 → 32 |
+
+- Z uwzględnieniem stron, które pojawiły się dopiero w drugim oknie: 586 → 65 wyświetleń, 125 → 36 stron
+  (liczby stron zgodne z diagnozą z 11.10; suma po stronach jest inna niż suma dla domeny: 563 → 57).
+- Ubytek netto 521 wyświetleń: 374 (72%) na nieregenerowanych stronach narzędzi, 121 (23%) na regenerowanych.
+- Podział wg wyświetleń 8–21.09 (bez wyświetleń w drugim oknie / wszystkie), regenerowane kontra pozostałe:
+  1–2: 11/13 i 45/51; 3–9: 5/6 i 23/27; 10 i więcej: 3/4 i 11/12.
+
+**Dane dzienne (cała domena):** 8–15.09: 33–64 wyświetleń dziennie; 16.09: 43, 17.09: 34, 18.09: 29, 19.09: 26,
+20.09: 15, 21.09: 25, 22.09: 7, 23.09: 1. Pierwszy dzień poniżej wcześniejszego zakresu to 18.09. Regenerowane
+treści wchodziły na produkcję partiami z deployami 15–19.09 (3, 7, 16, 20 i 1 stron), więc sam termin ani nie
+potwierdza, ani nie wyklucza hipotezy. Rozstrzyga porównanie grup.
+
+**Ograniczenia:** małe liczby (mały efekt regeneracji byłby niewykrywalny); grupa porównawcza nie jest „nietknięta”:
+14.09 (deploy 21:27 UTC) zmienił się szablon wszystkich stron narzędzi (RODO/DPA/hosting UE: trzy stany,
+„Nie zweryfikowano” w kaflach i FAQ). Tego porównanie nie testuje i przyczyna spadku pozostaje nieustalona.
+
+**Zauważone przy okazji:** 3.09 był jednodniowy skok do 540 wyświetleń (sąsiednie dni: 45–46). Mieści się w oknie
+28 dni do 19.09 (1 751 wyświetleń), więc zawyża tamten punkt odniesienia.
+
+**Decyzja:** bez zmian w treściach i kodzie; regeneracji nie cofamy.
+
 ---
 
 *Utworzono: 2026-09-13. Aktualizuj po każdej sesji SEO — nowa sekcja na dole, nie nadpisuj historii.*
