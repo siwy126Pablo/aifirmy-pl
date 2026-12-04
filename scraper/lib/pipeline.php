@@ -4,6 +4,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/supabase.php';
 require_once __DIR__ . '/openai.php';
 require_once __DIR__ . '/logging.php';
+require_once __DIR__ . '/filters.php';
 
 // Wspólny końcowy odcinek dla HN/BetaList/Product Hunt: dedup po source_url →
 // OpenAI → insert do scrape_queue. $rawDesc (BetaList/PH: summary z feedu Atom,
@@ -123,6 +124,12 @@ function enqueue_candidate(
         scraper_log('info', 'Kategoria prawie zgodna z listą, zmapowana: „' . $rawCategory . '” → „' . $category . '”', [
             'source_url' => $url,
         ], $runId);
+    }
+    // Filtr B2C i „uncensored” (#314) przed kontrolą kategorii — powód filtra jest ważniejszy.
+    $filterReason = $isRealProduct ? run_content_filter($name, $url, $rawDesc ?? '', $runId) : null;
+    if ($filterReason !== null) {
+        $isRealProduct = false;
+        $errorMsg = $filterReason;
     }
     if ($isRealProduct && $category === null) {
         $isRealProduct = false;

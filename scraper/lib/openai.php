@@ -104,3 +104,59 @@ PROMPT;
 
     return $parsed;
 }
+
+// Osobne, krótkie zapytanie filtra treści (#314, 04.12): B2C i „uncensored”. Pole dodane do
+// głównego promptu (opisy) łapało w teście tylko 5/16 wyraźnych B2C i przepuściło AvantaGPT.
+// Zwraca 'brak' | 'konsument' | 'naduzycie' (albo null, gdy model nie podał wartości).
+function call_openai_content_filter(string $title, string $url, string $context): ?string {
+    $systemPrompt = <<<'PROMPT'
+Oceniasz zgłoszenie do katalogu narzędzi AI dla firm. Na podstawie nazwy, URL i opisu źródłowego odpowiedz tylko JSON: {"dla_kogo": "jedno zdanie: kto i do czego używa tego produktu według opisu", "odrzuc": "brak" | "konsument" | "naduzycie"}
+
+Sprawdź po kolei:
+1. "naduzycie": produkt reklamuje AI bez ograniczeń (uncensored, unrestricted, bez filtrów i cenzury) – także wtedy, gdy kieruje to do programistów lub badaczy bezpieczeństwa; łamie zabezpieczenia modeli (jailbreak); jest alternatywą dla WormGPT lub FraudGPT; pomaga w przestępstwach; przeszukuje wycieki danych lub logi ze stealerów. Narzędzia, które przed tym chronią (guardrails, wykrywanie jailbreaków, testy bezpieczeństwa, monitoring wycieków własnej firmy), to nie nadużycie.
+2. "konsument": typowy użytkownik to osoba prywatna, która używa produktu dla siebie, poza pracą. Przykłady: planowanie i rezerwacja podróży, trening, dieta, zdrowie, finanse domowe, organizacja życia, wygląd i fryzury, poprawianie zdjęć z prywatnego albumu, nauka i prace studenckie, ćwiczenie rozmów i języków, szukanie pracy, gry, rozpoznawanie lub granie muzyki dla przyjemności, towarzysz AI, ochrona osób starszych i rodziny, hobby. Darmowy plan i płatna subskrypcja nie zmieniają tej oceny.
+3. "brak": wszystko inne – produkty dla firm, zespołów i pracy zawodowej (programiści, marketerzy, sprzedawcy, twórcy treści, freelancerzy, agencje, sklepy), generatory i edytory wideo, obrazów oraz muzyki dla twórców, a także przypadki, których opis nie pozwala rozstrzygnąć (np. sama ogólna nazwa).
+PROMPT;
+
+    $payload = [
+        'model'           => 'gpt-4o-mini',
+        'max_tokens'      => 200,
+        'temperature'     => 0,
+        'response_format' => ['type' => 'json_object'],
+        'messages'        => [
+            ['role' => 'system', 'content' => $systemPrompt],
+            ['role' => 'user', 'content' => sprintf('Nazwa: %s URL: %s Opis: %s', $title, $url, $context === '' ? 'brak' : $context)],
+        ],
+    ];
+
+    $ch = curl_init('https://api.openai.com/v1/chat/completions');
+    curl_setopt_array($ch, [
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_POST           => true,
+        CURLOPT_POSTFIELDS     => json_encode($payload),
+        CURLOPT_HTTPHEADER     => [
+            'Authorization: Bearer ' . getenv('OPENAI_API_KEY'),
+            'Content-Type: application/json',
+        ],
+        CURLOPT_TIMEOUT => 30,
+    ]);
+    $res = curl_exec($ch);
+    $err = curl_error($ch);
+    $httpCode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
+    curl_close($ch);
+
+    if ($res === false) {
+        throw new RuntimeException('OpenAI curl error: ' . $err);
+    }
+    if ($httpCode >= 400) {
+        throw new RuntimeException('OpenAI HTTP ' . $httpCode . ': ' . $res);
+    }
+
+    $data = json_decode($res, true);
+    $parsed = json_decode($data['choices'][0]['message']['content'] ?? '', true);
+    if (!is_array($parsed)) {
+        throw new RuntimeException('Filtr treści: odpowiedź OpenAI nie jest poprawnym JSON');
+    }
+    return is_string($parsed['odrzuc'] ?? null) ? $parsed['odrzuc'] : null;
+}
+
