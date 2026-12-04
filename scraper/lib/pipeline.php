@@ -126,13 +126,10 @@ function enqueue_candidate(
         ], $runId);
     }
     // Filtr B2C i „uncensored” (#314) przed kontrolą kategorii — powód filtra jest ważniejszy.
-    $filterReason = content_reject_reason($name . ' ' . ($rawDesc ?? ''), $ai['odrzuc'] ?? null);
-    if ($isRealProduct && $filterReason !== null) {
+    $filterReason = $isRealProduct ? run_content_filter($name, $url, $rawDesc ?? '', $runId) : null;
+    if ($filterReason !== null) {
         $isRealProduct = false;
         $errorMsg = $filterReason;
-        scraper_log('info', $filterReason . ' — wpis do „Odrzucone przez AI”', [
-            'source_url' => $url,
-        ], $runId);
     }
     if ($isRealProduct && $category === null) {
         $isRealProduct = false;

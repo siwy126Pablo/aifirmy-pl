@@ -85,13 +85,10 @@ function run_yc_oss_pilot(string $runId): array {
         $isRealProduct = ($ai['is_real_product'] ?? null) === true;
         // Filtr B2C i „uncensored” (#314), ten sam co w pipeline.php.
         $errorMsg = null;
-        $filterReason = content_reject_reason($name . ' ' . $sourceContext, $ai['odrzuc'] ?? null);
-        if ($isRealProduct && $filterReason !== null) {
+        $filterReason = $isRealProduct ? run_content_filter($name, $website, $sourceContext, $runId) : null;
+        if ($filterReason !== null) {
             $isRealProduct = false;
             $errorMsg = $filterReason;
-            scraper_log('info', $filterReason . ' — wpis do „Odrzucone przez AI”', [
-                'source_url' => $website,
-            ], $runId);
         }
         $stage = $isRealProduct ? 'ai_done' : 'ai_rejected';
         if (!$isRealProduct) {

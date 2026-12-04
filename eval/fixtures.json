@@ -682,5 +682,941 @@
 "n": "YAFL",
 "u": "https://yafl.dev",
 "d": "YAFL pozwala na bezpieczne przesyłanie plików do agenta na dowolnej maszynie, co ułatwia zarządzanie danymi. Użytkownicy mogą szybko otrzymywać pliki z powrotem, a komunikacja jest zaszyfrowana po stronie klienta."
+},
+{
+"g": "holdout_odrzucone",
+"n": "1stContact.ai",
+"u": "https://1stcontact.ai/",
+"d": "1stContact.ai is an AI-powered CRM that includes business coaching and IMPACT TOOLS on all plans. We are not just a technology company; we also help improve your people and processes at launch. We unify voice AI, SMS, email, and pipeline management so you can capture, qualify, and convert more leads. It answers calls 24/7, follows up automatically, and books appointments while keeping every conversation in one contact record. Built for business owners and agencies, it offers white-label workspaces, automation, and onboarding support, helping you replace multiple tools and run sales, marketing, and scheduling from a single platform. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "AI Agent Teams",
+"u": "https://betalist.com/startups/ai-agent-teams",
+"d": "Agencies and consultants can sell AI employees to business clients under their own name, colors, and domain. Each customer receives a workspace where teams handle ongoing research, marketing, sales support, and operations using computers, files, and connected tools. A lead agent coordinates specialists and checks routine work. Customers set direction and get briefings through Voice Manager. You set the monthly price and keep your markup. Customers pay through your Stripe account, and the platform share is taken from each payment, so you don't need to pre-fund a wallet. Setup includes a branded portal, optional custom domain, and subscription controls, with technical support for the hosted View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "AI Bridge",
+"u": "https://aibridge.sh/",
+"d": "AI Bridge runs Claude Code, Codex, Grok, and OpenCode side by side on your Mac, each in a real CLI terminal using your own subscription. You can group your agents like a team, by department, or by what each one owns. Open a Kubernetes cluster or talk to your database in plain words right beside them. Prefer terminals? The Grid puts them all on one wall, with cluster and database chats where you need them. Open as many windows as you like and put agents in Slack that reply when you approve. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "AI Tool Hunt",
+"u": "https://aitoolhunt.online/",
+"d": "AI Tool Hunt is a directory that helps you discover, compare, and use AI tools, machine learning models, robots, and devices all in one place. It has thousands of listings with clear categories, pricing info, and concise summaries so you can quickly find solutions for coding, design, analytics, automation, and more. You can explore daily video breakdowns and browse by category to evaluate options and choose the right AI for your workflow with confidence. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "AI Web Maker",
+"u": "https://aiwebmaker.co/",
+"d": "AI Web Maker builds a complete business website from a short description and gets it live quickly. It generates pages, copy, images, and branding, then deploys everything with included hosting to skip setup and coding. The platform includes blog and social automation, an AI chatbot, email campaigns, lead capture, and contact forms in one dashboard. Use built-in AI SEO tools to keep content fresh and improve rankings, then publish on your domain and grow with minimal effort. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "AI-Primed",
+"u": "https://ai-primed.com/",
+"d": "AI-Primed assesses how AI agents access and understand your website, then delivers concrete fixes to improve agentic readiness. It tests reach, readability, and citability like crawlers from ChatGPT, Claude, Gemini, and Perplexity do, grading results across eight categories. AI-Primed provides ready-to-use files such as robots rules, llms.txt, and JSON-LD, plus monitoring and alerts so you can verify improvements and keep your site visible to assistants that drive buyer decisions. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Aircad – Professional drafting and 3D modeling in the browser",
+"u": "https://aircad.com",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Amazon Ergo",
+"u": "https://www.producthunt.com/products/amazon-ergo",
+"d": "Amazon's open-weight coding AI at 400+ tokens/sec Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "AppuBot",
+"u": "https://www.producthunt.com/products/appubot",
+"d": "AI teammates that use your real apps, on your Mac or cloud Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Attest – Test what AI agents do, not just what they say",
+"u": "https://attest-framework.github.io/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Best Launch Directories",
+"u": "https://bestlaunchdirectories.com/",
+"d": "Best Launch Directories compiles product launch platforms, startup directories, and AI tool lists into a single, filterable table. It shows each site’s Ahrefs Domain Rating, Majestic Trust Flow and Citation Flow, Moz Domain and Page Authority, Spam Score, estimated traffic, submission cost, and link type. You can search, filter, and sort to choose where to launch. Directory owners can list once with options for featured placement. A free launch playbook guides your campaign from preparation to post-launch. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "BetterLaunch",
+"u": "https://betterlaunch.co/",
+"d": "BetterLaunch is a curated launch directory that helps makers showcase products and helps buyers discover what's worth using. The site lists new and featured launches across categories like AI, design, productivity, marketing, and developer tools, with concise pitches, links, and visuals for each product. Founders gain visibility without heavy marketing, while visitors can browse, filter, and follow weekly leaderboards to find quality tools fast. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Business AI Finder",
+"u": "https://businessaifinder.com/",
+"d": "Business AI Finder tracks what AI tools for small businesses actually cost. Each plan includes a price history with dated records, and every record links to its source, either the vendor's pricing page or an archived copy. It covers 70 AI phone answering services and 24 AI customer service agents. For phone answering, you can enter your call volume to see an estimated monthly cost where pricing is published. Publishers can embed the live comparison in their own articles with a free widget, which requires no account, API key, or revenue share. Comparing on the site is also free. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Canva MCP",
+"u": "https://www.producthunt.com/products/canva",
+"d": "Turn any AI agent into a creative powerhouse Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Carry – Save every AI conversations as Markdown, in a folder you Own",
+"u": "https://carry.md/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
+"u": "https://clawvet.vercel.app/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "ClipsPal",
+"u": "https://www.producthunt.com/products/clipspal",
+"d": "AI video editor that edits your talking-head videos Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Codiclens",
+"u": "https://www.producthunt.com/products/codiclens-local-ai-powerd-mac-launcher",
+"d": "Local AI powerd Mac launcher and file finder Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+"u": "https://compunity.ai/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Confidential Cloud",
+"u": "https://www.producthunt.com/products/confidential-cloud",
+"d": "Private AI cloud that can't see your stuff Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "ControlTheRoom.ai",
+"u": "https://controltheroom.ai/",
+"d": "ControlTheRoom.ai provides meeting prep for sellers handling complex enterprise deals. It analyzes over 35 sources using 17 frameworks to deliver a brief in about five minutes covering deal health, stakeholder psychology, competitive gaps, risk exposure, and a meeting playbook. There are three brief types for outreach, the meeting, and partnership deals, plus an AI Coach to help pressure-test your talking points. It's designed for people closing $500K to $5M deals with five or more stakeholders. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "CrestlineSocial Free Creator Tools",
+"u": "https://crestlinesocial.com/tools/",
+"d": "Most free creator tools require an account or extensions and often show made-up numbers. These tools do not. The YouTube rank tracker runs a real signed-out search for your keyword in one of 33 countries, showing where your video ranks among about 100 results plus the videos above it. Hashtag generators count the tags used by top videos. There are also live subscriber and follower counts, a YouTube money calculator, giveaway pickers for YouTube and Instagram, a thumbnail downloader, and username tools. In total, 22 free tools are available in the browser without sign-up. The company also sells growth packages, but the tools remain free. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "crystl",
+"u": "https://www.producthunt.com/products/crystl-multitasking-terminal",
+"d": "multitasking terminal for AI coding agents, built for macOS Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Cue",
+"u": "https://www.producthunt.com/products/cue-voice-keyboard",
+"d": "AI meeting notes, prep Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Dekho UI Models",
+"u": "https://www.producthunt.com/products/dekho-ui-models",
+"d": "On-device icon recognition models for desktop agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "EcomAgentTools",
+"u": "https://ecomagenttools.com/",
+"d": "EcomAgentTools organizes and reviews ecommerce-focused AI agents, skills, prompts, and SaaS tools to help you pick the right stack for your store. It structures options by real seller workflows—from market research and product content to conversion, marketing, retention, supply chain, profit, and automation. It shows what each tool does, costs, and where human verification is needed. Use the matcher, curated rankings, and guides to evaluate solutions with less noise and more context. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Enrichable by Context.dev",
+"u": "https://www.producthunt.com/products/context-dev",
+"d": "Open-source AI spreadsheet for data enrichment Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Fedora Linux 45",
+"u": "https://www.producthunt.com/products/fedora-linux-45",
+"d": "GNOME 51: Wayland fixes, oo7 keys, and modern toolchains. Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Fleetify",
+"u": "https://www.producthunt.com/products/fleetify",
+"d": "Open-source command center for your AI coding agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+"u": "https://fleetlayer.ai/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Flurra",
+"u": "https://www.producthunt.com/products/flurra",
+"d": "Ask Claude or ChatGPT to edit your videos Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Flux 3 AI",
+"u": "https://flux3-ai.com/",
+"d": "Flux 3 AI is a browser-based creative workspace for generating and editing images and producing video with native audio. Built on a unified multimodal model, it lets you move from text prompts or visual references to finished visuals and clips in one place. You can create photorealistic shots, transform images, guide motion with keyframes, and produce multilingual dialogue and sound alongside video, streamlining campaigns, storyboards, and social content in a single workflow. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Freeport Markets",
+"u": "https://www.producthunt.com/products/freeport-markets",
+"d": "Our proprietary AI finds the top onchain wallets to copy Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "frwrd.to",
+"u": "https://www.producthunt.com/products/frwrd-to",
+"d": "Your link in bio, sorted by your AI in one message Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "GAtrends",
+"u": "https://www.producthunt.com/products/gatrends",
+"d": "Spike alerts for your keywords in Telegram, Claude, ChatGPT Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "GPT Plus Recharge",
+"u": "https://gpt-plus.ai/",
+"d": "GPT Plus Recharge lets users top up ChatGPT Plus and Pro on their own accounts without needing a US-dollar card or password. The subscription plan matches what you'd get by subscribing directly. The process takes minutes with order tracking, offers a 30-day warranty, and clear pricing: Plus about $21.97, Pro 10x about $118.77, Pro 20x about $204.87. Unused codes can be fully refunded, failed top-ups are refunded automatically, and company invoices are available. Human support is available daily from 8:30 to 24:00 (UTC+8). The service supports Codex, Cursor, Gemini, and Grok. It is run by HONG KONG AIGC LIMITED, an independent third-party service not affiliated with OpenAI. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Hai",
+"u": "https://www.producthunt.com/products/hai-4",
+"d": "Your AI assistant that actually makes the phone call Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Hashference",
+"u": "https://www.producthunt.com/products/hashference",
+"d": "Fund 45+ top AI models using your idle CPU/GPU compute Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Inba",
+"u": "https://www.producthunt.com/products/inba",
+"d": "A group chat where your AI agents share context Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Infino AI",
+"u": "https://www.producthunt.com/products/infino-ai",
+"d": "Search, vectors and SQL over one Parquet copy, for agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Jev Cards, Can you beat a vision model at a picture quiz?",
+"u": "https://jevcards.com",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Juncts",
+"u": "https://www.producthunt.com/products/juncts",
+"d": "Superhuman for your DMs, with AI that triages and drafts Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Kogvio 2.0",
+"u": "https://www.producthunt.com/products/kogvio",
+"d": "The System-Wide AI Vision Copilot Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Launches",
+"u": "https://launches.app/",
+"d": "Launches is a weekly product launch board where makers can submit products any day and the community votes throughout the week. Each week features a curated list, with the highest-voted products rising to the top by the end of the voting period. The site focuses on simple discovery and fair visibility, making it easy to browse current launches, support favorites, and gain traction with an engaged audience. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "LeaseWire",
+"u": "https://www.producthunt.com/products/leasewire",
+"d": "Lease abstraction, wired to your model. Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "MAGI-2",
+"u": "https://www.producthunt.com/products/magi-1",
+"d": "Sand AI's 480B model for cinematic video generation Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "MeetFolks",
+"u": "https://www.producthunt.com/products/meetfolks",
+"d": "AI Notetaker for In-Person Meetings Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Microsoft IQ",
+"u": "https://www.producthunt.com/products/microsoft-365",
+"d": "Give AI agents a shared understanding of your business Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Mitra MCP",
+"u": "https://www.producthunt.com/products/mitra-5",
+"d": "Give your AI agents access to your personal phone line Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Mobile Agent Testers",
+"u": "https://www.producthunt.com/products/mobile-agent-testers",
+"d": "Free open-source AI agents that beta-test your app on phones Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Modellix.ai",
+"u": "https://www.modellix.ai/",
+"d": "Modellix.ai provides one API key for every leading AI image, video, and audio model, plus top large language models (LLMs). It offers transparent pay-as-you-go pricing and includes a browser Playground for easy testing and use. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "ModelPiper",
+"u": "https://modelpiper.com/",
+"d": "ModelPiper is an AI platform for Mac that lets you run local and cloud models with voice, automation, and over 460 MCP tools. Its main app, ToolPiper, replaces complex AI setups and includes an Ollama-compatible runner, security features, an agentic credential system, and on-device voice functions. ModelPiper prioritizes local execution and privacy while allowing cloud models when you choose. You can start free and add pro features for creation, automation, and team governance. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "MyClaw 3.0",
+"u": "https://www.producthunt.com/products/myclaw-3-0",
+"d": "Build an always-on AI team with shared memory Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Nod by n8n",
+"u": "https://www.producthunt.com/products/n8n-io",
+"d": "Open source personal agent with its own computer Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Offstage Cloud",
+"u": "https://www.producthunt.com/products/offstage-cloud",
+"d": "On-demand macOS sandboxes for AI agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "OLVA.ai",
+"u": "https://olva.ai/",
+"d": "OLVA delivers live meeting intelligence without joining your call as a bot. It captures audio from your device to provide real-time transcription, automatic question detection, instant answers from your documents, and live coaching during Zoom, Meet, Teams, and in-person conversations. OLVA supports multilingual meetings, generates summaries and action items, keeps a searchable meeting memory, and can turn sessions into editable PowerPoint decks for easy follow-up. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Open Source Solana Wallet",
+"u": "https://www.producthunt.com/products/open-source-solana-wallet",
+"d": "Your own keys, your very own network Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Ottante",
+"u": "https://www.producthunt.com/products/ottante",
+"d": "Checks the work your AI agents did, right on your Mac Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "PasteGuard for Mac",
+"u": "https://www.producthunt.com/products/pasteguard-2",
+"d": "Keep secrets and personal data out of AI chats Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Plango",
+"u": "https://www.producthunt.com/products/plango",
+"d": "Plango lets your AI agents work all night - safely Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Ploid",
+"u": "https://www.producthunt.com/products/ploid",
+"d": "People search for AI agents, across 2B+ profiles Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Pressonify.ai",
+"u": "https://pressonify.ai/",
+"d": "Be the source AI search cites. Tell Pressonify your news and get a press release drafted in minutes. Approve the exact text and it goes live within minutes on its own page, with structured data and machine-readable files that AI crawlers can read. Then a tracker checks AI answer engines and shows you whether they cite your release. Pay per release, no subscription: €9.95 for your first, then €49.95. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Proc-CLI – An agent-friendly CLI tool for process and port management",
+"u": "https://proc-cli.com/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Quady3D AI",
+"u": "https://quady3d.com/",
+"d": "Quady3D AI is a browser-based workspace that turns images, text prompts, sketches, or multiple reference views into 3D models you can inspect. Creators can select an AI 3D model and settings, check the credit cost before generation, rotate and examine results, refine assets with 3D tools, and download files for each workflow. It supports game assets, characters and figurines, product visualization, Blender projects, and 3D printing preparation. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Qube",
+"u": "https://www.producthunt.com/products/qube-6",
+"d": "An AI agent for anyone with the model of your choice Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Remora",
+"u": "https://www.producthunt.com/products/remora-6",
+"d": "The long-term memory layer for AI agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Rezora IO",
+"u": "https://www.producthunt.com/products/rezora-io-ai-calling-assistant",
+"d": "Shopify for AI voice agents: live in 10 minutes Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Ru-Jev – an open model that scores caller-supplied options on CPU (MIT)",
+"u": "https://huggingface.co/besktech/ru-jev",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "SaaSCity",
+"u": "https://saascity.io/",
+"d": "SaaSCity is a gamified directory where SaaS projects appear as 3D buildings on a live city map. Claim a plot, customize your facade with your logo, and share updates that light up your building as you ship. Upvotes, reviews, and traffic add floors, so top products rise above the skyline and attract a builder-first audience. The platform also features a marketplace to list or acquire established codebases, helping teams save time by starting from proven projects. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Scrawl",
+"u": "https://www.producthunt.com/products/scrawl-2",
+"d": "Show your AI agent the problem with a visual frame Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Sell My Data To AI",
+"u": "https://sellmydatatoai.net/",
+"d": "Sell My Data To AI brokers licenses for company records to AI labs and training-data firms. It helps data owners assess what they can legally license, estimate value, document a manifest, and run de-identification and rights checks before buyers review samples. Sellers approve every buyer and term, and pay only if a deal closes. Buyers get rights-cleared, private datasets with provenance and representative samples, matched to written requirements and vetted against a published standard. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Sequence Tool",
+"u": "https://www.producthunt.com/products/sequence-tool",
+"d": "Edit with words: long recordings into polished stories Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "ServeUs Ai",
+"u": "https://serveus.ai/",
+"d": "ServeUs AI gives independent service providers and small teams one place to schedule jobs, message customers, send invoices, and get paid. With compatible Meta smart glasses, providers can run appointments hands-free using voice commands. After every visit, they can send customers Proof of Work with photos and a service report so customers can see what was done. Real estate agents, insurance agents, and property managers can build and share their own Trusted Service Provider Networks with a single link. Homeowners can message a recommended pro directly or browse the ServeUs marketplace to find other local providers. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Sessions Pro for Codex – two ChatGPT desktop accounts open at once",
+"u": "https://multiplecodex.com/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Shotoku – Local-first action governance and budget caps for AI agents",
+"u": "https://www.shotoku.dev/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Stacktrace",
+"u": "https://www.producthunt.com/products/stacktrace",
+"d": "Real-time steering and guardrails for AI agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "StoreBuilder AI",
+"u": "https://storebuilder.ai/",
+"d": "StoreBuilder AI builds your Shopify store for you. Pick a niche and it populates your site with 30 winning products, a premium fast theme, and SEO-ready titles, descriptions, and pages. You get a mobile-first store that looks branded from day one, with products priced and ready to sell. As an official Shopify partner, StoreBuilder AI helps new merchants go from idea to launch quickly, so you can focus on marketing and taking orders with confidence. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Stormi",
+"u": "https://www.producthunt.com/products/stormi",
+"d": "An AI team on your iPhone that does real work Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Superframes",
+"u": "https://www.producthunt.com/products/superframes-ai-video-editor",
+"d": "Brief an AI Director to edit the whole video Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "The AI Agent Company Company",
+"u": "https://theaiagentcompanycompany.com/",
+"d": "The AI Agent Company Company lets you create an AI-run company, set a single goal like monthly recurring revenue, and watch a staffed team of agents work around the clock to achieve it. You define the mission, then a “Boss” and a roster of agents coordinate actions continuously with quality gates and self-healing. Choose between steady or turbo speeds, monitor progress in a live control room, and join via a refundable deposit that secures early access while you wait for activation. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "The Launch Directory",
+"u": "https://thelaunchdirectory.com/",
+"d": "The Launch Directory is a weekly, permanent record of product and startup launches. Founders submit a launch to get a dated, searchable page that search engines and AI assistants can read and cite long after launch week. The site includes sections, archives, community-voted leaderboards, and a paid billboard for added visibility. Developers can integrate via an MCP connector and API to search launches, compare alternatives, and manage submissions in chat clients. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "The Writer's Quarter",
+"u": "https://www.producthunt.com/products/the-writer-s-quarter",
+"d": "AI-Free Writing & Novel Planning Software Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Thunder",
+"u": "https://www.producthunt.com/products/thunder-3",
+"d": "A blazing-fast, persistent, key-value AI workload database Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "TourScanner AI",
+"u": "https://tourscanner.ai/",
+"d": "TourScanner AI is the first advanced AI booking agent built specifically for tours and activities. It is accessible via API and native MCP to deliver context-aware responses with live inventory, timeslots, dynamic pricing, and participant options across over 1 million activities. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "TraceX",
+"u": "https://www.producthunt.com/products/tracex",
+"d": "The AI engineer for your production issues Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Translucent AI",
+"u": "https://www.producthunt.com/products/translucent-ai",
+"d": "Test infrastructure for hardware teams Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: I built a tool to track Trump's posts and their potential market impact",
+"u": "https://trumpgist.com",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "UndoGuard",
+"u": "https://www.producthunt.com/products/undoguard",
+"d": "The Ctrl+Z button for autonomous AI agents Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: UUMit – turn idle machines into model endpoints",
+"u": "https://uumit.ai/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Velocity CMS",
+"u": "https://www.producthunt.com/products/velocity-cms",
+"d": "Open source CMS for Astro with on-page editing and a CRM Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Video Cutter AI",
+"u": "https://video-cutter.ai/",
+"d": "Video Cutter AI is an AI-powered platform that turns long videos into short, engaging clips for TikTok, YouTube Shorts, and Reels. It detects highlights, scores virality, adds animated captions, reframes to vertical, removes silences and filler words, and can insert AI B-roll. Upload a podcast, webinar, or interview, have the AI analyze hooks and emotions, then generate and publish ready-to-share clips without manual editing. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Vironix AI",
+"u": "https://vironixai.ca/",
+"d": "Vironix AI watches your video, gives it a score out of 100, and shows you what to fix with timestamps. Then it helps you write your next script and schedule the post. It's made for small businesses, creators, and agencies who want a content manager without adding a salary. There's a free plan with 100 credits and no card needed. View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
+"u": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+"d": ""
+},
+{
+"g": "holdout_odrzucone",
+"n": "Whale Tail Launch",
+"u": "https://whaletails.fun/launch",
+"d": "Whale Tail Launch lets creators launch tokens across Solana and more, using bonding curves, graduation to Meteora or Uniswap, copy-engine market making, and community tools. The live project token is $WTAIL, with mint address HBFxk72r4xVqhT8yK8ZFXEEGvpfkoeeSTQXiewZP7SZM. Follow on X: https://x.com/Whaletail_26 or Telegram: https://t.me/WhaleTail_1 View startup"
+},
+{
+"g": "holdout_odrzucone",
+"n": "Wipecraft",
+"u": "https://www.producthunt.com/products/wipecraft",
+"d": "Mac System Data cleaner with on-device AI mode Discussion | Link"
+},
+{
+"g": "holdout_odrzucone",
+"n": "WispOS",
+"u": "https://www.producthunt.com/products/wispos",
+"d": "Free AI game maker with an app store that wants your games Discussion | Link"
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Procuman AI",
+"u": "https://betalist.com/startups/procuman-ai",
+"d": "Procuman streamlines procurement by automating supplier discovery, RFQ creation, bid comparison, and contract evaluation. Its AI scans the public web to find vetted suppliers with verified contacts, then structures and emails your RFQs, aggregating replies into a single comparison sheet. Teams can evaluate attached contracts with an AI-generated five-section review covering terms, risks, pricing, and conditions. Use it to cut sourcing cycles from weeks to under an hour. View startup"
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Perfectum AI",
+"u": "https://betalist.com/startups/perfectum-ai",
+"d": "Perfectum AI is an AI-native LMS and course-licensing marketplace for academies, enterprises, and creators. It generates complete courses with quizzes from a prompt, PDF, or URL, then supports teaching with an AI tutor, live cohorts, certificates, and SCORM/xAPI compatibility. Creators can license courses per seat, per site, or with resale rights, with revenue splits paid automatically through Stripe Connect. View startup"
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "The Drive AI",
+"u": "https://www.producthunt.com/products/the-drive-ai-2",
+"d": "The AI agent that does the work on your files Discussion | Link"
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Cosmic AI Support Agent",
+"u": "https://www.producthunt.com/products/cosmic",
+"d": "An AI support agent that stays in sync with your site Discussion | Link"
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "AI Chatbot by Elfsight",
+"u": "https://betalist.com/startups/ai-chatbot-by-elfsight",
+"d": "AI Chatbot by Elfsight offers an AI-powered website widget that answers visitor questions using your site content and uploaded files. It helps drive actions like capturing leads, taking bookings, or closing sales. You set plain-language rules to control its behavior, define off-limit topics, and guide how it handles pricing or unhappy customers. It logs every conversation with summaries, tracks unanswered questions, and installs with a single snippet. It offers simple monthly plans without per-seat fees. View startup"
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: DocuMemory – Persistent memory and context for AI coding tools",
+"u": "https://www.documemory.dev/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: Premortem – AI agents that red-team your startup idea",
+"u": "https://premortem.site",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: Strata – an expressive semantic layer that can say no to your LLM",
+"u": "https://strata.do/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Launch HN: Vespper (YC F24) – SOTA Docx MCP",
+"u": "https://www.vespper.com/blog/launching-vespper-docx-mcp",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: AI·rete·RAG – a Rete rule engine decides, RAG explains why",
+"u": "https://ai-rete-rag.com/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: Vehla – the AI command center for macOS",
+"u": "https://vehla.app/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: I built Otis, a minimal AI agent that runs local models out of the box",
+"u": "https://triangllabs.ai/otis",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Sona8",
+"u": "https://sona8.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "OpenRelay",
+"u": "https://www.openrelay.inc",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "OpenTag",
+"u": "https://www.tryopentag.com/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Daqstra",
+"u": "https://www.daqstra.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "easyspecs.ai",
+"u": "https://www.producthunt.com/products/easyspecs-ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: Botbin.io – pastebin for AI agent artifacts",
+"u": "https://botbin.io/?v=next",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Frontrunner",
+"u": "https://usefr.com/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Show HN: MultiMatte, a Promptable Image Background Removal Model",
+"u": "https://usefeyn.com/blog/multimatte/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "AI Observability by OpenObserve",
+"u": "https://www.producthunt.com/products/openobserve",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "GoModel",
+"u": "https://www.producthunt.com/products/gomodel",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Bizmark",
+"u": "https://bizmark.ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Alloovium",
+"u": "https://www.alloovium.com/en",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "WorkID.ai",
+"u": "https://www.producthunt.com/products/workid-ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Belvedir",
+"u": "https://belvedir.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Assemble",
+"u": "https://www.assemble.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Experiential Labs",
+"u": "https://experientiallabs.ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Ekho Labs",
+"u": "https://ekholabs.com/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Orchestra",
+"u": "https://orchestra.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Decawork",
+"u": "https://decawork.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "screenpipe",
+"u": "https://screenpipe.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Qlo",
+"u": "https://www.getqlo.com/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Hopper",
+"u": "https://withhopper.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Workers IO",
+"u": "https://workers.io",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Denta",
+"u": "https://denta.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Tenor",
+"u": "https://heytenor.com/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Pango",
+"u": "https://pango.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Osmaura",
+"u": "https://osmaura.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "viso.ai",
+"u": "https://betalist.com/startups/viso-ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Florin",
+"u": "https://florin.inc",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Financial Datasets",
+"u": "https://financialdatasets.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Jcode",
+"u": "https://jcode.sh/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Familiar",
+"u": "https://thefamiliarlab.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Vorelios",
+"u": "https://vorelios.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Forward",
+"u": "https://www.useforward.co/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Simulithic",
+"u": "https://simulithic.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "herdr",
+"u": "https://herdr.dev/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Dawn Industries",
+"u": "https://www.dawnxr.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Agent FM",
+"u": "https://www.agentfm.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "TovenAI",
+"u": "https://toven.ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "CarSignal",
+"u": "https://www.trycarsignal.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Executor",
+"u": "https://executor.sh",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Fabraix",
+"u": "https://fabraix.com",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Lantern AI",
+"u": "https://www.lantern.md",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Conifer",
+"u": "https://www.conifer.build",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Billow AI Labs",
+"u": "https://thebillow.ai/",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "hiloop",
+"u": "https://hiloop.ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Dock",
+"u": "https://trydock.ai",
+"d": ""
+},
+{
+"g": "holdout_zatwierdzone",
+"n": "Axelrod",
+"u": "https://axelrod.live/",
+"d": ""
 }
 ]

@@ -28,7 +28,8 @@ function matches_keyword_filter(string $title): bool {
 // 1. twarda lista fraz w tekście źródłowym (nazwa + opis z feedu, NIE opis od AI).
 //    Celowo krótka: samo „jailbreak” i „breach” tu nie trafiają, bo narzędzia ochronne
 //    (np. Lakera) piszą o wykrywaniu jailbreaków — to ocenia AI,
-// 2. pole `odrzuc` z odpowiedzi OpenAI. Brak pola lub nieznana wartość = przepuść.
+// 2. wynik osobnego zapytania call_openai_content_filter() (openai.php).
+//    Brak wartości, nieznana wartość albo błąd wywołania = przepuść.
 function content_reject_reason(string $sourceText, mixed $aiVerdict): ?string {
     if (preg_match('/\b(uncensored|wormgpt|fraudgpt|stealer[\s-]+logs?)\b/iu', $sourceText, $m) === 1) {
         return 'Filtr: uncensored/cyberprzestępczość (fraza „' . $m[1] . '”)';
@@ -40,3 +41,25 @@ function content_reject_reason(string $sourceText, mixed $aiVerdict): ?string {
         default => null,
     };
 }
+
+// Cały filtr dla jednego kandydata (pipeline.php i yc_oss.php). Zapytanie do OpenAI tylko
+// wtedy, gdy twarda lista nic nie znalazła. Wymaga wczytanych openai.php i logging.php.
+function run_content_filter(string $name, string $url, string $sourceDesc, string $runId): ?string {
+    $sourceText = $name . ' ' . $sourceDesc;
+    $reason = content_reject_reason($sourceText, null);
+    if ($reason === null) {
+        try {
+            $reason = content_reject_reason($sourceText, call_openai_content_filter($name, $url, $sourceDesc));
+        } catch (\Throwable $e) {
+            scraper_log('warning', 'Filtr treści pominięty (błąd OpenAI): ' . $e->getMessage(), [
+                'source_url' => $url,
+            ], $runId);
+            return null;
+        }
+    }
+    if ($reason !== null) {
+        scraper_log('info', $reason . ' — wpis do „Odrzucone przez AI”', ['source_url' => $url], $runId);
+    }
+    return $reason;
+}
+
