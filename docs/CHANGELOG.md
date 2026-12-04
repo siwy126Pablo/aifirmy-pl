@@ -1622,6 +1622,22 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.70] — 2026-12-04 — potok: filtr B2C i „uncensored” (#314)
+
+### Zrobione
+- ✅ **Filtr treści w scraperze** (`2edc5e3`): twarda lista fraz i osobne zapytanie `gpt-4o-mini` dla wpisów uznanych za produkt, we wszystkich 4 źródłach. Trafienie → `ai_rejected` + `error_msg = 'Filtr: …'`.
+- ✅ **Decyzja Pabla (wariant A):** B2C to wyraźny użytek osobisty; generatory dla twórców zostają w kolejce.
+- ✅ **Test** na jednorazowej gałęzi `eval/314` (GitHub Actions, dwa przebiegi): 0 odrzuceń wśród 141 dobrych, 16 granicznych i 96 innych ręcznie odrzuconych; AvantaGPT złapany; wyraźne B2C 9/16 i 8/16.
+- ✅ **Smoke test na produkcji:** 4 scrapery bez błędów, 4 nowe wpisy przeszły przez filtr.
+
+### Odkrycia / problemy
+- Pole dodane do głównego promptu opisów łapało tylko 5/16 B2C i przepuściło AvantaGPT, stąd osobne zapytanie (zmiana względem planu, zaakceptowana).
+- AvantaGPT w opisie z feedu nie ma słów „uncensored” ani „WormGPT” (jest „unrestricted AI”), więc sama lista fraz by go nie złapała.
+- Samo „jailbreak” nie jest twardą blokadą: odrzucałoby narzędzia ochronne.
+- Z samym tytułem (HN) lub tagline (PH) filtr nie złapał żadnego z 5 przykładów B2C.
+
+---
+
 ```
 ## [v0.X] — [data]
 

@@ -365,6 +365,16 @@ Search Console pokazywał konsekwentny wzrost ruchu, ale GA4 uparcie pokazywał 
 
 ---
 
+## ✅ Filtr B2C i „uncensored” w potoku (04.12.2026, #314)
+
+- **Działanie** (`2edc5e3`): dla wpisów z `is_real_product=true` (wszystkie 4 źródła) twarda lista fraz (`uncensored`, `WormGPT`, `FraudGPT`, `stealer logs`) i osobne zapytanie `gpt-4o-mini`; trafienie → „Odrzucone przez AI”, powód w `error_msg` (`Filtr: …`)
+- **Zakres B2C:** tylko wyraźny użytek osobisty; generatory wideo, obrazów i muzyki dla twórców zostają w kolejce
+- **Test przed wdrożeniem:** 0 odrzuceń wśród 141 dobrych wpisów, AvantaGPT złapany, wyraźne B2C 9/16 i 8/16 (z pełnym opisem 9 i 8 z 11, z samym tytułem lub tagline 0 z 5). Przykłady B2C były znane przy pisaniu promptu, więc wynik jest raczej optymistyczny
+- **Smoke test:** 4 scrapery ręcznie, 0 błędów; 4 nowe wpisy (PH 2, HN 2) przeszły przez filtr do kolejki. Odrzucenie przez filtr i ścieżka YC nie wystąpiły jeszcze na żywym wpisie
+- **Do oceny po kilku dniach moderacji:** czy filtr nie odrzuca dobrych wpisów (`error_msg like 'Filtr:%'`) i ile B2C nadal trafia do kolejki
+
+---
+
 ## 📈 Trend ruchu (Search Console, kontrole cotygodniowe)
 
 | Data | Kliknięcia | Wyświetlenia | Zindeksowane strony |
