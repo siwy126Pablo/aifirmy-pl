@@ -1591,6 +1591,20 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.68] — 2026-12-04
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 1 wpis w kolejce, 0 odrzuconych przez AI. **Overseer AI** odrzucony (B2C; oceniony po opisie źródłowym z BetaList, strony nie sprawdzano). Przebiegi wszystkich czterech źródeł bez błędów.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`, kategoria „Spotkania i rozmowy”:** Claap (`claap`) i MeetGeek (`meetgeek`); oba freemium, RODO ✓, DPA ✓, hosting UE ✓, AI Act `high`, z dowodami i notkami. MeetGeek jest bliżej granicy: `high` na podstawie opisanych przez producenta raportów i ocen coachingowych per handlowiec (ADR-014 pkt 3).
+- Po zmianach zatwierdzonych: 397.
+- **Sprawdzone po deployu (Chrome):** `/narzedzia/claap/` i `/narzedzia/meetgeek/` zwracają 200, mają logo, „W skrócie”, kafle zgodności i notkę AI Act; są na stronie kategorii i w sitemapie. Nowe slugi, więc testu 404 nie było.
+
+### Nie sprawdzone
+- Ceny, funkcje i podstawy oceny AI Act znane ze streszczeń stron i wyników wyszukiwania; w Chrome czytane na stronach tylko DPA obu narzędzi i wybór regionu w MeetGeek.
+- Obsługi języka polskiego nie potwierdzono (przeczytane strony jej nie wymieniają).
+
+---
+
 ```
 ## [v0.X] — [data]
 
