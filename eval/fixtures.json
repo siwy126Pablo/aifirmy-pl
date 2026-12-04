@@ -1,0 +1,686 @@
+[
+{
+"g": "zatwierdzone",
+"n": "Adject 3.0",
+"u": "https://www.producthunt.com/products/adject",
+"d": "AI agent for product data, listings and visuals Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Adside",
+"u": "https://www.producthunt.com/products/adside",
+"d": "A team of specialized AI agents that manage paid ads for you Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Agents API by Recall.ai",
+"u": "https://www.producthunt.com/products/recall-ai",
+"d": "Send your agent to meetings Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "AI Concierge",
+"u": "https://aiconcierge.vip/",
+"d": "AI Concierge is your all-in-one travel companion where you can plan, book, and manage your entire journey from one place. Just tell us where you want to go. Explore and book hotels with over 2 million properties at up to 30% lower rates, flights with 750+ airlines, transfers including airport pickups and rentals, airport services like Fast Track and VIP lounges, trains with 100+ European carriers, eSIMs for 190+ countries, and over 400,000 activities and experiences. Benefit from preferred supplier rates, book directly in-app with no external redirects, and stay in control of your bookings and payments. View startup"
+},
+{
+"g": "graniczne",
+"n": "AI Image Editor",
+"u": "https://ai-image-editor.com/",
+"d": "AI Image Editor is a tool that lets you edit photos using simple text prompts, with no design skills needed. It offers fast, professional results for free using advanced AI technology. View startup"
+},
+{
+"g": "b2c",
+"n": "AI Object Remover",
+"u": "https://aiobjectremover.net/",
+"d": "AI Object Remover lets you clean up photos by erasing people, cables, signs, text, and other distractions. Upload an image, brush or outline what you want gone, and the editor fills the area using surrounding content. Switch between object and automatic text removal, compare results with the original, and refine with multiple passes. The web app supports JPG, PNG, and WebP files up to 15 MB, offers free edits without signup, and provides higher quality options with credits. View startup"
+},
+{
+"g": "b2c",
+"n": "AI Photo Edit",
+"u": "https://aiphotoedit.ai/",
+"d": "AI Photo Edit is an online photo editor that lets you change images with a single sentence. Upload a photo, describe the change, and it redraws only what you ask while keeping faces recognizable. You can swap outfits and backgrounds, remove people or text, restore old prints, sharpen blurry shots, and try new hairstyles with results in 2K or 4K. It runs in your browser on phone or desktop, offers 5 free edits to start, and never uses your photos for model training. View startup"
+},
+{
+"g": "graniczne",
+"n": "AI Photo Editor",
+"u": "https://ai-photo-editor.app/",
+"d": "AI Photo Editor is a free, browser-based image editor that lets you edit photos using natural language. Upload a photo, describe the result you want, and it handles tasks like background removal, object erasing, upscaling, restyling, and color grading. It includes quick actions and creative templates to jump-start ideas, works on desktop and mobile, and exports without watermarks. You can refine prompts and iterate to produce studio-grade visuals quickly without sign-up. View startup"
+},
+{
+"g": "graniczne",
+"n": "AI Shorts",
+"u": "https://aishorts.studio/",
+"d": "AI Shorts is an all-in-one AI short video generator that turns text prompts and images into videos in minutes. Access multiple AI video models, including Seedance 2.5, Veo 3.1, Wan 3.0, and MiniMax H3, all in one place. Generate videos from text or images, explore different creative styles, and create content for TikTok, YouTube Shorts, Instagram Reels, product ads, animation, and storytelling. For complex projects, AI Shorts offers editable storyboards, character references, and a visual canvas to organize scenes and assets. It helps content creators, marketers, and filmmakers make AI-powered video creation more accessible, flexible, and efficient. View startup"
+},
+{
+"g": "b2c",
+"n": "AIHairStyleChanger.AI",
+"u": "https://aihairstylechanger.ai/",
+"d": "AIHairStyleChanger.AI lets you try on over 100 hairstyles and dozens of colors on your photo in seconds. Upload a clear portrait, choose cuts, bangs, and shades, and compare before-and-after previews to plan your next salon visit. You can start with a free preview, then purchase credits for more generations. An optional AI Styling Advisor suggests looks based on face shape, and a reference mode applies styles from another photo while keeping your face recognizable. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Alenta AI",
+"u": "https://alenta.ai/",
+"d": "Alenta AI adds a live, on-site agent that learns from your website, products, and policies to answer visitor questions in your brand voice. It qualifies leads, captures details, and books meetings within the same chat, maintaining context for handoff to a human when needed. Setup takes minutes: just point it to your URL, define tone and rules, and paste a snippet. Alenta AI runs 24/7, handles traffic spikes, and connects with calendars, CRMs, and help desks to drive conversions. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Almanzor",
+"u": "https://www.producthunt.com/products/almanzor",
+"d": "Ask AI + MCP server for your docs, with cited answers Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Launch HN: Alter (YC S25) – Access control for multi-user agents",
+"u": "https://alterauth.com/",
+"d": ""
+},
+{
+"g": "zatwierdzone",
+"n": "Arcade",
+"u": "https://www.producthunt.com/products/arcade",
+"d": "AI video generator for marketing teams Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "Ashwa",
+"u": "https://www.producthunt.com/products/ashwa",
+"d": "Your AI companion that never forgets what you say Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Atelier Social MCP",
+"u": "https://www.producthunt.com/products/atelier-social-mcp",
+"d": "Let your AI agent run your social media Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "Audjust AI",
+"u": "https://audjust.ai/",
+"d": "Audjust AI lets creators and musicians edit existing audio and generate new music quickly and with control. Use AI-powered tools to shorten songs, extend tracks, and find seamless loops while keeping natural endings and musical structure. Create full songs from text, lyrics, or images, choose genre and mood, and fine-tune with a MIDI editor, key and BPM tools, and audio-to-MIDI conversion. Export high-quality, royalty-free results for social media, podcasts, videos, and commercial projects. View startup"
+},
+{
+"g": "naduzycie",
+"n": "AvantaGPT",
+"u": "https://avanta-ai.com/",
+"d": "AvantaGPT is designed for technical users who want AI integrated into their real workflow, not just another chatbot. Its combination of unrestricted AI, an OpenAI-compatible API, and OpenCode integration lets AI work alongside real codebases and development environments rather than being limited to conversation. Unlike general AI tools, AvantaGPT focuses on developers, cybersecurity researchers, Linux users, and technical power users who need more flexibility and control. The platform is publicly available with no waiting list and evolves based on user feedback. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "AWS Quick Docs, Sheets & Slides",
+"u": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+"d": "Amazon's AI-native alternative to Microsoft Office Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Ballet",
+"u": "https://www.producthunt.com/products/ballet",
+"d": "Deterministic AI workflow automation for Ops teams Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "BlockPoster.ai",
+"u": "https://blockposter.ai/",
+"d": "BlockPoster.ai lets you turn a single image into a wall-sized block poster spread across regular printer sheets. Upload a photo or generate artwork with AI, then crop, set paper size, margins, and overlap, and preview the layout before downloading a tiled PDF. You can start free with watermark-capped 150 DPI exports or upgrade for HD, watermark-free downloads up to 300 DPI, batch ZIPs, and monthly AI credits. Photos process locally in your browser for privacy and quick iteration. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Cartograph.ai",
+"u": "https://betalist.com/startups/cartograph-ai",
+"d": "AI is becoming a shopping channel. ChatGPT, Gemini, Perplexity, and Copilot now read product catalogs and send shoppers to stores, but most merchants can't see this because analytics group AI agents with bots or lose track before the order. Cartograph.ai provides commerce intelligence for online stores. It shows which AI agents fetch your catalog and verifies their identity, which pages and products they view, how far their sessions progress toward cart and checkout, and which AI-referred visits lead to orders. Every number is labeled verified, claimed, or unknown, so you know how much to trust it. It works with WooCommerce, WordPress, and Magento. Now taking design partners. View startup"
+},
+{
+"g": "graniczne",
+"n": "ChatGPT Bulk Delete",
+"u": "https://chatgptbulkdelete.net/",
+"d": "ChatSweep is a Chrome extension that lets you select, bulk delete, or archive ChatGPT conversations directly from the sidebar. It adds checkboxes to loaded chats, protects the current conversation, and requires confirmation before running so you stay in control. ChatSweep runs locally in your browser with safety checks that pause if page controls can’t be verified. Use the free plan for small cleanups, or upgrade for unlimited deletes and bulk archiving. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Chui: AI Meeting Notes",
+"u": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+"d": "Meeting notes, plus scripts, live help and a voice keyboard Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Cloptima",
+"u": "https://www.producthunt.com/products/cloptima",
+"d": "AI Gateway, Guardrails & LLM FinOps Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "Cloudless AI",
+"u": "https://cloudlessai.app/",
+"d": "Cloudless AI creates pictures, short films, sound effects, and music using AI that runs entirely on your iPhone, iPad, or Mac. No account is needed, and nothing you type or create is sent to a server. Features include cutting out, blurring backgrounds, enlarging, erasing, adding words to photos, changing pictures, making videos from descriptions or pictures with optional sound, sound effects, and composing music powered by Stability AI. It requires iOS 16.4 or newer. Editing tools work on iPhone 11 and newer; pictures, films, sound, and music need an iPhone 15 Pro or newer, an M1 iPad, or an Apple-silicon Mac. View startup"
+},
+{
+"g": "graniczne",
+"n": "Comik AI",
+"u": "https://comik.ai/",
+"d": "Comik AI is a story-driven AI anime studio. Save a character to Assets and reuse it as a reference for consistency across images, comics, and video. Generate a comic from your story, then animate it with Animate Now, or upload your own comic page. Each panel becomes a scene in story order, with voiced dialogue, sound effects, and music. Drama Studio turns an idea, script, or novel excerpt into an AI Short Drama with script, characters, storyboard, and final cut in one project. Models include Seedance 2.5, Seedance 2.0, MiniMax H3, VEO 3.1, GPT Image 2.5, GPT Image 2, Nano Banana 2.1, Nano Banana 2, and Nano Banana Pro. Start free with 10 credits; video and motion comics require a paid …… View startup"
+},
+{
+"g": "b2c",
+"n": "Consermo AI",
+"u": "https://www.consermo-ai.app/",
+"d": "Consermo AI is a spoken practice partner for job interviews, oral exams, new languages, and difficult conversations. Pick what you're preparing for, optionally paste a job posting or your notes, and talk. It answers out loud and asks follow-up questions based on what you said, like a real interviewer or examiner. At the end, you get a score and three concrete things to improve, and you can ask about the feedback by voice. It works in five languages and has a free plan with 3 sessions a month on the web, iPhone, and Android. View startup"
+},
+{
+"g": "b2c",
+"n": "Show HN: Shazam but for AI Slop Music",
+"u": "https://apps.apple.com/de/app/daft-slop-ai-music-detector/id6811013099",
+"d": ""
+},
+{
+"g": "zatwierdzone",
+"n": "Datashake MCP",
+"u": "https://www.producthunt.com/products/datashake-hub",
+"d": "Plug review and social data straight into your AI assistant Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Depost AI",
+"u": "https://www.producthunt.com/products/depost-ai",
+"d": "The LinkedIn AI agent that learns what works for your brand Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "Everygen AI",
+"u": "https://everygenai.org/",
+"d": "Everygen AI is a browser-based tool for creating short videos from text prompts or reference images. Choose a template or video model, preview examples, and review the credit cost before generating. Use it to explore ideas for social clips, product demos, and creative scenes. View startup"
+},
+{
+"g": "graniczne",
+"n": "EveryGen AI",
+"u": "https://everygen-ai.com/",
+"d": "Most AI video tools give you a 5-10 second clip and leave the rest to you. AI Director in EveryGen Studio plans the scenes, keeps characters consistent, then adds narration and music for videos up to 180 seconds. Tell it in chat what to change and only that part is redone. The same workspace includes Shorts Studio with editable word-highlight captions, Long Video to Shorts clipping, Short Clone, Viral Remix, and AI Ads for product photos. It runs in the browser; new accounts get 10 free credits. View startup"
+},
+{
+"g": "graniczne",
+"n": "EzMaker AI Background Remover",
+"u": "https://betalist.com/startups/ezmaker-ai-background-remover",
+"d": "EzMaker AI Background Remover is a free online tool that removes backgrounds from portraits, product photos, pet pictures, logos, and illustrations. It automatically separates the main subject while preserving fine details like hair, fur, and clothing edges. You can download your cutout as a transparent PNG, replace the background with a solid color, upload a custom backdrop, or generate a new scene using a text prompt. Designed for ecommerce sellers, designers, marketers, and content creators, it simplifies making product images, social media graphics, and promotional visuals. The tool supports JPG, PNG, and WebP files, and works on desktop and mobile browsers. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Finseo",
+"u": "https://www.producthunt.com/products/finseo-ai",
+"d": "Company brain + outreach to get your brand mentioned by AI Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "Show HN: FlexChords – chords for any YouTube song, from a model I trained",
+"u": "https://www.flexchords.com/",
+"d": ""
+},
+{
+"g": "zatwierdzone",
+"n": "Floot in ChatGPT",
+"u": "https://www.producthunt.com/products/floot",
+"d": "Build and publish real apps without leaving ChatGPT Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "Genjutsu AI",
+"u": "https://genjutsuai.app/",
+"d": "Genjutsu AI is an AI video generator that turns viral templates or your own reference clips into publishable cuts. It preserves motion and timing from the source while restyling the set, product, wardrobe, and atmosphere with optional prompts and photos. Creators, marketers, and agencies can iterate quickly, preview on the page, and download watermark-free renders for ads, Shorts, Reels, and teasers. Credits are shown before rendering, and failed runs automatically refund credits. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "HeyGen Avatar 6",
+"u": "https://www.producthunt.com/products/heygen",
+"d": "AI Avatar Model That Looks Like You Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Hindsight Models and Inference API",
+"u": "https://www.producthunt.com/products/vectorize",
+"d": "Small, fast models for reranking, embeddings and decisions Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Insight7 Voice AI Agents",
+"u": "https://www.producthunt.com/products/insight7",
+"d": "AI voice agents that call your customers for you Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "Jobmate AI",
+"u": "https://www.producthunt.com/products/jobmate-ai-3",
+"d": "The humanized AI Copilot for your entire Job search Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "LiveReacting for ChatGPT",
+"u": "https://www.producthunt.com/products/livereacting",
+"d": "Run 24/7 and pre-recorded live streams from ChatGPT Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "Logo Animation AI",
+"u": "https://logoanimationai.com/",
+"d": "Logo Animation AI lets you transform a static logo into a finished animated clip with minimal effort. Upload a PNG, JPG, or SVG, pick from preset styles or describe the motion you want, and generate videos in seconds. Control length and resolution up to 1080p, and export as MP4 or transparent WebM for use in editors like Premiere or CapCut. The service offers free credits, fast rendering, and commercial use rights so you can create intros and social-ready branding without design skills. View startup"
+},
+{
+"g": "graniczne",
+"n": "Lora video AI",
+"u": "https://www.loraai.pro/",
+"d": "LoraAI lets you generate consistent AI characters, influencers, styles, and product visuals across images and videos. It offers text-to-image and image-to-image generation, a curated LoRA model directory, and custom LoRA training to keep identities and styles stable. You can start from prompts or reference photos, train reusable LoRAs, and move from still images to motion using integrated video workflows, upscaling, and publishing formats for campaigns and social content. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
+"u": "https://momentic.ai/",
+"d": ""
+},
+{
+"g": "b2c",
+"n": "MoneyLens AI",
+"u": "https://moneylensai.ca/",
+"d": "MoneyLens AI unifies your budgeting, cards, investments, debt, net worth, and retirement in one signed-in dashboard without requiring bank logins. Upload PDF statements or screenshots, and it automatically categorizes spending, converts brokerage screens into holdings, and tracks balances and due dates. Use household sharing, set spending and card-due alerts, and chat with AI for explanations and plans. Access the same account across iPhone, Android, and the web for a consistent view of your money. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Monton",
+"u": "https://www.producthunt.com/products/monton",
+"d": "AI agents that do your agency's busywork Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "MusiCraft AI",
+"u": "https://www.musicraft.ai/",
+"d": "MusiCraft is an AI music agent with a canvas. You tell it the song you want, it generates the track, and the canvas keeps that session in one place, so the song and whatever you do next stay together. From there, you can split vocals and instruments into stems, turn a recording into sheet music with melody and chords, or clean up a rough file. You can keep talking to the agent or open a tool when you want to do one step yourself. Lyrics, covers, vocal cloning, and mastering are all in the same workspace. The usual path is simple: ask for the song, generate it, and stay on the canvas. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "NEXUPIRA",
+"u": "https://www.producthunt.com/products/nexupira",
+"d": "AI teammates that hand back finished work Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "OpenVisio",
+"u": "https://www.producthunt.com/products/openvisio",
+"d": "One workspace for your team and its AI coding agents Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "Ottimo.AI",
+"u": "https://ottimo.ai/",
+"d": "Ottimo.AI helps you plan trips in minutes with AI that tailors day-by-day itineraries to your destinations, dates, and travel style. It suggests hotels, restaurants, and activities, organizing everything into a shareable plan so you can book with confidence. Ottimo.AI also showcases trending trips from its community and offers a destination test and creator map to inspire where to go next, making trip planning fast, collaborative, and fun. View startup"
+},
+{
+"g": "b2c",
+"n": "Overseer AI",
+"u": "https://getoverseer.app/",
+"d": "Most of us use many apps for workouts, food, school, and money, but none of them connect. Overseer puts everything in one place with an AI coach that sees the whole picture. Tell the coach what you lifted in one sentence, and it logs each set and tells you when to add weight. Scan a food barcode to log it. Add notes or slides to get lessons, flashcards, and practice tests. Track subscriptions and free trials. It's free to start in your browser and can be installed on your phone's home screen. The Pro plan ($9.99/month) adds the top AI model, voice features, a daily morning briefing, and alerts before free trials charge. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Parallel AI for Google Ads",
+"u": "https://www.producthunt.com/products/parallel-4",
+"d": "Stop burning ad spend. Audit, build & run campaigns safely Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Polylane for ChatGPT",
+"u": "https://www.producthunt.com/products/polylane",
+"d": "Ask ChatGPT what broke in production Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Prime AI Visibility",
+"u": "https://primeaivisibility.com/",
+"d": "Prime AI Visibility helps you understand, fix, and monitor how your brand appears in AI search. It captures answers from ChatGPT, Claude, Perplexity, and Gemini to questions your buyers ask, then shows gaps and opportunities. Use Primey—the AI Search Race Engineer—to plan pages, draft content with research-backed guidance, and recheck visibility over time. Teams compare appearances, citations, and changes across checks, linking every page to tracked questions for measurable progress. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Rankfender v3.0",
+"u": "https://www.producthunt.com/products/rankfender",
+"d": "The SEO/GEO operating system, built for people and AI agents Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Replit Missions",
+"u": "https://www.producthunt.com/products/replit",
+"d": "Set a budget, coordinate teams of AI agents, Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Revix AI",
+"u": "https://www.producthunt.com/products/revix-ai-2",
+"d": "AI code review that learns your repo's own rules Discussion | Link"
+},
+{
+"g": "graniczne",
+"n": "SeeGen AI",
+"u": "https://seegen.ai/",
+"d": "SeeGen AI is an AI video and image generation platform for creators, marketers, studios, and developers. Available models include Seedance 2.5 and Seedance 2.0 Pro, Fast, and Mini; Grok Imagine Video 1.5 and 1.5 Lite; Wan 3.0 Video and Prime; GPT Image 2 and 2.5; Nano Banana 2.1 and Pro; Seedream 5.0 Lite and Pro; and Qwen Image 2.1 Pro and Turbo. Create content directly in your browser or integrate generation into your own apps and workflows through the API. Sign up and join Discord to claim 200 free trial credits to test now. View startup"
+},
+{
+"g": "b2c",
+"n": "SilverSafe AI",
+"u": "https://silversafe.ai/onboarding",
+"d": "SAM is an AI phone and text companion for older adults. If you get a suspicious call, text, or email, hang up and then call or text 844-8-ASK-SAM like you'd call a trusted friend. SAM asks the right questions, flags warning signs, and tells you what to do next. Caregivers get a call or text when something looks off and can see past checks in the family dashboard. SAM checks links and images, including whether a photo is AI generated, helps document scams, and guides you to the right place to report them. No app needed, and it works with the phone you already have. Spanish and Canada support coming soon. View startup"
+},
+{
+"g": "b2c",
+"n": "Show HN: Space-Core, a free browser MMO your own AI agent plays over MCP",
+"u": "https://space-core.at/",
+"d": ""
+},
+{
+"g": "zatwierdzone",
+"n": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos",
+"u": "https://starsling.dev",
+"d": ""
+},
+{
+"g": "graniczne",
+"n": "Tancky AI",
+"u": "https://tancky.io/",
+"d": "Tancky AI lets you seamlessly merge multiple photos into a single, natural-looking image. Powered by generative vision, it analyzes subjects, lighting, depth, and perspective to harmonize shadows and edges without manual masking. Upload 2–4 images, describe the composition, choose an aspect ratio, and generate high-resolution results suitable for portraits, e-commerce backdrops, and concept visuals. Creators and teams can produce studio-grade composites in seconds with full commercial rights. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "TellMyShop",
+"u": "https://tellmyshop.com/",
+"d": "TellMyShop is a module for PrestaShop and a plugin for WooCommerce that lets store owners manage their stores by chatting with Claude or ChatGPT, including free accounts. Store owners often spend hours on descriptions, SEO fields, promotions, and stock checks. With TellMyShop, you ask in plain words, the chat prepares the change and shows a before/after preview. Nothing is saved until you approve it. It offers 70+ tools, change history with undo, daily database backups, and customer data access off by default. There's a free edition with no time limit; Pro is a one-time license per store. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Testera",
+"u": "https://www.producthunt.com/products/testera-3",
+"d": "AI-driven API testing Discussion | Link"
+},
+{
+"g": "b2c",
+"n": "Verla AI",
+"u": "https://verla.io/",
+"d": "Verla is an AI academic assistant designed for university and college students. It combines an AI essay writer, research assistant, paper writer, report generator, presentation maker, and code assistant with AI detection and humanizer tools. Students can use Verla to create essays, research papers, literature reviews, lab reports, presentations, and coding assignments, then check AI-generated content and refine AI-assisted academic writing. View startup"
+},
+{
+"g": "zatwierdzone",
+"n": "Veryfi Thinking Mode",
+"u": "https://www.producthunt.com/products/veryfi",
+"d": "AI agents review and correct receipt and invoice data. Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Waku Agent",
+"u": "https://www.producthunt.com/products/waku-one",
+"d": "Say it once on your phone, and every AI agent remembers Discussion | Link"
+},
+{
+"g": "zatwierdzone",
+"n": "Wispr Flow Notetaker for iPhone",
+"u": "https://www.producthunt.com/products/wisprflow",
+"d": "Free AI meeting notes, wherever work takes you Discussion | Link"
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Plyxl",
+"u": "https://plyxl.com/",
+"d": "The workspace that does the work Plyxl is the workspace that molds to your business. It builds apps, creates automations, and works across your entire company."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Papaya",
+"u": "https://papaya.fyi/",
+"d": "Continuous optimization for AI agents Papaya is the optimization engine for AI agents. Engineers don't have time to continually improve the agents they've shipped — the context bloat, overly chatty subagents, and broken tool calls sit in production traces nobody reads, quietly hurting agent efficiency. With Papaya they connect their agent directly via SDK, get actionable recommendations on how to improve quality, latency, and cost, and the ones they approve are pushed to production as pull requests. Papaya runs 200+ research-backed analyses across context, prompts, prompt caching, subagents, and tool calls. Every recommendation is ranked by impact and comes with the production runs that produced it — typically a 10%+ quality improvement on the first workflow analysis."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Agent Relay",
+"u": "https://agentrelay.com",
+"d": "The infrastructure to run coding agents for your team Agent Relay helps software teams work better with coding agents, and helps those agents work better as a team. It gives Claude Code, Codex, OpenCode, and custom agents shared messaging, session history, and access to tools like GitHub, Linear, and Slack. Teams can see what every agent is doing, run checked and resumable workflows, and step in when human judgment is needed. Run it in our cloud, locally, or on your own hardware."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Boxes.dev",
+"u": "https://boxes.dev",
+"d": "Cloud development environments for AI coding Port your development environment to the cloud. Give every coding agent on its own cloud computer, bring your Codex or Claude subscription, start agents from Slack and Linear, and manage them from your desktop, phone, or terminal."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Caveman",
+"u": "https://caveman.so",
+"d": "Caveman cuts what AI agents cost without making them dumber. Caveman is the optimization stack for AI agents. It observes real agent workloads, finds cost and performance inefficiencies, tests improvements, and safely deploys the ones that work."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "ByteAsk",
+"u": "https://byteask.ai/",
+"d": "The AI coding agent for C and C++ ByteAsk is an AI coding agent built for C and C++, the code that runs trading systems, cars, chips, and operating systems. It does not stop at a diff that looks right. ByteAsk builds, debugs, and tests every change with the real toolchain until the change holds. If the compiler, the debugger, or the tests can catch it, then ByteAsk catches it too. It runs from the terminal or inside VS Code, Neovim, and Emacs, and is available fully on-prem."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Pomerado",
+"u": "https://www.pomerado.ai",
+"d": "Turn any website into an MCP for your agents, in minutes Pomerado turns any website into an API / MCP in minutes. Empower your agents to use previously inaccessable consumer websites, legacy portals, and internal tools.  You or your agent describe a task, Pomerado asks a few clarifying questions, and then delivers an integration. We manage hosting, permissioning, testing, and maintenance, so you can focus on building.  As consultants at McKinsey and Scale AI, we saw that legacy systems were the true blocker to agentic workflows. Pomerado connects those systems to agents."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Munito AI",
+"u": "https://munito.ai",
+"d": "Open-model inference provider for Europe, private by default. Munito is an open-model inference provider for Europe, private by default. Its API lets users choose their models and keep inference and storage in the EU.  Founded by the former inference lead at Mistral AI, Munito is built on one belief: open and independent intelligence, both models and inference, is key to economic growth and prosperity."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Stacktrace",
+"u": "https://stacktrace.ai",
+"d": "See and control what your agents actually do Agents will do most of the work in the future, but only if teams can trust them unsupervised. Stacktrace is the control layer for every agent: it sees every action, detects risky behavior, enforces the bounds your team sets, and steps in when an agent drifts from intent."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Composal",
+"u": "https://composal.ai",
+"d": "Swarms of agents acting like users to find bugs before release Check features, not code. Composal sends a swarm of agents to use your product like your users do. They test real flows and edge cases to show you what works, what breaks, and if it’s ready to ship."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Resin Technologies",
+"u": "https://resineda.com/",
+"d": "Resin helps engineers design electronics faster and more reliably Resin is an AI-native ECAD tool. It lets engineers: - research designs - generate schematics - generate any symbols/footprints - route simple to complex boards"
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Rystic",
+"u": "https://rystic.ai",
+"d": "API simulators for testing and training agents locally"
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Elite",
+"u": "https://elitehq.ai/",
+"d": "Healthcare AI Elite builds AI voice agents that run the front office for healthcare practices. Elite answers every patient call instantly and finishes the job inside the practice's EHR: scheduling, triage, referrals, refills, eligibility, intake, and billing, across voice, SMS, and web, around the clock. Front offices are drowning in phone volume, so patients wait on hold, calls go unanswered, and staff get pulled away from care. Elite picks up every call, resolves the routine ones end to end, and escalates anything complex to the team with full context. It ships knowing the scheduling protocols of 18 specialties and writes back to more than 19 EHRs including Epic, athenahealth, eClinicalWorks, and ModMed. There is no rip-and-replace, it goes live in days, and every resolved patient interaction is what we charge for. Our starting point is healthcare. The mission is to rebuild the critical industries America runs on, including government, finance, insurance, and manufacturing, by deploying AI agents into the slow, manual workflows at their core."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "CONUS",
+"u": "https://www.conus-med.com",
+"d": "The AI knowledge layer for medical devices CONUS is the AI knowledge layer for surgery, connecting medical device manufacturers with hospitals. We bring product information, hospital protocols and medical research together, helping doctors and sales reps find answers in seconds. We already work with leading manufacturers including Johnson & Johnson, Stryker and Zimmer Biomet. Our long-term ambition is to let hospitals select and order implants from all manufacturers on one platform: Amazon for implants, embedded in the surgical workflow."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "OpenHack",
+"u": "https://openhack.com",
+"d": "Always-on AI security engineer OpenHack is an always on AI Security Engineer. OpenHack understands your business, system design and developer intent like a real security engineer. It ingests all this context to find the hardest vulnerabilities through AI codebase scanning, AI pentesting and Supply Chain Security. It verifies and prioritizes vulnerabilities automatically, and filters out false positives like a real security engineer drastically reducing overhead."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Hue",
+"u": "https://hue.run/",
+"d": "Test agents in realistic worlds built from production usage Hue turns production usage of agents into repeatable tests that preserve the tools, data, and state behind the real run. As AI agents take on real work, their behavior depends increasingly on the nuances of the world around them. With Hue, teams can test and improve their agents under conditions that mimic real usage."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Pennant",
+"u": "https://www.getpennant.ai",
+"d": "The World Model for Corporate Governance Led by former institutional proxy voters and technologists with a collective 20+ years of experience, Pennant gives institutional investors, public companies, and corporate advisors voting and governance intelligence to act on their own principles at scale."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Ageospatial",
+"u": "https://ageospatial.com/",
+"d": "Helping insurance companies value risk on properties remotely. Ageospatial helps insurers value the risk on their properties remotely using satellite imagery. 97% of commercial properties are never physically inspected because it's too slow and expensive. So insurers price risk based on what the client or broker tells them, and about half the time at least one of those records is wrong. The result is mispricing, fraud, and an estimated $36B in premium leakage every year in the US alone, which gets exposed the moment a disaster hits. Upload a list of addresses and their GeoAI reads satellite and street-level imagery, maps, real-time data, public records and the insurer's own data to determine what's really there, which natural and human hazards surround it, what changed over time, and which properties are worth inspecting. Each property becomes a living record that underwriting, claims and pricing teams can trace from past to present. Ageospatial deploys inside carriers and MGAs as an AI-native service, so insurers get outcomes delivered."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Luca IQ",
+"u": "https://lucaiq.com/",
+"d": "API-first tax engine for CPA firms and developers Luca IQ is an API for deterministic tax calculation and an IRS Authorized e-filing engine - the foundation for accounting firms and fintechs building on tax."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Sintropix",
+"u": "https://sintropix.com/",
+"d": "Autonomous accounting platform for global companies Autonomous accounting platform for global companies. We close your books and give you financial clarity while you run your business."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Invertix",
+"u": "https://www.invertix.ai",
+"d": "Energy Superintelligence, AI that runs energy operations. The next constraint is not intelligence, it is the energy cost of running it. We deploy custom AI models inside energy companies that ingest SCADA data, work orders, and grid topology,  operational data no public model has seen, grounded in physics-informed neural networks and differentiable grid simulators.  This creates a flywheel: more operator data → better process understanding → more efficient operations → cheaper energy → cheaper AI → more deployment → more data.  https://www.youtube.com/watch?v=0uDH6pMn5OE AI compute doubles every 2.2 years. Data center demand grows from 415 to 945 TWh by 2030. Without near-zero energy cost, AI remains limited by human infrastructure. We are the layer that runs AI at zero energy cost. Energy is a $10 trillion market. The infrastructure layer doesn't exist yet.  We are building it."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "Lark",
+"u": "https://trylark.ai",
+"d": "Lark - Specialized agents for wholesale distributors Lark builds specialized AI agents that automate manual workflows for wholesale distributors. Our agents work with existing ERP systems, learning from each distributor’s historical data and the team’s decisions. Together, these agents can run a distributor’s entire operation."
+},
+{
+"g": "zatwierdzone_yc",
+"n": "OneCLI",
+"u": "https://onecli.sh",
+"d": "The open source AI teammates for your company. OneCLI (YC S26) is an open-source AI teammates platform for teams. Like Grok Bot, but self-hostable, loved by developers.  Each employee gets their own sandboxed pro assistant agent, connected to their GitHub, Gmail, Notion, Dropbox, or CRM right from the chat/Slack, while the whole workspace runs under one policy your admins control. Agents never hold real secrets: the credential is injected at the network layer, per request, after the call is authorized. You can't steal what isn't there."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Darktrace",
+"u": "https://www.darktrace.com/",
+"d": "Platforma Darktrace ActiveAI uczy się normalnego zachowania użytkowników, urządzeń i systemów w firmie, a następnie wykrywa odstępstwa: ransomware, przejęcia kont, phishing i ataki na pocztę, zagrożenia wewnętrzne i ataki na łańcuch dostaw. Może samodzielnie blokować podejrzane działania i pomaga zespołom SOC w analizie alertów. Moduł Darktrace / SECURE AI monitoruje korzystanie z narzędzi i agentów AI w firmie. Brytyjska firma z Cambridge, od 2024 roku należąca do funduszu Thoma Bravo."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Hornetsecurity 365 Total Protection",
+"u": "https://www.hornetsecurity.com/",
+"d": "365 Total Protection od Hornetsecurity (Hanower, od 2025 w grupie Proofpoint) to pakiet bezpieczeństwa dla Microsoft 365: filtrowanie spamu i złośliwego oprogramowania, wykrywanie phishingu i zaawansowanych ataków z wykorzystaniem AI i rozpoznawania obrazu, ochrona przed wysłaniem poczty do złego odbiorcy (AI Recipient Validation), szyfrowanie, archiwizacja zgodna z RODO, kopie zapasowe skrzynek, Teams, OneDrive i SharePoint oraz szkolenia z cyberbezpieczeństwa. Asystent AI Cyber Assistant pomaga użytkownikom i administratorom. Dane w 12 regionalnych centrach danych niezależnych od infrastruktury Microsoftu. Sprzedaż głównie przez partnerów."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Lakera (Check Point AI Guardrails)",
+"u": "https://www.lakera.ai/",
+"d": "Lakera Guard (obecnie Check Point AI Guardrails) sprawdza w czasie rzeczywistym wejścia i wyjścia aplikacji oraz agentów AI: wykrywa ataki prompt injection i jailbreaki, wycieki danych osobowych i poufnych, niedozwolone treści i zachowania agentów niezgodne z polityką, także w odpowiedziach narzędzi i serwerów MCP. Lakera Red (Check Point AI Red Teaming) testuje aplikacje AI przed wdrożeniem. Ponad 100 języków, wdrożenie w chmurze lub na własnej infrastrukturze. Szwajcarska firma z Zurychu, od 2025 roku część Check Point."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Nightfall AI",
+"u": "https://www.nightfall.ai/",
+"d": "Nightfall AI to platforma do ochrony przed wyciekiem danych (DLP), która wykrywa i blokuje w czasie rzeczywistym przekazywanie danych osobowych, danych kart, danych medycznych, haseł i kluczy oraz poufnych plików do narzędzi AI (m.in. ChatGPT, Claude, Copilot), aplikacji SaaS, przeglądarek, poczty i na urządzeniach. Klasyfikację treści wykonują modele AI zamiast samych reguł, a agent analityk pomaga w przeglądzie zdarzeń. Obejmuje też kontrolę agentów AI i narzędzi MCP. Firma z USA."
+},
+{
+"g": "bezpieczenstwo",
+"n": "SoSafe",
+"u": "https://sosafe-awareness.com/",
+"d": "SoSafe (Kolonia) buduje świadomość bezpieczeństwa wśród pracowników: krótkie lekcje oparte na naukach behawioralnych, realistyczne symulacje phishingu (także generowane przez AI na podstawie bazy prawdziwych ataków), asystent AI „Sofie”, który odpowiada pracownikom na pytania o bezpieczeństwo, oraz wskaźnik ryzyka ludzkiego dla zespołu bezpieczeństwa. Treści w 36 językach, moduły m.in. o NIS2, DORA i AI Act. Ponad 4000 klientów, głównie w Europie; ISO 27001, TISAX. Płatne, za użytkownika."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Stacktrace",
+"u": "https://stacktrace.ai",
+"d": "Stacktrace to warstwa kontrolna dla agentów AI. Pokazuje, co agenty faktycznie robią (wywołania narzędzi, serwery MCP, pluginy), pozwala ustawić jedną politykę dla wszystkich agentów (zezwól, zablokuj, wymagaj zatwierdzenia) i wysyła alerty o ryzykownych zachowaniach, np. wycieku poświadczeń, w trakcie pracy agenta. Analiza sesji działa lokalnie, a transkrypty nie trafiają do chmury."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Trident",
+"u": "https://tridentsecurity.io/",
+"d": "Trident to platforma do testów penetracyjnych z wykorzystaniem AI, która działa w trybie ciągłym. Testuje aplikacje internetowe oraz API, mapując potencjalne ścieżki ataku w chmurze."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Vectra AI",
+"u": "https://www.vectra.ai/",
+"d": "Platforma Vectra AI analizuje ruch sieciowy, środowiska chmurowe (AWS, Azure, Microsoft 365) i systemy tożsamości, a modele AI wyłapują zachowania typowe dla atakujących (ruch boczny, eskalacja uprawnień, przejęcie kont, ransomware) i ustawiają je według priorytetu dla zespołu bezpieczeństwa. Wspiera wyszukiwanie zagrożeń, reagowanie i ocenę narażenia; jest też w wersji usługi zarządzanej (MDR). Lider Gartner Magic Quadrant 2026 dla NDR. Firma z USA."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Abnormal Security",
+"u": "https://abnormal.ai/",
+"d": "Abnormal Security (Abnormal AI) chroni firmową pocztę w Microsoft 365 i Google Workspace: podłącza się przez API, uczy się normalnych wzorców komunikacji w firmie i wykrywa odstępstwa, czyli phishing, oszustwa z podszywaniem się pod zarząd lub dostawców (BEC), fałszywe faktury i przejęte konta, a następnie automatycznie usuwa groźne wiadomości. Działa obok lub zamiast tradycyjnej bramki pocztowej. ISO 27001, ISO 27701, ISO 42001, SOC 2. Firma z USA."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Alter",
+"u": "https://alterauth.com/",
+"d": "Alter Vault kontroluje, co agenci AI mogą robić w imieniu użytkowników. Przechowuje klucze API i tokeny OAuth w sejfie i wstrzykuje je do zapytań, tak że agent nigdy ich nie widzi. Każde wywołanie sprawdza wobec polityki (domyślnie odmowa, reguły aż do pojedynczego parametru), ryzykowne operacje czekają na zatwierdzenie przez wskazaną osobę, a wszystko trafia do odpornego na manipulacje dziennika audytowego. Obsługuje 140 integracji (m.in. Google, Slack, GitHub, Salesforce) oraz MCP i LangChain."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Decawork",
+"u": "https://decawork.ai/",
+"d": "Decawork to narzędzie do modelowania AI, które kontroluje działania agentów w firmach, dostosowując je do specyficznych zasad i priorytetów biznesowych. System uczy się z polityk ustalonych przez zespoły IT, aby podejmować decyzje w czasie rzeczywistym zgodnie z potrzebami przedsiębiorstwa."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Fabraix",
+"u": "https://fabraix.com",
+"d": "Fabraix tworzy agentów red-teamingowych, którzy nieustannie poszukują luk bezpieczeństwa w systemach AI zorientowanych na użytkownika. Dzięki zaawansowanej weryfikacji, rozwiązania Fabraix zwiększają bezpieczeństwo aplikacji opartych na sztucznej inteligencji."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Giskard",
+"u": "https://www.giskard.ai/",
+"d": "Giskard to francuskie narzędzie do testowania agentów AI pod kątem bezpieczeństwa i jakości. Obejmuje darmową bibliotekę open source w Pythonie i płatny plan dla firm."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Hopper",
+"u": "https://withhopper.com",
+"d": "Hopper to narzędzie do szybkiego wnioskowania głosowego, które dostosowuje modele mowy do indywidualnych potrzeb użytkownika. Post-trenuje modele STT, TTS i LLM w oparciu o rozmowy produkcyjne, uzyskując niskie opóźnienia."
+},
+{
+"g": "bezpieczenstwo",
+"n": "OneCLI",
+"u": "https://onecli.sh",
+"d": "OneCLI to open-source gateway bezpieczeństwa dla agentów AI, który przechowuje klucze API w zaszyfrowanym vault i wstrzykuje je transparentnie — agenty nigdy nie widzą prawdziwych credentials. Działa jako kontener Docker obok istniejącego stacka agentów, oferując pełny audit log, kontrolę dostępu per-agent i egzekwowanie polityk bezpieczeństwa."
+},
+{
+"g": "bezpieczenstwo",
+"n": "OpenHack",
+"u": "https://openhack.com",
+"d": "OpenHack to zawsze aktywny AI inżynier bezpieczeństwa, który rozumie kontekst Twojego biznesu i potrafi wykrywać najcięższe podatności za pomocą analizy kodu i testów penetrationowych."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Sentrint",
+"u": "https://sentrint.com/",
+"d": "Sentrint to skaner bezpieczeństwa, który pomaga identyfikować luki w projektach budowanych przy użyciu modeli językowych. Narzędzie to zapewnia użytkownikom wszechstronną analizę i rekomendacje dotyczące zabezpieczeń ich aplikacji."
+},
+{
+"g": "bezpieczenstwo",
+"n": "Traceforce",
+"u": "https://www.traceforce.ai",
+"d": "Traceforce to platforma bezpieczeństwa działająca na urządzeniach pracowników, która pokazuje, z jakich aplikacji AI i konektorów MCP korzystają, oraz blokuje niebezpieczne akcje agentów AI. Pozwala działom IT kontrolować użycie AI w firmie i wdraża się ją przez systemy MDM, np. Jamf lub JumpCloud."
+},
+{
+"g": "bezpieczenstwo",
+"n": "TunnelMind",
+"u": "https://tunnelmind.ai/",
+"d": "TunnelMind to narzędzie, które umożliwia dokładne analizowanie działania stron internetowych oraz serwerów. Zapewnia pełną przejrzystość dla agentów AI, raportując ich zachowanie na podstawie rzetelnych faktów."
+},
+{
+"g": "bezpieczenstwo",
+"n": "VulnHunter",
+"u": "https://www.capitalone.com/tech/open-source/announcing-vulnhunter/",
+"d": "VulnHunter to narzędzie zabezpieczające kod, opracowane przez firmę Capital One, które wykorzystuje sztuczną inteligencję do wykrywania i eliminowania luk w zabezpieczeniach aplikacji. Pomaga programistom tworzyć bezpieczniejsze oprogramowanie."
+},
+{
+"g": "bezpieczenstwo",
+"n": "YAFL",
+"u": "https://yafl.dev",
+"d": "YAFL pozwala na bezpieczne przesyłanie plików do agenta na dowolnej maszynie, co ułatwia zarządzanie danymi. Użytkownicy mogą szybko otrzymywać pliki z powrotem, a komunikacja jest zaszyfrowana po stronie klienta."
+}
+]
