@@ -1605,6 +1605,23 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.69] — 2026-12-04
+
+### Zrobione
+- ✅ **16 „niedokończonych dowodów” z #385 domkniętych (1.12 i 4.12), zmiany w bazie po „ok” Pabla.** To pola, które miały wpis w `compliance_evidence`, choć weryfikacji nie dokończono.
+- **Nowe wartości:** RODO ✓: Docsumo, Attest, edrone, Rossum. DPA ✓: Caveman, Codility, edrone. Hosting UE ✓: Attest, Codility, Mistral AI, Teamtailor. Hosting UE ✗: Replit, Ashby.
+- **Zostało puste:** hosting UE: Finseo, Glean; RODO i DPA: Hornetsecurity (PDF-y nieczytelne, niedokończone wpisy usunięte), Ashby, Parloa; DPA: folk CRM; RODO: Trident.
+- **Poprawki przy okazji:** opisy Ashby, folk CRM i Mistral AI; Attest: adres `askattest.com`, logo, przecinek w opisie; Replit: „najlepsze dla”.
+- **Reguła:** w `docs/COMPLIANCE-EVIDENCE.md` dopisane, że niedokończona weryfikacja nie liczy się jako sprawdzone pole i nie dostaje wpisu w dowodach.
+
+### Odkrycia / problemy
+- **Codility, hosting UE ✓ (decyzja Pabla):** region UE do wyboru, choć bez wyboru domyślny jest USA.
+- **Mistral AI, hosting UE ✓:** centrum pomocy mówi o EOG, nie o samej UE; przy części funkcji możliwy czasowy transfer poza UE.
+- **edrone:** DPA i RODO ✓ na podstawie strony DPA producenta; treści pliku PDF nie otwierano.
+- **Rossum:** według polityki prywatności przesłane dokumenty mogą służyć także do trenowania AI (w katalogu nie ma na to pola).
+
+---
+
 ```
 ## [v0.X] — [data]
 

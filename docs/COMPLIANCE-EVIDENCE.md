@@ -9,6 +9,7 @@ Przed weryfikacją pól `rodo_compliant`, `dpa_available`, `eu_data_hosting` ora
 - **Jest wpis dla pola i `value` zgadza się z kolumną** → pole jest sprawdzone. Nie weryfikuj od nowa, chyba że od `checked` minął rok albo producent ogłosił zmianę.
 - **`value` w dowodzie ≠ wartość w kolumnie** → ktoś zmienił pole bez aktualizacji dowodu; dowód jest nieważny, pole do ponownego sprawdzenia.
 - **Wpis z `value: null`** → sprawdzono, strona nie mówi nic o tym polu (NULL jest tu wynikiem, nie brakiem sprawdzenia).
+- **Niedokończona weryfikacja** (np. dokument się nie otwiera albo zabrakło czasu) nie liczy się jako sprawdzone pole i **nie dostaje wpisu w dowodach**.
 - **Wartość ≠ NULL, brak wpisu** → brak dowodu (starszy wpis ręczny, zob. „Stan").
 - **Każda zmiana pola** (w panelu lub SQL) wymaga w tej samej operacji zapisu wpisu: `value`, `url`, `note`, `checked` (RRRR-MM-DD) oraz `compliance_checked_at`.
 
