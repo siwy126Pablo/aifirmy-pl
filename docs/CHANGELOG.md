@@ -1638,6 +1638,20 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.71] — 2026-12-05
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 4 wpisy w kolejce, wszystkie odrzucone: Propello, Offlane AI i 1send (pojedynczy twórcy), Pushq (bez AI). Odrzucone przez AI: 0. Przebiegi wszystkich czterech źródeł bez błędów.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`, kategoria „HR i rekrutacja”:** Traffit (`traffit`) i eRecruiter (`erecruiter`), oba polskie, płatne, AI Act `high`, z dowodami i notkami. Traffit: RODO ✓, DPA ✓, hosting UE ✓ (zapis o EOG). eRecruiter: RODO ✓, hosting UE ✓ (zapis o jurysdykcji PL/DE/LU/IE), DPA NULL z dowodem `value: null` — decyzja Pabla: regulamin testowy wymienia umowę powierzenia jako załącznik, ale jej treści nie znaleziono.
+- Po zmianach zatwierdzonych: 399.
+- **Sprawdzone po deployu (run 47561505394, Chrome):** `/narzedzia/traffit/` i `/narzedzia/erecruiter/` zwracają 200, mają logo, „W skrócie”, kafle zgodności i notkę AI Act; są na stronie kategorii i w sitemapie. Nowe slugi, więc testu 404 nie było.
+
+### Nie sprawdzone
+- Interfejsu i wsparcia po polsku nie potwierdzano (pola puste).
+- Treść załącznika nr 2 i załącznik nr 1 regulaminu testowego eRecruitera znane tylko ze streszczeń narzędzia do pobierania stron.
+
+---
+
 ```
 ## [v0.X] — [data]
 
