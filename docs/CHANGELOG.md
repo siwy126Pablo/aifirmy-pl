@@ -1652,6 +1652,20 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.72] — 2026-12-06
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 3 wpisy w kolejce (2 `ai_done`, 1 `ai_rejected`), wszystkie odrzucone po sprawdzeniu stron w Chrome: D20 Bench (benchmark modeli w D&D, nie narzędzie dla firm), Spyfolio (B2B, ale premiera na Product Hunt tego dnia, polityka prywatności bez podmiotu prawnego, DPA i hostingu), Keep the AI Polish / Original Thinking (statyczna strona dla autorów postów, odrzucenie przez AI słuszne, brak fałszywych negatywów). Brak duplikatów w `tools`.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`, kategoria „Spotkania i rozmowy” (najmniej wpisów, 16):** Noota (`noota`, FR) i HappyScribe (`happyscribe`, IE), oba freemium, z dowodami z oficjalnych stron (odczyt 6.12). Noota: RODO ✓ (reguła B, warunek 2), DPA NULL (na żądanie w Trust Center), hosting UE ✓ (tryb „Noota Europe” domyślny), AI Act `high` (Scorecard i moduł rekrutacyjny punktują kandydatów, ADR-014/015). HappyScribe: RODO ✓ (warunek 2), DPA NULL (przycisk „Request a DPA”, /dpa zwraca 404), hosting UE NULL (decyzja Pabla: pliki domyślnie w UE, ale funkcje AI korzystają z dostawców spoza UE na SCC, przetwarzanie AI wyłącznie w UE dopiero w Enterprise), AI Act `minimal`.
+- Po zmianach zatwierdzonych: 401. Zapytanie kontrolne zgodności dowodów z kolumnami: 0 wierszy.
+- **Sprawdzone po deployu (run 47668360248, `workflow_dispatch`, Chrome):** `/narzedzia/noota/` i `/narzedzia/happyscribe/` zwracają 200, mają „W skrócie” i kafle zgodności zgodne z bazą; są na stronie kategorii i w „Podobnych narzędziach”. Nowe slugi, więc testu 404 nie było.
+
+### Nie sprawdzone
+- Interfejsu i wsparcia po polsku nie potwierdzano (pola puste).
+- HappyScribe: ocena AI Act `minimal` opiera się na stronie głównej, cenniku i stronie bezpieczeństwa, nie na przeglądzie całego serwisu.
+
+---
+
 ```
 ## [v0.X] — [data]
 
