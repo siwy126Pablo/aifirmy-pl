@@ -1666,6 +1666,19 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.73] — 2026-12-09
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 3 wpisy w kolejce od 8.12 (1 `ai_done`, 2 `ai_rejected`), żaden nie dodany: Invenio (narzędzie jednego twórcy, strony produktu nie otwierano), Nano Banana 3 (model) i Career Visibility Report (B2C), oba ocenione po opisie. Brak fałszywych negatywów. Przebiegi wszystkich czterech źródeł bez błędów.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`:** Aikido (`aikido`, BE, „Cyberbezpieczeństwo AI”, freemium) i Demodesk (`demodesk`, DE, „Spotkania i rozmowy”, płatny), z dowodami i notkami AI Act (odczyt 9.12). Aikido: RODO ✓, DPA ✓ (strona z przyciskiem pobrania PDF; treści nie otwierano), hosting UE ✓ (wybór regionu przy rejestracji), AI Act `minimal`. Demodesk: RODO ✓, DPA NULL (w Trust Center po „Request access”), hosting UE ✓ (AWS i Google Cloud we Frankfurcie, Azure w Szwecji), AI Act `high` (AI Coach ze scorecardami, ADR-014).
+- Po zmianach zatwierdzonych: 407.
+
+### Nie sprawdzone
+- Interfejsu i wsparcia po polsku nie potwierdzano (pola puste).
+- Cena płatnych planów Aikido pochodzi z kopii strony cennika w narzędziu do pobierania stron.
+
+---
+
 ```
 ## [v0.X] — [data]
 
