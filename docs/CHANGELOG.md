@@ -1679,6 +1679,21 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.74] — 2026-12-10
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 8 wpisów w kolejce od 9.12 (6 `ai_done`, 2 `ai_rejected`), 2 dodane: Tavus (`tavus`) i camelRun (`camelrun`), oba w „Narzędzia dla programistów i agentów AI”. Odrzucone: AI Search Console (funkcja Writesonic, który jest w katalogu), Creatide AI (nakładka na cudze modele), Programmable Tooltip (jedna osoba), Ideogram 4.6 Dev (model). Odrzucenia AI (Gemini Minis, Modeling Kernel) słuszne. Przebiegi wszystkich czterech źródeł bez ostrzeżeń i błędów.
+- ✅ **Poprawki w rekordach z potoku:** link i logo producenta zamiast Product Hunt, opisy, cena, dowody i notki AI Act. Tavus: RODO ✓, DPA ✓ (własne, wersja 1.12.2026), hosting UE ✗ (przetwarzanie w USA), AI Act `limited`, freemium. camelRun: RODO i DPA NULL, hosting UE ✗ (AWS w USA), AI Act `minimal`, płatny.
+- ✅ **`writesonic`:** cena freemium → płatny (cennik: tylko 7 dni próbnych), nowy opis (widoczność marki w odpowiedziach AI).
+- Po zmianach zatwierdzonych: 409.
+
+### Nie sprawdzone
+- Tavus: listy podprocesorów w Trust Center (dostęp na prośbę) nie otwierano.
+- Interfejsu i wsparcia po polsku nie potwierdzano (pola puste).
+- `writesonic` ma `ai_act_risk = minimal` bez dowodu; przy obecnej funkcji do ponownej oceny.
+
+---
+
 ```
 ## [v0.X] — [data]
 
