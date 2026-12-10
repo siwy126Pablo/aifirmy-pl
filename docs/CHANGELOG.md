@@ -1694,6 +1694,13 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.75] — 2026-12-10
+
+### Zrobione
+- ✅ **`writesonic`:** AI Act `minimal` → `limited` (po „ok” Pabla), z notką i dowodem (generowanie treści jest częścią głównego produktu, ADR-015). Zamyka ostatni punkt z „Nie sprawdzone” w v0.74.
+
+---
+
 ```
 ## [v0.X] — [data]
 
