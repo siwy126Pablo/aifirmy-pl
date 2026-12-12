@@ -1701,6 +1701,20 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.76] — 2026-12-12
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 4 wpisy od 11.12, żaden nie dodany: Viral Video AI (B2C) i AI Agents Marketplace / TrillionAgent (katalog agentów), oba `ai_done`, ocenione po opisie; AI Era i „GPT-6.3 Astra i Gemini” (odrzucone przez AI słusznie, brak fałszywych negatywów). Przebiegi wszystkich czterech źródeł bez błędów.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`, kategoria „Spotkania i rozmowy” (najmniej wpisów, 19):** Good Tape (`good-tape`, DK, płatny) i Amber Notes (`amber-notes`, NL, freemium), z dowodami z oficjalnych stron (odczyt 12.12). Good Tape: RODO ✓ (reguła B, warunek 1), DPA ✓ (opublikowane), hosting UE ✓, AI Act `minimal`. Amber Notes: RODO NULL (podstawy prawne tylko dla części celów, transfer przy płatnościach bez mechanizmu), DPA NULL (na prośbę), hosting UE ✓, AI Act `minimal`.
+- Po zmianach zatwierdzonych: 413. Dowody obu wpisów zgodne z kolumnami.
+
+### Nie sprawdzone
+- Stron producentów nie otwierano w przeglądarce; część odczytów z kopii narzędzia do pobierania stron.
+- Interfejsu i wsparcia po polsku nie potwierdzano (pola puste). Amber Notes nie wymienia polskiego na stronie głównej.
+- Good Tape: cennik w aplikacji pokazuje tylko „Free Trial” (1 godzina), FAQ nadal opisuje darmowy plan (3 transkrypcje miesięcznie); przyjęto `paid` wg cennika.
+
+---
+
 ```
 ## [v0.X] — [data]
 
