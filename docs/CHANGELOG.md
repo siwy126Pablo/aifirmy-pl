@@ -1715,6 +1715,22 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.77] — 2026-12-16
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 5 wpisów od 15.12 (22:04, po moderacji 15.12): BULX AI (`ai_done`, BetaList) odrzucony przez Pabla — jedna osoba, nisza inwestorów/traderów, rozliczenie kredytami; odrzucone przez AI słusznie: Stack Overflow for Agents (publiczna wymiana wiedzy w becie, nie produkt B2B), HeatmapSEO, Nuv1 (sprzęt B2C), Nemotron 3.5 Decision (model NVIDIA). Brak fałszywych negatywów.
+- ✅ **2 wpisy z ręki (po „ok” Pabla), `source = 'manual'`, kategoria „HR i rekrutacja” (najmniej wpisów, 22):** Workable (`workable`, płatny od 299 USD/mies.) i HiBob (`hibob`, płatny, wycena indywidualna), z dowodami z oficjalnych stron (odczyt 16.12). Workable: RODO ✓, DPA ✓ (Data Processing Addendum), hosting UE ✗ (AWS/GCP/MongoDB w US East wg listy podprzetwarzających), AI Act `high` (Screening Agent ocenia kandydatów, Zał. III pkt 4). HiBob: RODO ✓, DPA ✓, hosting UE ✓ (AWS Irlandia i Niemcy), AI Act `limited` roboczo — do sprawdzenia w #385, czy funkcje Bob AI oceniają pracowników (Zał. III pkt 4b).
+- Po zmianach zatwierdzonych: 419 (HR i rekrutacja: 24).
+
+### Odkrycia / problemy
+- `scrape_queue.processed_at` jest puste od sierpnia (2 z ok. 500 wierszy) — zgłoszone Pablowi, bez zadania.
+
+### Nie sprawdzone
+- Stron producentów nie otwierano w przeglądarce; odczyty z wyników wyszukiwania i kopii stron. Interfejsu i wsparcia po polsku nie potwierdzano (pola puste).
+- Kenjo odrzucone jako kandydat z ręki: na stronie brak wyraźnej funkcji AI.
+
+---
+
 ```
 ## [v0.X] — [data]
 
