@@ -1731,6 +1731,19 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.78] — 2026-12-17
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 3 wpisy `ai_done` z 17.12: Autotouch AI dodany przez Pabla; Wisdom Table ❌ (B2C, rozmowy z „mędrcami” o życiu; strona sprawdzona w Chrome), Launch Roulette ❌ (agregator premier startupów). Nowych odrzuconych przez AI brak (BULX AI rozpatrzony 16.12).
+- ✅ **Autotouch AI (`autotouch-ai`, Sprzedaż i CRM), poprawki po zatwierdzeniu (po „ok” Pabla):** cena `freemium` → `paid` (od 299 USD/mies., FAQ cennika: brak darmowego planu), nowy opis i „Najlepsze dla”, dowody z oficjalnych stron (odczyt 17.12): RODO NULL (Autotouch AI, LLC z Nowego Jorku; polityka bez sekcji RODO i SCC; dane prospektów z People Data Labs), DPA NULL (na żądanie), hosting UE ✗ (USA), AI Act `minimal` (szkice zatwierdza handlowiec).
+- ✅ **Formularz:** 3 zgłoszenia odrzucone bez odpowiedzi — HProxy MCP (proxy/scraping), 一路API / yiluapi (pośrednik API, wymyślone nazwy modeli), HumanTone (humanizer tekstu AI, brak podmiotu prawnego).
+- Po zmianach zatwierdzonych: 420 (Sprzedaż i CRM: 24).
+
+### Nie sprawdzone
+- Interfejsu i wsparcia po polsku Autotouch nie potwierdzano (pola puste). Launch Roulette oceniony z opisu źródłowego.
+
+---
+
 ```
 ## [v0.X] — [data]
 
