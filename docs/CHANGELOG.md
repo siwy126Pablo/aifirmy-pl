@@ -1731,6 +1731,19 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.79] — 2026-12-18
+
+### Zrobione
+- ✅ **Moderacja dzienna (zadanie #388).** 2 wpisy `ai_done` z 18.12 (BetaList), oba ❌: Bizzit AI (dane firm tylko US/UK/IN/CA; oceniony z wyników wyszukiwania), Appilite AI (premiera 17.12, agencja z Chennai, /pricing 404, brak informacji o RODO; strona sprawdzona w Chrome). Nowych odrzuconych przez AI brak.
+- ✅ **Z ręki (po „ok” Pabla), kategorie z najmniejszą liczbą wpisów:** Hoxhunt (`hoxhunt`, Cyberbezpieczeństwo AI; Hoxhunt Oy, Finlandia; DPA art. 28, hosting EOG wg listy podprocesorów v1.0; AI Act `minimal` z zastrzeżeniem Zał. III pkt 4 — ocena reakcji pracowników) i Juro (`juro`, Prawo i compliance; Juro Online Ltd, Londyn, przedstawiciel w UE; DPA w umowie, AWS/MongoDB w EOG, Intercom i SendGrid w USA). Obie ceny: `paid`, wycena indywidualna. Dowody w `compliance_evidence` (odczyt 18.12).
+- ✅ Deploy ręczny (workflow_dispatch), strony `/narzedzia/hoxhunt/` i `/narzedzia/juro/` sprawdzone w Chrome (pasek „Zgodność i dane” zgodny z bazą).
+- Po zmianach zatwierdzonych: 422 (Cyberbezpieczeństwo AI: 24, Prawo i compliance: 24).
+
+### Nie sprawdzone
+- Interfejs i wsparcie po polsku dla Hoxhunt i Juro (pola puste). Region AWS Juro niepodany. Legora (`legora`) ma status `rejected` z wcześniejszej decyzji — nie wracano.
+
+---
+
 ## [v0.78] — 2026-12-17
 
 ### Zrobione
