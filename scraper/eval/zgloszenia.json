@@ -50,5 +50,10 @@
  {"n": "Tavus", "u": "https://www.tavus.io/", "d": "AI video agents that talk with customers in real time.", "ok": true},
  {"n": "Writesonic", "u": "https://writesonic.com/", "d": "AI search visibility and content for marketing teams.", "ok": true},
  {"n": "Exa", "u": "https://exa.ai/", "d": "Search API for AI agents.", "ok": true},
- {"n": "camelAI", "u": "https://camelai.com/", "d": "Spin up reliable AI agents fast, any model.", "ok": true}
+ {"n": "camelAI", "u": "https://camelai.com/", "d": "Spin up reliable AI agents fast, any model.", "ok": true},
+ {"n": "Gladia", "u": "https://www.gladia.io/", "d": "Speech-to-text API for products and contact centers.", "ok": true},
+ {"n": "Speechmatics", "u": "https://www.speechmatics.com/", "d": "Speech recognition API for enterprises.", "ok": true},
+ {"n": "Recall.ai", "u": "https://www.recall.ai/", "d": "API for meeting bots and recordings.", "ok": true},
+ {"n": "Weaviate", "u": "https://weaviate.io/", "d": "Vector database for AI applications.", "ok": true},
+ {"n": "ElevenLabs", "u": "https://elevenlabs.io/", "d": "Voice AI platform and API.", "ok": true}
 ]
