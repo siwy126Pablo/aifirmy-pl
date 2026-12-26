@@ -1,0 +1,30 @@
+name: Formularz — ocena zgłoszeń
+
+on:
+  schedule:
+    - cron: '35 */2 * * *'   # co 2 godziny, zimą ostatni przebieg przed moderacją (20:20) o 19:35, latem o 18:35
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: process-submissions
+  cancel-in-progress: false
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: curl, mbstring
+      - name: Oceń zgłoszenia z formularza
+        env:
+          SUPABASE_URL:      ${{ secrets.PUBLIC_SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.PUBLIC_SUPABASE_ANON_KEY }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          OPENAI_API_KEY:    ${{ secrets.OPENAI_API_KEY }}
+        run: php scraper/process_submissions.php

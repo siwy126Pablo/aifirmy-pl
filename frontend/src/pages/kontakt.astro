@@ -12,14 +12,114 @@ import Layout from '../layouts/Layout.astro';
 
       <section class="mb-10 text-center">
         <h1 class="mb-3 text-4xl font-bold tracking-tight text-gray-900">Kontakt</h1>
-        <p class="text-lg text-gray-500">Napisz do nas — odpowiemy w ciągu jednego dnia roboczego.</p>
+        <p class="text-lg text-gray-500">Zgłoś narzędzie do katalogu albo napisz do nas w innej sprawie.</p>
       </section>
 
       <div class="grid grid-cols-1 gap-10 lg:grid-cols-3">
 
         <!-- Formularz -->
         <div class="lg:col-span-2">
+
+          <!-- Wybór: bez JS oba formularze są widoczne jeden pod drugim -->
+          <div id="wybor" class="mb-6 hidden grid-cols-1 gap-3 sm:grid-cols-2" role="group" aria-label="Czego dotyczy wiadomość">
+            <button type="button" data-cel="zgloszenie" aria-pressed="true"
+              class="rounded-xl border border-gray-300 bg-white px-4 py-3 text-sm font-semibold text-gray-700 aria-pressed:border-indigo-600 aria-pressed:bg-indigo-50 aria-pressed:text-indigo-700">
+              Zgłaszam narzędzie
+            </button>
+            <button type="button" data-cel="wiadomosc" aria-pressed="false"
+              class="rounded-xl border border-gray-300 bg-white px-4 py-3 text-sm font-semibold text-gray-700 aria-pressed:border-indigo-600 aria-pressed:bg-indigo-50 aria-pressed:text-indigo-700">
+              Mam inną sprawę
+            </button>
+          </div>
+
+          <!-- Zgłoszenie narzędzia → zglos.php → kolejka moderacji (ADR-019) -->
+          <form id="zgloszenie" action="/zglos.php" method="POST"
+            class="mb-10 rounded-2xl border border-gray-200 bg-white p-8 shadow-sm">
+            <h2 class="mb-2 text-xl font-semibold text-gray-900">Zgłoś narzędzie do katalogu</h2>
+            <p class="mb-3 text-sm text-gray-600">Dodajemy narzędzia AI dla firm. Zgłoszenie jest bezpłatne. Nie dodajemy:</p>
+            <ul class="mb-6 list-disc space-y-1 pl-5 text-sm text-gray-600">
+              <li>aplikacji do użytku prywatnego (rozrywka, hobby, zdrowie, nauka),</li>
+              <li>pośredników i odsprzedawców API oraz nakładek na cudzy model,</li>
+              <li>katalogów narzędzi, giełd, kryptowalut i sprzętu.</li>
+            </ul>
+
+            <p id="blad" class="mb-6 hidden rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-800" role="alert"></p>
+
+            <input type="hidden" name="t" value="" />
+            <div class="hidden" aria-hidden="true">
+              <label>Nie wypełniaj <input type="text" name="strona_www" tabindex="-1" autocomplete="off" /></label>
+            </div>
+
+            <div class="mb-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <label for="narzedzie" class="mb-1 block text-sm font-medium text-gray-700">Nazwa narzędzia</label>
+                <input type="text" id="narzedzie" name="narzedzie" required maxlength="80" placeholder="Acme AI" 
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+              <div>
+                <label for="url" class="mb-1 block text-sm font-medium text-gray-700">Strona narzędzia</label>
+                <input type="text" id="url" name="url" required maxlength="300" placeholder="https://acme.ai" inputmode="url"
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+              <div>
+                <label for="firma" class="mb-1 block text-sm font-medium text-gray-700">Producent (pełna nazwa firmy)</label>
+                <input type="text" id="firma" name="firma" required maxlength="120" placeholder="Acme AI sp. z o.o." 
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+              <div>
+                <label for="polityka" class="mb-1 block text-sm font-medium text-gray-700">Polityka prywatności lub umowa DPA</label>
+                <input type="text" id="polityka" name="polityka" required maxlength="300" placeholder="https://acme.ai/privacy" inputmode="url"
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+              <div>
+                <label for="dla_kogo" class="mb-1 block text-sm font-medium text-gray-700">Dla jakich firm lub działów</label>
+                <input type="text" id="dla_kogo" name="dla_kogo" required maxlength="300" placeholder="Działy obsługi klienta w sklepach internetowych" 
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+              <div>
+                <label for="cena" class="mb-1 block text-sm font-medium text-gray-700">Cena</label>
+                <input type="text" id="cena" name="cena" required maxlength="200" placeholder="Darmowy plan, płatne od 49 zł/mies." 
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+            </div>
+
+            <div class="mb-5">
+              <label for="opis" class="mb-1 block text-sm font-medium text-gray-700">Co robi narzędzie</label>
+              <textarea id="opis" name="opis" required minlength="40" maxlength="1500" rows="4"
+                placeholder="2–3 zdania: co robi, jaki problem w firmie rozwiązuje"
+                class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200 resize-none"></textarea>
+            </div>
+
+            <div class="mb-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
+              <div>
+                <label for="imie" class="mb-1 block text-sm font-medium text-gray-700">Imię i nazwisko</label>
+                <input type="text" id="imie" name="imie" required maxlength="100" placeholder="Jan Kowalski" 
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+              <div>
+                <label for="email-zgloszenia" class="mb-1 block text-sm font-medium text-gray-700">Adres e-mail</label>
+                <input type="email" id="email-zgloszenia" name="email" required maxlength="200" placeholder="jan@firma.pl" 
+                  class="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+              </div>
+            </div>
+
+            <label class="mb-5 flex items-start gap-3 text-sm text-gray-700">
+              <input type="checkbox" name="zasady" value="tak" required class="mt-0.5 h-4 w-4 rounded border-gray-300" />
+              <span>To narzędzie dla firm i nie należy do żadnej z grup wymienionych powyżej.</span>
+            </label>
+
+            <button type="submit"
+              class="w-full rounded-lg bg-indigo-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:ring-offset-2">
+              Wyślij zgłoszenie
+            </button>
+            <p class="mt-3 text-xs text-gray-500">
+              Odpisujemy tylko w sprawie przyjętych zgłoszeń. Opis narzędzia wstępnie ocenia AI, bez Twojego imienia i adresu e-mail.
+              Dane kontaktowe usuwamy po 90 dniach. Więcej w <a href="/polityka-prywatnosci" class="underline hover:text-gray-700">polityce prywatności</a>.
+            </p>
+          </form>
+
           <form
+            id="wiadomosc"
             action="https://api.web3forms.com/submit"
             method="POST"
             class="rounded-2xl border border-gray-200 bg-white p-8 shadow-sm"
@@ -27,6 +127,9 @@ import Layout from '../layouts/Layout.astro';
             <input type="hidden" name="access_key" value="07987465-7f4b-4103-9367-f139abe1e558" />
             <input type="hidden" name="redirect" value="https://aifirmy.pl/dziekujemy" />
             <input type="hidden" name="subject" value="Nowa wiadomość z aifirmy.pl" />
+            <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+            <h2 class="mb-2 text-xl font-semibold text-gray-900">Napisz wiadomość</h2>
+            <p class="mb-6 text-sm text-gray-600">Zgłoszenia narzędzi przyjmujemy tylko przez osobny formularz.</p>
 
             <div class="mb-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
               <div>
@@ -140,4 +243,37 @@ import Layout from '../layouts/Layout.astro';
     </footer>
 
   </div>
+
+  <script is:inline>
+    (function () {
+      var formularze = { zgloszenie: document.getElementById('zgloszenie'), wiadomosc: document.getElementById('wiadomosc') };
+      var wybor = document.getElementById('wybor');
+      var przyciski = wybor.querySelectorAll('button');
+      function pokaz(cel) {
+        Object.keys(formularze).forEach(function (k) { formularze[k].style.display = k === cel ? '' : 'none'; });
+        przyciski.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.cel === cel)); });
+      }
+      wybor.classList.remove('hidden');
+      wybor.classList.add('grid');
+      przyciski.forEach(function (b) { b.addEventListener('click', function () { pokaz(b.dataset.cel); }); });
+      pokaz(location.hash === '#wiadomosc' ? 'wiadomosc' : 'zgloszenie');
+
+      formularze.zgloszenie.elements.t.value = Math.floor(Date.now() / 1000);
+
+      var komunikaty = {
+        czas: 'Formularz był otwarty za krótko lub za długo. Wyślij go jeszcze raz.',
+        pola: 'Uzupełnij wszystkie pola (opis: co najmniej 40 znaków).',
+        adres: 'Sprawdź adresy: strona narzędzia i polityka prywatności muszą być pełnymi adresami publicznych stron.',
+        email: 'Sprawdź adres e-mail.',
+        limit: 'Osiągnięto dzienny limit zgłoszeń. Spróbuj jutro.',
+        serwer: 'Nie udało się zapisać zgłoszenia. Napisz na kontakt@aifirmy.pl.'
+      };
+      var blad = new URLSearchParams(location.search).get('blad');
+      if (blad && Object.prototype.hasOwnProperty.call(komunikaty, blad)) {
+        var el = document.getElementById('blad');
+        el.textContent = komunikaty[blad];
+        el.classList.remove('hidden');
+      }
+    })();
+  </script>
 </Layout>

@@ -1757,6 +1757,17 @@ Naprawa `deploy.yml` — mirror/`--delete` dla `public_html/narzedzia/` i innych
 
 ---
 
+## [v0.80] — 2026-12-26
+
+### Zrobione
+- ✅ **Autopilot moderacji, etap 1 (ADR-019).** Zgłoszenie narzędzia z `/kontakt` trafia do `scrape_queue` zamiast na maila: `frontend/public/zglos.php`, sito `scraper/lib/submission_filter.php`, przebieg `scraper/process_submissions.php` co 2 godziny (`process-submissions.yml`), test na wcześniejszych decyzjach `scraper/eval/` (`eval-zgloszenia.yml`).
+- ✅ Formularz: osobno „Zgłaszam narzędzie” (zasady, pola obowiązkowe, pułapka na boty, limit dzienny) i „Mam inną sprawę” (Web3Forms, jak dotąd).
+- ✅ Panel: w Kolejce i „Odrzucone przez AI” widać powód (`error_msg`), a przy zgłoszeniach producenta, link do polityki/DPA i kontakt.
+- ✅ Migracja `015_form_contacts.sql` i dopisek w polityce prywatności.
+- ✅ Moderacja 26.12: Salesflare z ręki, Vasara z formularza; zatwierdzonych 436 (szczegóły: notatka wykonania #388).
+
+---
+
 ```
 ## [v0.X] — [data]
 

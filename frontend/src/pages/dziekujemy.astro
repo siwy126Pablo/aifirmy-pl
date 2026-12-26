@@ -20,7 +20,7 @@ import Layout from '../layouts/Layout.astro';
         </div>
 
         <h1 class="mb-3 text-3xl font-bold tracking-tight text-gray-900">Dziękujemy!</h1>
-        <p class="mb-8 text-lg text-gray-500">
+        <p id="tresc" class="mb-8 text-lg text-gray-500">
           Twoja wiadomość dotarła do nas. Odpiszemy w ciągu jednego dnia roboczego na podany adres e-mail.
         </p>
 
@@ -45,4 +45,11 @@ import Layout from '../layouts/Layout.astro';
     </footer>
 
   </div>
+
+  <script is:inline>
+    if (new URLSearchParams(location.search).get('typ') === 'zgloszenie') {
+      document.getElementById('tresc').textContent =
+        'Zgłoszenie narzędzia zapisane. Sprawdzimy je i odpiszemy, jeśli trafi do katalogu.';
+    }
+  </script>
 </Layout>

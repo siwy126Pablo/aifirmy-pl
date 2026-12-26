@@ -1,0 +1,31 @@
+name: Test sita zgłoszeń
+
+# Sprawdza sito na wcześniejszych decyzjach przy każdej zmianie promptu lub przypadków.
+# Bez dostępu do bazy: tylko klucz OpenAI.
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - 'scraper/lib/submission_filter.php'
+      - 'scraper/eval/**'
+      - '.github/workflows/eval-zgloszenia.yml'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: curl, mbstring
+      - name: Sito na wcześniejszych decyzjach
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -o pipefail
+          php scraper/eval/zgloszenia.php | tee -a "$GITHUB_STEP_SUMMARY"

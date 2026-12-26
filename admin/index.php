@@ -83,6 +83,43 @@ function tools_sort_header(string $label, string $field, string $currentSort, st
     <?php
 }
 
+// Zgłoszenia z formularza (ADR-019): kontakt leży w osobnej tabeli form_contacts,
+// żeby imię i e-mail nie krążyły razem z kolejką.
+function form_contacts_for(array $items): array {
+    $ids = [];
+    foreach ($items as $i) {
+        if (($i['source_name'] ?? '') === 'formularz') $ids[] = $i['id'];
+    }
+    if ($ids === []) return [];
+    $out = [];
+    foreach (sb_get('form_contacts?select=queue_id,name,email&queue_id=in.(' . implode(',', $ids) . ')') as $c) {
+        $out[$c['queue_id']] = $c;
+    }
+    return $out;
+}
+
+function render_form_info(array $item, array $contacts): void {
+    if (($item['source_name'] ?? '') !== 'formularz') return;
+    $raw = is_array($item['raw_json'] ?? null) ? $item['raw_json'] : [];
+    $policy = (string) ($raw['polityka'] ?? '');
+    echo '<br><span class="badge badge-green">formularz</span>';
+    echo '<div style="font-size:12px;color:#6b7280;margin-top:4px">' . htmlspecialchars((string) ($raw['firma'] ?? ''));
+    if (preg_match('#^https?://#i', $policy)) {
+        echo ' · <a href="' . htmlspecialchars($policy) . '" target="_blank" rel="noopener noreferrer" style="color:#4f46e5">polityka / DPA</a>';
+    }
+    $c = $contacts[$item['id']] ?? null;
+    if ($c !== null) {
+        echo '<br>' . htmlspecialchars($c['name'] . ', ' . $c['email']);
+    }
+    echo '</div>';
+}
+
+// Powód odrzucenia albo uwaga sita (scrape_queue.error_msg).
+function render_queue_note(array $item): void {
+    if (($item['error_msg'] ?? '') === '' || $item['error_msg'] === null) return;
+    echo '<div style="margin-top:6px;font-size:12px;color:#92400e">⚠️ ' . htmlspecialchars($item['error_msg']) . '</div>';
+}
+
 // ---------- auth ----------
 
 if (isset($_GET['logout'])) {
@@ -360,9 +397,10 @@ $odrzucone_ai  = sb_count('scrape_queue', 'stage=eq.ai_rejected');
         '?stage=eq.ai_done' .
         '&order=scraped_at.desc' .
         '&limit=50' .
-        '&select=id,raw_name,ai_description,ai_category,source_url,scraped_at'
+        '&select=id,raw_name,ai_description,ai_category,source_url,scraped_at,source_name,error_msg,raw_json'
     );
     ?>
+    <?php $form_contacts = form_contacts_for($items); ?>
     <?php if ($odrzucone_ai > 0): ?>
     <div class="notice">
         ⚠️ <strong><?= $odrzucone_ai ?></strong> odrzuconych przez AI oczekuje na przegląd.
@@ -380,8 +418,8 @@ $odrzucone_ai  = sb_count('scrape_queue', 'stage=eq.ai_rejected');
         </tr>
         <?php foreach ($items as $item): ?>
         <tr>
-            <td><strong><?= htmlspecialchars($item['raw_name'] ?? '') ?></strong></td>
-            <td class="desc"><?= htmlspecialchars($item['ai_description'] ?? '') ?></td>
+            <td><strong><?= htmlspecialchars($item['raw_name'] ?? '') ?></strong><?php render_form_info($item, $form_contacts); ?></td>
+            <td class="desc"><?= htmlspecialchars($item['ai_description'] ?? '') ?><?php render_queue_note($item); ?></td>
             <td><span class="badge badge-blue"><?= htmlspecialchars($item['ai_category'] ?? '') ?></span></td>
             <td class="src-url"><a href="<?= htmlspecialchars($item['source_url'] ?? '') ?>" target="_blank" rel="noopener" style="color:#4f46e5"><?= htmlspecialchars($item['source_url'] ?? '') ?></a></td>
             <td><?= $item['scraped_at'] ? date('d.m H:i', strtotime($item['scraped_at'])) : '' ?></td>
@@ -416,8 +454,9 @@ $odrzucone_ai  = sb_count('scrape_queue', 'stage=eq.ai_rejected');
         '?stage=eq.ai_rejected' .
         '&order=scraped_at.desc' .
         '&limit=50' .
-        '&select=id,raw_name,ai_description,source_url,scraped_at'
+        '&select=id,raw_name,raw_desc,ai_description,source_url,scraped_at,source_name,error_msg,raw_json'
     );
+    $form_contacts = form_contacts_for($rejected_items);
     ?>
     <table>
         <tr>
@@ -429,8 +468,8 @@ $odrzucone_ai  = sb_count('scrape_queue', 'stage=eq.ai_rejected');
         </tr>
         <?php foreach ($rejected_items as $item): ?>
         <tr>
-            <td><strong><?= htmlspecialchars($item['raw_name'] ?? '') ?></strong></td>
-            <td class="desc"><?= htmlspecialchars($item['ai_description'] ?? '') ?></td>
+            <td><strong><?= htmlspecialchars($item['raw_name'] ?? '') ?></strong><?php render_form_info($item, $form_contacts); ?></td>
+            <td class="desc"><?= htmlspecialchars($item['ai_description'] ?? $item['raw_desc'] ?? '') ?><?php render_queue_note($item); ?></td>
             <td class="src-url"><a href="<?= htmlspecialchars($item['source_url'] ?? '') ?>" target="_blank" rel="noopener" style="color:#4f46e5"><?= htmlspecialchars($item['source_url'] ?? '') ?></a></td>
             <td><?= $item['scraped_at'] ? date('d.m H:i', strtotime($item['scraped_at'])) : '' ?></td>
             <td>
