@@ -1,5 +1,7 @@
 # 📊 STATUS.md — aifirmy.pl
-> Ostatnia aktualizacja: 2026-12-03
+> Ostatnia aktualizacja: 2026-12-26 (tylko autopilot moderacji, ADR-019)
+
+> **Autopilot moderacji (ADR-019):** etap 1 (formularz → kolejka + sito) w kodzie od 26.12; etapy 2–4 (karty z dowodami, publikacja jednym kliknięciem, kandydaci) przed nami.
 
 ---
 
@@ -490,7 +492,7 @@ homepage/`/narzedzia/`, "Podobne narzędzia" tylko wg kategorii (social proof "N
 - [ ] 🆕 (20.10, zaktualizowane 04.11) Product Hunt: `source_url` = domena produktu — resolver `/r/p/ID` (`0d8bfd2`) wycofany 04.11 (CHANGELOG v0.40): z GitHub Actions 403 `cf-mitigated: challenge` także na stronie produktu, z domowego IP 301. Wyzwania nie obchodzimy. Zostaje: ręczna korekta linku przy moderacji; osobna decyzja, czy pytać PH o zgodę na API (hello@producthunt.com; bez niej API tylko niekomercyjnie). Stan w bazie: 25 zatwierdzonych wpisów ma `source_url` na `producthunt.com` (21 z poprawnym `website_url`), a 4 miały też `website_url` i logo z Product Hunt — te 4 poprawione 31.10 (AI Spend Console, Troopr AI Scrum Master, Clara AI SDR, ReWeaver AI DriftDetector; strony sprawdzone w Chrome). Trigger nadal kopiuje `source_url` do `website_url`, więc dla każdego nowego wpisu z PH link trzeba poprawić ręcznie. Logo 2 pozostałych wpisów z faviconem `producthunt.com` (Albato AI, AI Media Buyer By Creatify) poprawione 31.10
 - [ ] 🆕 (31.10) Sprawdzić ręcznie wpisy z potoku z niezweryfikowanym `ai_act_risk = 'minimal'`: 185 z 191 zatwierdzonych z potoku (stan 31.10). Etykieta jest publiczna (plakietka + zdanie w FAQ JSON-LD). Decyzja Pabla: **nie** zerować ich hurtem, tylko przejrzeć; nowe wpisy od migracji `011` mają `NULL`. Przy przeglądzie pomaga `$CATEGORY_AI_ACT_HINTS` w `verify_tool.php`
 - [ ] 🆕 (20.10) `yc_oss.php`: przenieść reguły z `9744d62` (kategoria spoza listy, obcinanie prefiksu) — najprościej razem z konsolidacją do `pipeline.php`
-- [ ] 🆕 (20.10) „Odrzucone przez AI” — pokazywać `error_msg` (np. „Kategoria spoza listy: …”); po „przenieś do kolejki” poprawić kategorię przed zatwierdzeniem
+- [x] (20.10, zrobione 26.12 — v0.80) „Odrzucone przez AI” — pokazywać `error_msg` (np. „Kategoria spoza listy: …”); po „przenieś do kolejki” poprawić kategorię przed zatwierdzeniem
 - [ ] Sprawdzić w "Odrzucone przez AI" wpis "AI Dubbing" (pierwszy realny przebieg BetaList, 20.09) — słuszne odrzucenie czy fałszywy negatyw
 - [ ] Wyłączyć autostart NiFi w Windows Task Scheduler (pipeline zmigrowany, NiFi już niepotrzebny)
 - [ ] Skonsolidować `yc_oss.php` do współdzielonego `scraper/lib/pipeline.php` (obecnie ma własną, wcześniejszą kopię logiki dedup/insert)

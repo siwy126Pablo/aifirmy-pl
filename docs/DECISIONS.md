@@ -416,6 +416,31 @@ Google zmienia zasady dostępu agentów AI do Gmaila i Dysku: od 1.02.2027 agent
 
 ---
 
+## ADR-019 — Autopilot moderacji: wyjątek od ADR-011, priorytet = odciążenie Pabla
+**Data:** 26.12.2026
+**Status:** 🧪 W budowie, etapami; ocena najpóźniej 31.01.2027
+
+**Kontekst:**
+Moderacja zajmuje ok. 20 minut dziennie i rośnie razem z liczbą zgłoszeń z formularza. W 30 dniach do 26.12 w kolejce było 86 wpisów (67 odrzuconych, 19 opublikowanych), a 39 kolejnych powstało z ręki. 26.12 przyszło 7 zgłoszeń, z czego 6 odpadło na prostych regułach (B2C, pośrednik API, nakładka na model). Każde zgłoszenie trzeba było skopiować z maila do czatu. ADR-011 wstrzymuje nowe funkcje, a P001 był od 19.12 w utrzymaniu.
+
+**Decyzja (Pablo 26.12):** P001 wraca do stanu „aktywny” z jednym celem: moderacja do 5 minut dziennie. Rozwiązanie może być zaawansowane. Etapy, każdy sprawdzany kilka dni przed następnym:
+1. **Formularz do kolejki i sito.** `/kontakt` → `zglos.php` → `scrape_queue` (`source_name='formularz'`, `stage='scraped'`) → `scraper/process_submissions.php` w GitHub Actions.
+2. **Badanie stron i gotowe karty** (RODO/DPA/hosting/cena/AI Act wg ADR-013/014/015). Wartość ✓ tylko z cytatem, który kod odnajdzie w pobranej stronie; inaczej NULL.
+3. **Publikacja jednym kliknięciem:** wpis z dowodami, zbiorczy deploy, kontrola strony, dziennik.
+4. **Kandydaci z ręki** z najmniejszych kategorii jako gotowe karty.
+
+**Granice:**
+- AI samo **odrzuca** tylko klasę z wysoką pewnością (z powodem w `error_msg`, widoczną w „Odrzucone przez AI”). Wątpliwe trafiają do kolejki z uwagą.
+- AI nigdy samo **nie publikuje**: polityka prywatności obiecuje ręczną weryfikację, a błędne „RODO ✓” to największe ryzyko katalogu.
+- Imię i e-mail zgłaszającego leżą w osobnej tabeli `form_contacts` (RLS bez polityk), nie idą do OpenAI i są usuwane po 90 dniach.
+- Sito zmieniamy tylko z testem na wcześniejszych decyzjach (`scraper/eval/`). Zero błędnie odrzuconych to warunek wdrożenia.
+
+**Porzucamy, jeśli:** do 31.01.2027 moderacja nadal zajmuje ponad 10 minut dziennie. Zostaje wtedy to, co działa, a projekt wraca do utrzymania. Punkt kontrolny ruchu z ADR-011 (25.01.2027) bez zmian.
+
+**Konsekwencje:** więcej kodu do utrzymania i koszt zapytań do OpenAI przy zgłoszeniach. Zgłoszenia nie przychodzą już mailem (mail zostaje jako zapas, gdy baza nie odpowiada); „inna sprawa” dalej idzie przez Web3Forms.
+
+---
+
 ---
 
 *Aktualizuj przy każdej ważnej decyzji technicznej.*
