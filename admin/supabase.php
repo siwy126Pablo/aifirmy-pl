@@ -6,7 +6,7 @@ declare(strict_types=1);
  * verify_tool.php, api.php). Wymaga wcześniejszego require db.php.
  *
  * KLUCZ SERWEROWY (RLS, etap 2):
- *   W private_html/config/db.php (poza repo) dodaj:
+ *   W ~/aifirmy-private/config/db.php (poza repo) dodaj:
  *     define('SUPABASE_SERVICE_ROLE_KEY', 'eyJ...');   // Supabase → Settings → API → service_role
  *   Klucz service_role omija RLS, więc NIGDY nie trafia do HTML/JS ani do repo —
  *   przeglądarka pisze do bazy wyłącznie przez admin/api.php (sesja + token CSRF).

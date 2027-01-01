@@ -441,6 +441,26 @@ Moderacja zajmuje ok. 20 minut dziennie i rośnie razem z liczbą zgłoszeń z f
 
 ---
 
+## ADR-020 — Strona A „Jak sprawdzić dostawcę narzędzia AI": wyjątek od ADR-011 i ADR-018; sekrety poza katalogiem strony
+**Data:** 01.01.2027
+**Status:** ✅ Przyjęte; oceny 25.01 i 28.02.2027
+
+**Kontekst:**
+Wpisy katalogu trafiają na zapytania o nazwy marek i nie dają kliknięć (Search Console 3–30.12: 1 kliknięcie, 606 wyświetleń, średnia pozycja 16,1). Osobno: po incydencie u hostingodawcy (20.12) okazało się, że `private_html` jest dowiązaniem do `public_html`, więc `config/` i `logs/` leżały w katalogu strony. Od 24.12 blokuje je `.htaccess`, ale krok „Fix permissions" w `deploy.yml` nadaje plikom w `public_html` prawa 644 przy każdym deployu.
+
+**Decyzja (Pablo 1.01):**
+1. Powstaje jedna strona odpowiadająca na pytanie firmy, nie na nazwę produktu: „Jak sprawdzić dostawcę narzędzia AI, zanim powierzysz mu dane", z tabelą narzędzi z katalogu (zadanie #461, do 8.01). To wyjątek od ADR-011 (bez nowych funkcji) i od ADR-018 (bez kolejnych poradników). Dział „Artykuły o AI" pozostaje odłożony.
+2. Zasady treści: przy każdej odpowiedzi źródło i data; kolumna „komu dostawca przekazuje dane"; bez etykiety „bezpieczne", bez listy wycieków, bez maili do firm po wycieku.
+3. Brak popytu na temat → inny temat tego samego dnia; brak lepszego → koniec prac.
+4. Stop dla wpisów dodawanych z ręki i dla etapów 2–4 autopilota (ADR-019). Etap 1 i codzienna moderacja kolejki działają dalej.
+5. `config/` i `logs/` przechodzą do `/home/siwy126/aifirmy-private/` (katalogi 700, pliki 600), poza katalog strony i zasięg „Fix permissions".
+
+**Punkty kontrolne:**
+- 25.01.2027: strona w indeksie i min. 20 wyświetleń.
+- 28.02.2027: min. 5 kliknięć / 28 dni → strony B (transkrypcja spotkań a RODO) i C (ChatGPT, Copilot, Claude, Gemini, Mistral); mniej → zostaje utrzymanie.
+
+**Konsekwencje:** po publikacji P001 wraca do utrzymania. Ścieżki `private_html/config/` i `private_html/logs/` w starszych wpisach dokumentacji są historyczne.
+
 ---
 
 *Aktualizuj przy każdej ważnej decyzji technicznej.*

@@ -1,7 +1,9 @@
 # 📊 STATUS.md — aifirmy.pl
-> Ostatnia aktualizacja: 2026-12-26 (tylko autopilot moderacji, ADR-019)
+> Ostatnia aktualizacja: 2027-01-01 (tylko autopilot i kierunek, ADR-019/020)
 
-> **Autopilot moderacji (ADR-019):** etap 1 (formularz → kolejka + sito) w kodzie od 26.12; etapy 2–4 (karty z dowodami, publikacja jednym kliknięciem, kandydaci) przed nami.
+> **Autopilot moderacji (ADR-019):** etap 1 (formularz → kolejka + sito) w kodzie od 26.12; etapy 2–4 (karty z dowodami, publikacja jednym kliknięciem, kandydaci) wstrzymane (ADR-020).
+
+> **Teraz (ADR-020, zadanie #461):** jedna strona „Jak sprawdzić dostawcę narzędzia AI” do 8.01.2027, potem powrót do utrzymania. Wpisy z ręki wstrzymane.
 
 ---
 

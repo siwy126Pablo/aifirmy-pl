@@ -9,7 +9,7 @@ declare(strict_types=1);
  *        SSH na Cyberfolks → cd ~/domains/aifirmy.pl/private_html && composer require stripe/stripe-php
  *      Lub bez composera:
  *        Pobierz https://github.com/stripe/stripe-php/releases/latest → rozpack do private_html/stripe-php/
- *   2. Dodaj w private_html/config/db.php:
+ *   2. Dodaj w ~/aifirmy-private/config/db.php:
  *        define('STRIPE_SECRET_KEY', 'sk_live_...');
  */
 
@@ -43,7 +43,7 @@ if (!$loaded) {
     exit('Błąd serwera — brak biblioteki płatności.');
 }
 
-require_once '/home/siwy126/domains/aifirmy.pl/private_html/config/db.php';
+require_once '/home/siwy126/aifirmy-private/config/db.php';
 
 // ---- Tylko POST ----
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
