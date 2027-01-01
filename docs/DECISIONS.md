@@ -463,4 +463,24 @@ Wpisy katalogu trafiają na zapytania o nazwy marek i nie dają kliknięć (Sear
 
 ---
 
+## ADR-021 — Test na stronie kategorii Finanse zamiast nowej strony A (zastępuje pkt 1–3 ADR-020)
+**Data:** 01.01.2027
+**Status:** 🧪 Test; oceny 25.01 i 28.02.2027
+
+**Kontekst:**
+Sprawdzenie popytu 1.01: temat „Jak sprawdzić dostawcę narzędzia AI" nie ma podpowiedzi w Google, a UODO ma własną listę pytań dla MŚP. Wariant „ankieta podmiotu przetwarzającego" ma w Trendach Google (Polska, 12 miesięcy) praktycznie zero. W Search Console (1.10–30.12) pytanie „czy są programy księgowe, które wykorzystują ai do automatycznego dekretowania faktur?" miało pozycję 3,8 przy 6 wyświetleniach, a `/kategoria/finanse/` 61 wyświetleń i 1 kliknięcie. Liczby są bardzo małe, więc to test, nie nowy kierunek.
+
+**Decyzja (Pablo 1.01):**
+1. Strona A nie powstaje. Na `/kategoria/finanse/` dochodzi sekcja z odpowiedzią, tabelą 6 programów i FAQ (`DekretacjaAiSection.astro`) oraz własny tytuł i opis strony. Inne kategorie bez zmian.
+2. Treść tylko ze stron producentów, z datą sprawdzenia; brak informacji zapisujemy wprost.
+3. Wyjątek od stopu dla wpisów z ręki (pkt 4 ADR-020): Comarch ERP Optima, Symfonia AI Dekret i Norman, bo bez nich tabela byłaby niepełna.
+
+**Punkty kontrolne:**
+- 25.01.2027: min. 20 wyświetleń na zapytania o księgowość.
+- 28.02.2027: min. 5 kliknięć / 28 dni na `/kategoria/finanse/` → ten sam układ w „Spotkania i rozmowy"; mniej → zostaje utrzymanie.
+
+**Konsekwencje:** po wdrożeniu P001 wraca do utrzymania. Fakty w tabeli trzeba odświeżyć, gdy producenci zmienią funkcje.
+
+---
+
 *Aktualizuj przy każdej ważnej decyzji technicznej.*
