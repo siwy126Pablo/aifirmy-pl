@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/session_init.php'; // flagi ciasteczka sesji (HttpOnly, Secure, SameSite=Lax)
 admin_session_start();
-require_once '/home/siwy126/aifirmy-private/config/db.php';
+require_once '/home/siwy126/domains/aifirmy.pl/private_html/config/db.php';
 
 // Wspólna warstwa REST (klucz service_role z db.php, ADR-012). Od etapu 4 RLS na
 // activity_log nie pozwala już rolom anon/authenticated na odczyt ani zapis.

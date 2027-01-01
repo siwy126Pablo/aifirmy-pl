@@ -90,8 +90,19 @@ jobs:
           password: ${{ secrets.SSH_PASSWORD }}
           port: 222
           script: |
-            find /home/siwy126/domains/aifirmy.pl/public_html -type d -exec chmod 755 {} \;
-            find /home/siwy126/domains/aifirmy.pl/public_html -type f -exec chmod 644 {} \;
+            PUB=/home/siwy126/domains/aifirmy.pl/public_html
+            # config/ (sekrety) i logs/ leżą w katalogu strony, bo open_basedir nie pozwala
+            # PHP czytać poza nim (ADR-020). Nie ruszamy ich ogólnym 644: pliki mają 600,
+            # a .htaccess z blokadą zostaje czytelny dla serwera WWW.
+            find "$PUB" \( -path "$PUB/config" -o -path "$PUB/logs" \) -prune -o -type d -exec chmod 755 {} \;
+            find "$PUB" \( -path "$PUB/config" -o -path "$PUB/logs" \) -prune -o -type f -exec chmod 644 {} \;
+            for d in "$PUB/config" "$PUB/logs"; do
+              [ -d "$d" ] || continue
+              find "$d" -type d -exec chmod 755 {} \;
+              find "$d" -type f ! -name .htaccess -exec chmod 600 {} \;
+              find "$d" -type f -name .htaccess -exec chmod 644 {} \;
+              [ -f "$d/.htaccess" ] || echo "::warning::Brak $d/.htaccess — katalog może być publiczny"
+            done
 
       - name: Clean up orphaned narzedzia pages
         uses: appleboy/ssh-action@v1.0.3
