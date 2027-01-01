@@ -65,7 +65,10 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
 if (form_field('strona_www', 200) !== '') {
     form_redirect('/dziekujemy/?typ=zgloszenie');
 }
-$elapsed = time() - (int) form_field('t', 20);
+// 'czas' = sekundy od otwarcia formularza, liczone w przeglądarce; zegar komputera
+// może się różnić od zegara serwera. 't' (czas otwarcia) zostaje dla stron z pamięci podręcznej.
+$czas = form_field('czas', 20);
+$elapsed = ctype_digit($czas) ? (int) $czas : time() - (int) form_field('t', 20);
 if ($elapsed < FORM_MIN_SECONDS || $elapsed > FORM_MAX_SECONDS) {
     form_fail('czas');
 }

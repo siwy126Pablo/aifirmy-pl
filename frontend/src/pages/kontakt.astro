@@ -46,6 +46,7 @@ import Layout from '../layouts/Layout.astro';
             <p id="blad" class="mb-6 hidden rounded-lg border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-800" role="alert"></p>
 
             <input type="hidden" name="t" value="" />
+            <input type="hidden" name="czas" value="" />
             <div class="hidden" aria-hidden="true">
               <label>Nie wypełniaj <input type="text" name="strona_www" tabindex="-1" autocomplete="off" /></label>
             </div>
@@ -259,6 +260,11 @@ import Layout from '../layouts/Layout.astro';
       pokaz(location.hash === '#wiadomosc' ? 'wiadomosc' : 'zgloszenie');
 
       formularze.zgloszenie.elements.t.value = Math.floor(Date.now() / 1000);
+      // Czas wypełniania z zegara monotonicznego: niezależny od ustawienia zegara w komputerze.
+      var otwarto = performance.now();
+      formularze.zgloszenie.addEventListener('submit', function () {
+        formularze.zgloszenie.elements.czas.value = Math.floor((performance.now() - otwarto) / 1000);
+      });
 
       var komunikaty = {
         czas: 'Formularz był otwarty za krótko lub za długo. Wyślij go jeszcze raz.',
