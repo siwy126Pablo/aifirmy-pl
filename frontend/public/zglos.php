@@ -98,7 +98,7 @@ $noEmails = static fn(string $s): string =>
 $rawDesc = $noEmails("Dla kogo: $audience\nCena: $pricing\nOpis: $desc");
 
 try {
-    require_once getenv('AIFIRMY_DB_CONFIG') ?: '/home/siwy126/aifirmy-private/config/db.php';
+    require_once getenv('AIFIRMY_DB_CONFIG') ?: '/home/siwy126/domains/aifirmy.pl/private_html/config/db.php';
     require_once __DIR__ . '/admin/supabase.php';
 
     $since = rawurlencode(gmdate('Y-m-d\TH:i:s\Z', time() - 86400));

@@ -441,7 +441,7 @@ Moderacja zajmuje ok. 20 minut dziennie i rośnie razem z liczbą zgłoszeń z f
 
 ---
 
-## ADR-020 — Strona A „Jak sprawdzić dostawcę narzędzia AI": wyjątek od ADR-011 i ADR-018; sekrety poza katalogiem strony
+## ADR-020 — Strona A „Jak sprawdzić dostawcę narzędzia AI": wyjątek od ADR-011 i ADR-018; ochrona `config/` i `logs/`
 **Data:** 01.01.2027
 **Status:** ✅ Przyjęte; oceny 25.01 i 28.02.2027
 
@@ -453,13 +453,13 @@ Wpisy katalogu trafiają na zapytania o nazwy marek i nie dają kliknięć (Sear
 2. Zasady treści: przy każdej odpowiedzi źródło i data; kolumna „komu dostawca przekazuje dane"; bez etykiety „bezpieczne", bez listy wycieków, bez maili do firm po wycieku.
 3. Brak popytu na temat → inny temat tego samego dnia; brak lepszego → koniec prac.
 4. Stop dla wpisów dodawanych z ręki i dla etapów 2–4 autopilota (ADR-019). Etap 1 i codzienna moderacja kolejki działają dalej.
-5. `config/` i `logs/` przechodzą do `/home/siwy126/aifirmy-private/` (katalogi 700, pliki 600), poza katalog strony i zasięg „Fix permissions".
+5. `config/` i `logs/` zostają w katalogu strony, z blokadą `.htaccess` i prawami 600 dla plików; „Fix permissions" w `deploy.yml` przestaje je zmieniać na 644. Przeniesienie do `/home/siwy126/aifirmy-private/` wdrożono i cofnięto 1.01 (PR #10): PHP strony ma `open_basedir` ograniczone do `public_html`, więc panel zwracał 500. Wniosek: przed zmianą ścieżek sprawdzić odczyt z PHP uruchomionego przez stronę, nie tylko kopię przez SSH.
 
 **Punkty kontrolne:**
 - 25.01.2027: strona w indeksie i min. 20 wyświetleń.
 - 28.02.2027: min. 5 kliknięć / 28 dni → strony B (transkrypcja spotkań a RODO) i C (ChatGPT, Copilot, Claude, Gemini, Mistral); mniej → zostaje utrzymanie.
 
-**Konsekwencje:** po publikacji P001 wraca do utrzymania. Ścieżki `private_html/config/` i `private_html/logs/` w starszych wpisach dokumentacji są historyczne.
+**Konsekwencje:** po publikacji P001 wraca do utrzymania.
 
 ---
 

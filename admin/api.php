@@ -25,7 +25,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/session_init.php'; // flagi ciasteczka sesji (HttpOnly, Secure, SameSite=Lax)
 admin_session_start();
-require_once '/home/siwy126/aifirmy-private/config/db.php';
+require_once '/home/siwy126/domains/aifirmy.pl/private_html/config/db.php';
 require_once __DIR__ . '/supabase.php';
 require_once __DIR__ . '/compliance_evidence.php';
 
