@@ -48,7 +48,7 @@ Kontynuujemy: [opisz co robisz].
 | Database | PostgreSQL — Supabase free (eu-central-1) | Cyberfolks has MariaDB only — incompatible with schema |
 | ETL/Scraping | **PHP scraper + GitHub Actions** (`scraper/`) | **4 sources**: HN, BetaList, Product Hunt, YC-OSS API. Migrated from Apache NiFi (self-hosted, Windows) on **2026-09-20** — NiFi flow stopped/decommissioned, kept as reference only. See "ETL pipeline" section below. |
 | AI descriptions (pipeline) | OpenAI `gpt-4o-mini` | Prompt returns `best_for_pl` and `is_real_product`; YC source additionally passes real `source_context` (YC one_liner/long_description) instead of guessing from title alone |
-| AI verification (admin) | OpenAI `gpt-4o-mini` | `verify_tool.php`, `response_format: json_object`, key in `private_html/config/openai.php` on server (not in repo) |
+| AI verification (admin) | OpenAI `gpt-4o-mini` | `verify_tool.php`, `response_format: json_object`, key in `~/aifirmy-private/config/openai.php` on server (not in repo) |
 | Admin panel | PHP + Supabase REST API | `admin/index.php`, `admin/affiliate.php`, `admin/verify_tool.php`, `admin/logs.php`, `admin/stats.php`; zapisy z JS przez `admin/api.php`, wspólna warstwa REST w `admin/supabase.php` (ADR-012) |
 | Payments | Stripe (Live mode) | `checkout.php` + `webhook.php` at `/stripe/webhook.php` (Cloudflare WAF blocks POST to `/admin/`) |
 | Email | PHPMailer via Cyberfolks SMTP | `s103.cyber-folks.pl:587` |
@@ -99,9 +99,9 @@ aifirmy-pl/
 ```
 
 **Not in repo (server-only, never committed):**
-- `private_html/config/db.php` — admin panel session password
-- `private_html/config/openai.php` — `OPENAI_API_KEY` constant for `verify_tool.php` (unconditional `require_once` — admin panel 500s if missing)
-- `private_html/logs/verify_debug.log` — debug checkpoint log for `verify_tool.php`
+- `~/aifirmy-private/config/db.php` — admin panel session password
+- `~/aifirmy-private/config/openai.php` — `OPENAI_API_KEY` constant for `verify_tool.php` (unconditional `require_once` — admin panel 500s if missing)
+- `~/aifirmy-private/logs/verify_debug.log` — debug checkpoint log for `verify_tool.php`
 
 ## Architecture decisions (settled)
 
@@ -368,7 +368,7 @@ The original NiFi flow (`nifi-flows/aifirmy-main-flow-v2.json`) had HN/BetaList/
      these three fields are the catalog's core trust differentiator and a wrong AI
      assertion here is costlier than a wrong category guess.
   7. `ai_act_risk_suggestion` and `logo_hint` default to **unchecked** in the UI; description/category/pricing_model/best_for_pl default **checked**. `category_ai_act_hint` (see below) also defaults unchecked.
-  8. Wrapped in `try/catch (\Throwable)` + `register_shutdown_function`, logging to `error_log()`, `private_html/logs/verify_debug.log`, and `activity_log` (via the shared `verify_log_activity()` helper — `level='error'` for caught exceptions, `level='warning'` for the two distinct "dead URL" modes: curl-level failure vs. HTTP ≥400 response, each with its own `context` shape)
+  8. Wrapped in `try/catch (\Throwable)` + `register_shutdown_function`, logging to `error_log()`, `~/aifirmy-private/logs/verify_debug.log`, and `activity_log` (via the shared `verify_log_activity()` helper — `level='error'` for caught exceptions, `level='warning'` for the two distinct "dead URL" modes: curl-level failure vs. HTTP ≥400 response, each with its own `context` shape)
   9. Prompt also enforces content-quality rules from `docs/CONTENT-GUIDE.md` (added 2026-09-19): diacritics, grammatical agreement, exactly 2 sentences, no marketing tone, no doubled "Dla: Dla...", forced 3rd person, no literal field-label leakage like "Tagline:" in body text — verified against ~20 live cases with zero regressions before rollout. Since 2026-10-30 the rules live in the shared constant `AIFIRMY_COPY_QUALITY_RULES` (`scraper/lib/quality_rules.php`, loaded via `require_once __DIR__ . '/../scraper/lib/quality_rules.php'`; `deploy.yml` uploads that one file next to `admin/`) — the prompt text itself is unchanged.
 
 ### `extract_logo_hint()` — fixed 2026-09-05
@@ -457,7 +457,7 @@ PORT=3000
 
 **GitHub Actions repo secrets** (Settings → Secrets and variables → Actions), used by both `deploy.yml` and all `scraper/`-related workflows: `PUBLIC_SUPABASE_URL`, `PUBLIC_SUPABASE_ANON_KEY`, `OPENAI_API_KEY`, plus `SUPABASE_SERVICE_ROLE_KEY` (scrapers and url-audit only; empty/missing → falls back to the anon key, which since 2026-10-28 is denied on `scrape_queue` — RLS is on — so the scrapers fail with 401 without it). These must exist as actual repo secrets — adding `env: SOMEVAR: ${{ secrets.X }}` to a workflow file does nothing if the secret `X` was never created in repo settings; a missing secret shows up as scraper errors (curl to an empty/malformed URL), not a clean failure.
 
-**Server-only, never in repo** (all under `private_html/`, same pattern as `db.php`):
+**Server-only, never in repo** (all under `/home/siwy126/aifirmy-private/`, outside the site directory since ADR-020; dirs 700, files 600. Never put secrets in `private_html/`: it is a symlink to `public_html/`):
 - `config/db.php` — admin session password, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` (service_role omija RLS: tylko tu i w sekrecie GitHub, nigdy w repo/HTML/JS; od 28.10 jest wymagany: RLS jest włączone na scrape_queue, affiliate_links i premium_listings, więc na fallbacku anon panel nie czyta Kolejki ani afiliacji, a webhook nie zapisze zakupu; od 29.10 RLS jest włączone na wszystkich tabelach `public`, w tym `tools` (anon czyta tylko `approved`) i `activity_log` (anon bez dostępu; `admin/logs.php` też czyta kluczem service_role) — ADR-012)
 - `config/openai.php` — `define('OPENAI_API_KEY', 'sk-...')` for `verify_tool.php`. **Required for admin panel to load at all.**
 

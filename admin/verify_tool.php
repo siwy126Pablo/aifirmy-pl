@@ -6,13 +6,13 @@ declare(strict_types=1);
  * starych i zasugerowanych danych. Nie zapisuje niczego do tools — zaznaczone pola
  * zapisuje panel (admin/index.php) przez admin/api.php (op tool_update).
  *
- * Dodaj w private_html/config/openai.php:
+ * Dodaj w ~/aifirmy-private/config/openai.php:
  *   define('OPENAI_API_KEY', 'sk-...');
  *
  * Debug: ścieżka pliku error_log na Cyberfolks/LiteSpeed nie jest nigdzie
  * zdefiniowana w tym repo (brak php.ini/.user.ini/ini_set) — zależy od
  * konfiguracji hostingu. Dlatego oprócz error_log() piszemy też jawnie do
- * private_html/logs/verify_debug.log (poza webrootem, jak config/).
+ * ~/aifirmy-private/logs/verify_debug.log (poza webrootem, jak config/).
  */
 
 // Statyczna, uzupełniająca podpowiedź ai_act_risk oparta na kategorii narzędzia
@@ -36,9 +36,9 @@ error_log("verify_tool: start " . microtime(true));
 function verify_write_log(string $line): void {
     error_log($line);
 
-    $logDir = '/home/siwy126/domains/aifirmy.pl/private_html/logs';
+    $logDir = '/home/siwy126/aifirmy-private/logs';
     if (!is_dir($logDir)) {
-        @mkdir($logDir, 0755, true);
+        @mkdir($logDir, 0700, true);
     }
     @file_put_contents($logDir . '/verify_debug.log', $line . PHP_EOL, FILE_APPEND | LOCK_EX);
 }
@@ -76,8 +76,8 @@ set_time_limit(25);
 
 require_once __DIR__ . '/session_init.php'; // flagi ciasteczka sesji (HttpOnly, Secure, SameSite=Lax)
 admin_session_start();
-require_once '/home/siwy126/domains/aifirmy.pl/private_html/config/db.php';
-require_once '/home/siwy126/domains/aifirmy.pl/private_html/config/openai.php';
+require_once '/home/siwy126/aifirmy-private/config/db.php';
+require_once '/home/siwy126/aifirmy-private/config/openai.php';
 
 require_once __DIR__ . '/supabase.php'; // SUPABASE_KEY (service_role z db.php, fallback anon) + helpery sb_*
 require_once __DIR__ . '/../scraper/lib/quality_rules.php'; // AIFIRMY_COPY_QUALITY_RULES (wspólne z potokiem; wgrywane przez deploy.yml)

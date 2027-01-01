@@ -4,7 +4,7 @@ declare(strict_types=1);
 /**
  * Stripe webhook handler.
  *
- * Dodaj w private_html/config/db.php:
+ * Dodaj w ~/aifirmy-private/config/db.php:
  *   define('STRIPE_WEBHOOK_SECRET', 'whsec_...');
  *
  * Zarejestruj endpoint w Stripe Dashboard:
@@ -25,7 +25,7 @@ foreach ($vendor_paths as $path) {
     if (file_exists($path)) { require_once $path; break; }
 }
 
-require_once '/home/siwy126/domains/aifirmy.pl/private_html/config/db.php';
+require_once '/home/siwy126/aifirmy-private/config/db.php';
 
 // ---- Stałe Supabase (SUPABASE_ANON_KEY i opcjonalnie SUPABASE_SERVICE_ROLE_KEY pochodzą z db.php) ----
 // RLS, etap 2: zapisy do premium_listings mają iść kluczem service_role (omija RLS).
