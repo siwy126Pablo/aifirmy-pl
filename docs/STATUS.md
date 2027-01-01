@@ -3,7 +3,7 @@
 
 > **Autopilot moderacji (ADR-019):** etap 1 (formularz → kolejka + sito) w kodzie od 26.12; etapy 2–4 (karty z dowodami, publikacja jednym kliknięciem, kandydaci) wstrzymane (ADR-020).
 
-> **Teraz (ADR-020, zadanie #461):** jedna strona „Jak sprawdzić dostawcę narzędzia AI” do 8.01.2027, potem powrót do utrzymania. Wpisy z ręki wstrzymane.
+> **Teraz (ADR-021, zadanie #461):** test na `/kategoria/finanse/` — sekcja o programach księgowych z AI do dekretacji faktur, do 8.01.2027, potem powrót do utrzymania. Wpisy z ręki wstrzymane.
 
 ---
 
